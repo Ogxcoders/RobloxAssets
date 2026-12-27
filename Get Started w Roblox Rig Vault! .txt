@@ -1,0 +1,74 @@
+[00:00] Hello, I'm Comix Productions,
+[00:02] co-creator of the Roblox Rig Vault.
+[00:03] In this video, I show you how to install the Roblox Rig Vault addon in Blender -
+[00:08] and how to set it up and use it.
+[00:10] Don't worry, it is pretty simple!
+[00:11] First, to install the addon,
+[00:13] make sure to download the add-on .zip file.
+[00:15] Do not extract it.
+[00:16] Blender won't automatically recognise it as an addon.
+[00:19] Now, in Blender,
+[00:21] head to Edit > Preferences > Add-ons.
+[00:24] In older versions of Blender you will see a big 'Install' button,
+[00:27] whereas in newer versions of Blender, you will see this drop-down at the top-right corner,
+[00:31] and under that drop-down - you will see a button that says
+[00:34] 'Install From Disk'.
+[00:35] Click that button.
+[00:36] Now, in your file explorer,
+[00:38] navigate to that .zip file, and either double-click it or select it
+[00:41] and click on 'Open' to install it.
+[00:43] Blender might freeze or stop responding whilst installing but that's okay.
+[00:47] Once it's done, search for the Roblox Rig Vault add-on
+[00:49] and tick this checkbox to enable it.
+[00:51] Roblox Rig Vault is now installed to your copy of Blender.
+[00:54] In Roblox Rig Vault, you can set up an asset browser library to import the rigs.
+[00:58] This is the recommended way of importing rigs using Roblox Rig Vault,
+[01:02] as it is simple and visually appealing.
+[01:04] To set this up, expand the addon to reveal the preferences.
+[01:07] There are instructions, but I will walk you through this to make this easier.
+[01:11] First,
+[01:11] navigate to the file paths tab, and open the asset libraries panel.
+[01:15] You will see a list of libraries and some settings to configure them.
+[01:18] Click on the '+' to add a new library.
+[01:20] This opens your file explorer,
+[01:22] as it wants you to assign a file directory to the library.
+[01:25] Choose whatever file path you like, it doesn't matter for now -
+[01:28] as you can see right now I'm just using my documents folder.
+[01:31] Now, double click on the new library, and rename it to 'RRV'.
+[01:35] Make sure it's in full uppercase capitals.
+[01:37] Finally, set the import method to 'Append'.
+[01:40] Now, go back to add-ons, and go back to the Roblox Rig Vault add-on preferences.
+[01:44] Now, click on 'Update Library'.
+[01:46] You'll be asked to select which library you want to update~
+[01:49] make sure it is set to 'RRV'.
+[01:51] Then, click on 'OK' to execute the update.
+[01:53] Your asset library has now been set up.
+[01:55] Now let's import a rig!
+[01:56] Close out of the preferences, and expand the timeline.
+[01:59] At the top-left corner change the window to Asset Browser -
+[02:01] you can always change this back to the timeline later on.
+[02:04] Find the Roblox Rig Vault asset path and select a rig.
+[02:08] Now, drag and drop it into the scene.
+[02:10] The rig is now imported into the scene!
+[02:12] This might not be on by default depending on the Blender version you're using,
+[02:16] but it's always useful to check if 'Instancing When Appending' is off.
+[02:20] If you're linking rigs it's recommended to turn it off for linking too.
+[02:22] If you haven't turned these off and drag and dropped a rig, and it's working abnormally,
+[02:26] try again now after turning it off.
+[02:28] To pose the rig,
+[02:29] select it, and at the top-left corner of the 3D Viewport,
+[02:32] enter 'Pose Mode'.
+[02:33] You can then select controllers and change the transformation gizmo to suit your needs.
+[02:37] Pose the rig however you like!
+[02:39] Different rigs will come with different controls or extras,
+[02:41] so make sure to play around with them as much as you can to achieve unique poses.
+[02:45] To further control the rig you can use the add-on's built-in UI.
+[02:48] Press N to open the side-bar,
+[02:50] and go to Roblox Rig Vault.
+[02:51] You can change any properties you like,
+[02:53] such as the rig quality under 'Control Rig'.
+[02:55] Some rigs have rig-specific settings.
+[02:58] You can use those to make advanced changes to the rig.
+[03:01] That's pretty much all there is to it!
+[03:03] Have fun using Roblox Rig Vault,
+[03:04] we hope you enjoy it.

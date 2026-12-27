@@ -1,0 +1,192 @@
+[00:00] yo what is good everyone welcome back to
+[00:01] DFX Rhino today I'm going to be showing
+[00:03] you how to make Roblox head profile
+[00:06] pictures just like this and this and all
+[00:09] of these These are Roblox head profile
+[00:11] pictures and they're super super easy to
+[00:13] make so without further Ado let's just
+[00:15] get right into it you want to go to the
+[00:17] first link in the description below or
+[00:18] come to this link right here jix
+[00:21] runner.com product/ head- profile Das
+[00:24] picture and you want to download this
+[00:26] product right here it is completely free
+[00:28] it is just the head profile picture
+[00:29] Lightroom that we're going to be using
+[00:30] today you can use other um Lightroom but
+[00:34] this is the one I'm going to be using
+[00:35] today so you want to click download now
+[00:37] and it will download this ZIP file right
+[00:39] here then you want to go ahead and right
+[00:41] click it and click extract all and
+[00:43] extract and it should extract out this
+[00:46] file right here that should come with
+[00:48] two files one's just an info file and
+[00:51] the other one is the file we're going to
+[00:53] need next you're going to want to open
+[00:54] up Roblox Studio we're going to be
+[00:56] exporting our characters accessories to
+[00:59] put on the head profile picture to do
+[01:01] that simply open up a base plate and you
+[01:04] want to go ahead and go to plugins and
+[01:06] use this plugin right here called load
+[01:08] character this lets you uh as it says
+[01:11] load your characters in um if you just
+[01:13] want to import your own character
+[01:15] without getting a whole plugin um by the
+[01:18] way I'll link this plugin in the
+[01:19] description below if you don't have it
+[01:20] already um you can just go to rig
+[01:22] Builder click R6 and then click my
+[01:24] avatar to import your avatar but if
+[01:27] you're using someone else's Avatar you
+[01:28] will have to use this load character
+[01:31] plugin for today's video I'm just going
+[01:33] to be using this guy right here this is
+[01:35] just a random guy I just found um and
+[01:38] you don't need to worry about what your
+[01:40] avatar actually looks like you just need
+[01:41] to worry about what your hear and like
+[01:43] your he accessories and stuff look like
+[01:46] and this guy's got the headphones the
+[01:48] here and the horn so it's pretty good if
+[01:50] you just had if you just had the here
+[01:53] like it probably wouldn't look too good
+[01:55] on the um he profile picture cuz it's
+[01:58] just simple it's just a he and he here
+[02:00] but if you has uh if you have all these
+[02:02] other accessories on it it looks uh a
+[02:04] lot better so that's just a little
+[02:06] recommendation is to choose an avatar
+[02:09] that has lots of accessories on so all
+[02:11] we need to do now is go and select each
+[02:14] of his accessories here and click export
+[02:17] I'm going to make a new folder to put
+[02:19] this all inside of I'm going to name
+[02:21] this here because this is his here then
+[02:23] his headphones
+[02:25] here you can name them whatever you'd
+[02:27] like after you've exported all of his
+[02:29] access and stuff you just want to hop
+[02:31] inside of the headlight room um right
+[02:33] here you want to go to file import wave
+[02:36] front obj and then you want to navigate
+[02:39] to the new folder you just created with
+[02:42] all of the different accessories and
+[02:45] what you simply want to do is Click on
+[02:47] each of the obj files while holding down
+[02:49] control this lets you multi uh multi
+[02:52] select them and then click import wave
+[02:54] front obj and as you'll see it's pretty
+[02:56] much already done it Imports them right
+[02:59] on top of of the uh head and it's that
+[03:01] simple by the way if they if they spawn
+[03:04] like over here or something that means
+[03:05] you you exported your character while he
+[03:08] was over here type of thing so make sure
+[03:11] his position is 030 or 00 um but just
+[03:15] make sure he's standing like this in the
+[03:17] middle now as you'll see the camera is a
+[03:19] little bit off like his horns are kind
+[03:20] of out of view um so you want to go to
+[03:24] the camera view by just clicking this
+[03:25] button then go to view navigation and
+[03:28] walk navigation this lets you move it
+[03:30] around all you want to Simply do is
+[03:32] Click e um or Q to go up and down also
+[03:35] you can move around with your mouse and
+[03:37] W ASD but I'm just going to be moving
+[03:39] them up a bit maybe I'll move the camera
+[03:41] a bit over here you can put the camera
+[03:43] wherever you'd like maybe something like
+[03:44] this from down below and then if we go
+[03:46] into rendered mode right here sorry if
+[03:48] it gets a bit laggy by the way you can
+[03:50] see it looks all right a good thing you
+[03:52] can do is Click on each of your
+[03:54] accessories and up in this top bit right
+[03:56] here you can go ahead and just tweak all
+[03:58] of these different settings so right
+[04:00] here if you turn down the roughness you
+[04:01] can see it gets more shiny which in my
+[04:03] opinion I don't really like the here to
+[04:05] be shiny cuz here isn't really shiny in
+[04:07] real life so maybe leaving it at like
+[04:08] 200 roughness so it's still shiny but
+[04:10] not super duper shiny maybe we'll go 400
+[04:14] or sorry that's 0.4 technically I'm just
+[04:16] saying 400 cuz that's what it says there
+[04:18] anyway um the horns maybe we want the
+[04:20] horns quite shiny so I'll turn those
+[04:22] down same with the headphones we
+[04:23] definitely want the headphone shiny
+[04:25] maybe a bit less shiny you can also
+[04:27] tweak the IQR the IQR I'm not I'm not
+[04:31] really sure what it means but as you can
+[04:32] see it kind of adjusts the shininess of
+[04:34] it there you go it's as simple as that
+[04:36] you have your head now you just want to
+[04:38] Simply go out of rendered mode and click
+[04:40] F12 to start rendering it you want to
+[04:42] make sure your background as is
+[04:44] transparent like this if it isn't you
+[04:46] want to come to Output or sorry you want
+[04:49] to go to render film and then make sure
+[04:52] transparent is ticked now make sure
+[04:54] you're out of rendered mode and then
+[04:56] click F12 and this will start to render
+[04:58] it so now you want to go ahead and click
+[04:59] image save as and just save it wherever
+[05:03] now you want to go ahead and import your
+[05:05] um render here into either photo or
+[05:08] photoshop so once you've got your render
+[05:10] inside of Photoshop you're going to want
+[05:12] to go ahead and just add a a solid color
+[05:16] just like this double click on it and
+[05:17] then click on gradient overlay you want
+[05:19] to check it and as you can already see
+[05:21] I've got a bit of a gradient just like
+[05:24] that if you click on this little arrow
+[05:25] thing you get these options where you
+[05:27] can choose a bunch of different um
+[05:29] pre-made ones you just want to make sure
+[05:31] this style right here is um on radio
+[05:34] that way it makes sure it kind of comes
+[05:36] out from the Middle the last little
+[05:37] thing you might want to do is come along
+[05:39] and select the shape tool right here and
+[05:41] use an ellipse to make a little Shadow
+[05:44] just make it like an oval like that U
+[05:46] maybe that's a bit wide something like
+[05:49] that then you can go click on it go up
+[05:50] to filter blur and then I'm not even
+[05:53] going to try and pronounce that um and
+[05:56] blur it up until it looks good
+[06:00] I'm going also tun down the opacity of
+[06:02] it a
+[06:03] bit and maybe make it just a little
+[06:07] bigger and kind of size it so it does
+[06:09] look like it's kind of a flat Shadow so
+[06:12] there we go after a bit of tweaking this
+[06:14] is how it looks I reckon it looks pretty
+[06:15] good you can obviously get a lot more
+[06:17] advanced with the background like look
+[06:19] at a lot of these examples they kind of
+[06:21] have these big messy backgrounds to make
+[06:23] these you it's they're pretty like easy
+[06:26] but also kind of complicated at the same
+[06:27] time essentially all it is is just
+[06:29] chucking together a bunch of crap like
+[06:32] you just throw a bunch of stars in there
+[06:34] and like random like just just a bunch
+[06:36] of random effects but either way there
+[06:38] is a pretty simple head profile picture
+[06:40] made in I don't know how many minutes
+[06:42] long the video is but pretty fast right
+[06:45] so I want to thank you all very much for
+[06:47] watching make sure to like And subscribe
+[06:49] and check out the GE fix Runo store
+[06:51] we've only got a few products on there
+[06:52] right now but there's definitely
+[06:53] definitely more to come so yeah I'll see
+[06:55] you all next time goodbye

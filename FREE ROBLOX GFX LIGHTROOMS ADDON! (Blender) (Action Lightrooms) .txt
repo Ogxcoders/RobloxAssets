@@ -1,0 +1,130 @@
+[00:00] [Music]
+[00:02] hi guys welcome back to another video
+[00:05] today I'm going to be showing off my new
+[00:07] first add-on action Lightroom action
+[00:10] Lightroom is an add-on that lets you add
+[00:13] up to 20 lighting presets for your
+[00:16] Roblox GX scene if you don't want to
+[00:18] light it yourself there is a free demo
+[00:20] version which includes 10 night rooms
+[00:23] and a full version which has 20
+[00:25] Lightroom and I will be showcasing it
+[00:27] for you today so to install it all you
+[00:29] need to do is just go to edit references
+[00:31] and install and get it from the gumro
+[00:34] page uh and then just find that zip file
+[00:37] I already enabled it so it's right here
+[00:39] action light
+[00:40] rooms yeah fine and if you want you can
+[00:43] restart blender but all you need to do
+[00:44] is press n or expand it right here and
+[00:48] you will see action light rooms right
+[00:50] here so this is the add-on um it's
+[00:53] actually quite simple when you have a
+[00:54] look at it and I mean I will just
+[00:56] quickly import a rig so here as you can
+[00:58] see we have a normal rig it's it's
+[01:01] normal there's literally nothing to look
+[01:03] at and I will cover some of the features
+[01:06] with these light rooms first of all um
+[01:08] it works in EV which uh I have been
+[01:11] asked about before by one of my friends
+[01:13] he was like there's a work in there's a
+[01:15] work in Eevee I said yes I thought that
+[01:17] would be a given considering it's a
+[01:18] Lightroom but yeah these light rooms
+[01:20] work in Eevee now I do want to show it
+[01:21] off in cycles first but um this is the
+[01:24] add-on so you have text saying welcome
+[01:27] to action night rooms you have a drop
+[01:28] down showing you loads of different
+[01:30] light rooms that you can select these
+[01:31] are just different presets um and then
+[01:34] you just click on ADD Lightroom and to
+[01:36] delete any Lightroom that are in there
+[01:37] just click on this and it looks for any
+[01:38] Lightroom that has been imported by
+[01:41] action Lightroom and it will delete it
+[01:42] the about section is just the version I
+[01:45] do need to fix this since uh this was
+[01:48] from when the add-on was a beta but
+[01:51] there's just links here and it just says
+[01:52] it's made by me so yeah that's literally
+[01:54] it so if I change the render engine
+[01:56] right here to cycles and I change the
+[01:59] device to GP
+[02:01] compute right so here we are so I'm just
+[02:03] going to add the Cinematic Lightroom and
+[02:06] already you can see it just looks really
+[02:08] nice I'm actually quite a fan of this
+[02:10] one just cuz of how like I guess
+[02:13] cinematic it looks yeah by the way your
+[02:15] character must be facing this way just
+[02:17] use this as a point of reference it
+[02:18] should be facing this way and you can
+[02:21] add multiple different light rooms
+[02:22] however I do want to mention before you
+[02:24] try and add the same Lightroom twice it
+[02:26] will show an error so uh you you
+[02:30] literally just can't do it I'm just
+[02:31] going to delete Lightroom I'm going to
+[02:33] add Studio as you can see studio is just
+[02:35] like a normal photo shoot cozy which is
+[02:39] meant to be
+[02:41] cozy and this one I think some people
+[02:43] will like this one it's the aesthetic
+[02:45] one yeah not bad now of course this
+[02:48] doesn't mean that you shouldn't light
+[02:50] your own scenes it's actually really
+[02:52] good for you to do so so I do recommend
+[02:54] that you try to light your own scenes
+[02:56] but this is good if you are in a rush
+[02:58] and you just need that one character
+[02:59] like lighting it will not light up
+[03:02] everything so if you try to have more
+[03:03] than like two characters it might not be
+[03:05] amazing it's made for one or two
+[03:07] characters so just be mindful of that
+[03:10] and uh yeah I urge you to download this
+[03:12] and try out the lighting presets
+[03:14] yourself and uh yeah this is this is the
+[03:17] this is it Al I just want to show how
+[03:19] this works in Eevee so if we go eeve um
+[03:22] and we change
+[03:23] this let's turn on Bloom as well yeah
+[03:26] see it works and it looks nice database
+[03:29] hacker as well I actually like this one
+[03:30] since it's nice and green mood you might
+[03:32] have seen this one before I have shown
+[03:34] it off before it's a really nice one I
+[03:36] think now I am going to quickly show you
+[03:38] how to download this so all you need to
+[03:40] do is just visit the page and Link in
+[03:41] the description um type in your price in
+[03:45] here if it's the full version it has to
+[03:47] be at least £10 or more so I'm going to
+[03:50] get the full version £10 I want this and
+[03:54] then you just type in your payment
+[03:55] information if you need to pay anything
+[03:57] and then just click on pay and you're
+[04:00] done you can then download it from here
+[04:02] and that's it I hope you guys like this
+[04:04] add-on I actually loved developing it I
+[04:07] mean actually I did rage a lot at times
+[04:10] cuz it was quite hard to get it to work
+[04:12] since making it add-ons is actually
+[04:14] really hard there were times where I
+[04:16] needed to ask chat GPT what these
+[04:19] different things meant and I mean in the
+[04:22] end I didn't actually use chat GPT for
+[04:23] this much at all I think the only thing
+[04:25] I used it for was probably the delete
+[04:28] light rooms function where I need needed
+[04:29] to know how to do it but even so now I
+[04:33] can know how to do it so I learned a lot
+[04:35] whilst making this and I hope you guys
+[04:37] uh like this new addon and I will see
+[04:40] you next time Link in the description
+[04:42] thank you so much for watching
+[04:44] [Music]
+[04:58] bye-bye okay

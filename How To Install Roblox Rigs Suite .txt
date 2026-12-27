@@ -1,0 +1,29 @@
+[00:00] So, you've just downloaded Roblox Rigs Suite
+[00:02] but you don't know how to install it.
+[00:03] Here's how you do that!
+[00:05] First, don't extract the .ZIP file.
+[00:07] Blender will do that for you.
+[00:08] Open a new Blender window
+[00:09] and go to 'Edit',
+[00:10] then 'Preferences'.
+[00:12] Then, in the new window that appears,
+[00:14] go to 'Add-ons'.
+[00:15] Next, click the drop down at the top right corner
+[00:17] and go down to 'Install from disk'.
+[00:20] Now, find the Roblox Rigs Suite .ZIP
+[00:22] file that you've downloaded,
+[00:23] and select it, then click 'Open' (it's been changed to "Install From Disk") -
+[00:25] or you can just double click it.
+[00:27] Blender may take a second,
+[00:29] but you'll find the add-on should be installed.
+[00:31] Now, if it hasn't shown up already,
+[00:32] go to the search bar
+[00:33] and search for "Roblox Rigs Suite".
+[00:35] If the checkbox next to it isn't on
+[00:37] then click on it.
+[00:38] This will enable the add-on.
+[00:40] Now close out of the preferences window,
+[00:42] and you'll see that if you press 'N'
+[00:44] or drag the sidebar open,
+[00:45] if you scroll down to Roblox Rigs Suite it's there.
+[00:48] Thanks for watching, and enjoy!

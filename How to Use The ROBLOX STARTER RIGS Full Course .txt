@@ -1,0 +1,547 @@
+[00:00] Welcome back to GFX Warrior, and today
+[00:01] I'm doing a full course showing you how
+[00:03] to use the Roblox Starter Rigs for
+[00:05] Blender. I'll be showing you how to
+[00:06] download and install it, as well as
+[00:08] importing rigs, setting up your
+[00:09] textures, attaching accessories, and all
+[00:11] the different features and how to pose,
+[00:13] and just a whole course showing you how
+[00:16] to use the Starter Rigs. If you didn't
+[00:17] already know, the Starter Rigs have over
+[00:19] 100,000 downloads at the time of
+[00:20] recording, and they're kind of the
+[00:21] industry standard for Roblox Blender
+[00:23] Rigs. And it has all of the different
+[00:25] main body types you'll need to make GFX,
+[00:27] and it has a super awesome feature where
+[00:29] it's actually an add-on that you can
+[00:30] easily just import any rig you want in
+[00:32] just a single click. But before we
+[00:34] begin, I want to say that sometime next
+[00:36] year, in 2025, there will be a new
+[00:38] version of the Starter Rigs coming out
+[00:39] that's going to have a whole lot more
+[00:41] features than it currently has, which I
+[00:43] will definitely make an updated tutorial
+[00:44] when that comes out. So, make sure you
+[00:46] subscribe if you want to see that, and
+[00:48] make sure to subscribe for other Roblox
+[00:49] GFX content as well. Go to
+[00:51] getgfxwarrior.com for completely free
+[00:53] Roblox GFX assets, and let's jump right
+[00:55] into the video. Starting off, you want
+[00:57] to head over to softgb.gumroad.com
+[00:59] and pick up the Roblox Starter Rigs.
+[01:01] It'll also be linked in the description
+[01:02] below, and what you want to do is you
+[01:04] want to come down here, and you want to
+[01:05] type in zero to get it for free. Click I
+[01:07] want this, and it should take you to
+[01:08] another page. Here, you can add a tip if
+[01:10] you do want to donate a little bit. I'm
+[01:12] just going to do zero, and then you want
+[01:13] to type in your email address and click
+[01:15] get. After that, there will be two
+[01:16] downloads right here. The Starter Rigs
+[01:18] has a really nice feature where it lets
+[01:19] you use HD faces, so you can use any
+[01:22] face you want on the rigs, and they're
+[01:24] already there all inside of the zip
+[01:25] folder ready for you to use in a
+[01:27] high-quality resolution. Then, of
+[01:29] course, there are the Roblox Starter
+[01:30] Rigs themselves right here. So, you want
+[01:32] to download both of these files unless
+[01:33] you don't really want to use the Roblox
+[01:35] HD faces, that is completely up to you.
+[01:36] But I will be showing you how to use
+[01:38] them today, so go ahead and download
+[01:39] both of these. Once you've done that,
+[01:41] you want to right-click on the Roblox HD
+[01:42] faces.zip file, and then click extract
+[01:45] all. Click extract, and it should
+[01:47] extract all of the faces out into a new
+[01:49] folder. And now you'll see you'll have
+[01:50] all of these different faces all inside
+[01:52] of the Roblox HD faces pack. Now, for
+[01:54] the Starter Rigs zip, you can extract
+[01:56] this, and inside of here there'll be
+[01:57] each of the blend files for each of the
+[01:59] different rigs you might want to use,
+[02:00] but before you do that, it's actually
+[02:02] better you install it as an add-on. So,
+[02:04] instead of extracting the Roblox starter
+[02:06] rigs zip file right here, you actually
+[02:07] want to head into Blender and go up to
+[02:08] edit, preferences, add-ons, and then you
+[02:11] want to click install right here. Then
+[02:12] you want to locate the Roblox starter
+[02:14] rigs zip file right here and then click
+[02:16] install add-on. After that's done, it
+[02:17] should pop up right here, which you can
+[02:19] then enable the add-on and close out of
+[02:21] this Blender preferences menu. Now, if
+[02:23] you click N on your keyboard, it should
+[02:24] pop up this side menu right here, where
+[02:26] you should be able to find the starter
+[02:28] rigs little tab right here, and super
+[02:30] easily you can click the select rig
+[02:31] button at the side and then choose
+[02:33] whichever rig you'd like to use. I'll be
+[02:35] using the blocky rig today because the
+[02:37] blocky rig actually has a super nice
+[02:39] feature with the torso, which I will
+[02:41] show you how to use in just a second.
+[02:43] I'm going to assume you already have
+[02:44] exported your character out of Roblox
+[02:45] Studio, so now I'm going to show you how
+[02:47] to import, attach accessories, and put
+[02:49] on your texture and everything like
+[02:50] that. The first thing we need to do is
+[02:52] go into material preview mode at the top
+[02:54] right here. This will then let us be
+[02:55] able to see the actual textures. As for
+[02:57] actually applying the accessories, you
+[02:59] want to go up to the shading tab at the
+[03:01] top of Blender, which now you want to
+[03:03] select any part of the rig and it should
+[03:05] show you down in the shader editor right
+[03:07] here your texture you have applied. So,
+[03:09] right here is the HD faces texture and
+[03:11] right here is your main character's
+[03:12] texture. To apply your character's
+[03:14] texture, you want to click the cross
+[03:15] right here to delete the current
+[03:16] texture, and then you want to click
+[03:17] open. Navigate to wherever you exported
+[03:19] your character to and then you want to
+[03:20] apply the character's texture just like
+[03:22] that. So, there you go, you have your
+[03:24] character's texture applied. If you
+[03:25] don't want to use the HD faces, you can
+[03:27] select this whole little bit right here
+[03:29] that says delete if you don't want to
+[03:30] use the HD faces. Select it all just
+[03:32] like that and click X on your keyboard
+[03:34] to delete it. Then with the main
+[03:35] texture, you want to connect the color
+[03:37] up to the base color and you'll just
+[03:38] have your character there with whichever
+[03:40] face you exported it out of Roblox
+[03:41] Studio with, but I will be showing you
+[03:43] how to use the HD faces today. So, to
+[03:45] actually use HD faces, you want to come
+[03:47] down to the face texture here, delete
+[03:49] the current one, and then click open,
+[03:50] and you can probably already guess, just
+[03:52] navigate to where you got your Roblox HD
+[03:54] faces. What you want to do is you
+[03:55] actually want to click this one right
+[03:56] here. This will display it in a grid,
+[03:58] which means you can actually preview all
+[03:59] of the faces. This just makes it a lot
+[04:01] easier to know which one you're
+[04:02] choosing. So, you can choose whichever
+[04:04] one you want right here. Select it, and
+[04:06] then click open image, or just double
+[04:07] click on it. And you'll see now that
+[04:08] that face is applied to your character,
+[04:10] and it is very, very high quality. We
+[04:12] can now switch out of the shading tab in
+[04:14] Blender. Now, you won't just have your
+[04:16] texture for your character, you'll also
+[04:17] have all of the accessories. So, I've
+[04:19] imported all of my accessories here. He
+[04:21] actually has a pair of pants that don't
+[04:22] really fit. I won't be showing you how
+[04:23] to do that today, but we do have a
+[04:25] necklace, and like a hat here thing
+[04:27] right here that we can attach to the
+[04:29] character. Now, if we select the
+[04:30] settings cog to select the whole
+[04:31] character, and then we just go into pose
+[04:33] mode like that, you'll see that there's
+[04:35] all the different bones of the rig.
+[04:37] Here, you can of course select each of
+[04:38] them with the rotation tool, rotate them
+[04:40] uh however you'd like. You can move them
+[04:42] around, pose them however you'd like.
+[04:43] But, of course, if you do pose the head,
+[04:45] for example, here, the accessories will
+[04:46] not move along with it. So, I'm going to
+[04:48] hit out of pose mode, and select my
+[04:50] accessory here. This accessory will be
+[04:52] connected to the head bone, and then
+[04:53] this accessory here will be connected to
+[04:55] the upper torso, because of course it's
+[04:56] the necklace, and it is connected to the
+[04:58] torso. So, you can connect any accessory
+[05:00] to any bone you'd like. If you've got a
+[05:01] sword, you'd connect it to the hand bone
+[05:03] here. If you've got like, I don't know,
+[05:04] like a holster for a gun or something,
+[05:06] you can connect it to the upper leg.
+[05:07] But, you want to select your accessory,
+[05:09] and then I'm going to shift click on the
+[05:10] settings cog here. So, you want to
+[05:11] select your accessory, and then the rig,
+[05:13] just like that. You want to make sure
+[05:15] you select your accessory first, and
+[05:16] then the rig, to make sure that it
+[05:18] actually works. So, the actual rig
+[05:20] should be the last thing you select. now
+[05:21] be able to go into pose mode here, and
+[05:23] select whichever bone you want to attach
+[05:25] it to. So, you can select the neck bone
+[05:27] here, and I'm going to click control P,
+[05:29] and then we're going to select bone. Of
+[05:30] course, do the same thing for the
+[05:32] necklace. Go back out of pose mode,
+[05:33] select your neck accessory, shift click
+[05:35] on the rig, and then go into pose mode.
+[05:37] I'm going to be attaching this accessory
+[05:39] here to the upper torso, so I'm going to
+[05:40] select that torso there, control P, and
+[05:42] then bone. And you should be able to see
+[05:44] now that when I move the upper torso,
+[05:46] the necklace moves along with it. If I
+[05:47] move the head, the um head in here moves
+[05:50] along with that as well. So, you could
+[05:52] be done there. You pretty much have all
+[05:53] the basics you need to know. You just
+[05:55] select your rig, go into pose mode, and
+[05:56] you can pose it up however you'd like.
+[05:58] But, you might be wondering, well, why
+[05:59] is there the settings code? What are
+[06:01] these stars for? What are all the other
+[06:02] features of the rig? Well, I'll get into
+[06:04] those in just a second, but there's
+[06:05] actually one more little feature that I
+[06:07] mentioned before about only being on the
+[06:09] blocky rig that I do want to show you.
+[06:11] As I mentioned before with the head
+[06:12] being able to stretch with that bone,
+[06:13] the same thing can actually be done with
+[06:15] this bone right here, which stretches
+[06:16] the torso, which actually gives you
+[06:18] access to this really nice feature that
+[06:20] I'll show on screen right now, where you
+[06:21] can connect like a backpack or something
+[06:23] up to your character. And when you bend
+[06:25] the torso, it'll actually stretch along
+[06:27] with it. So, before I show you this
+[06:28] feature, I do just want to mention one
+[06:30] more time that this does not work with
+[06:31] any of the other rig types. I can't
+[06:33] really remember exactly why, but
+[06:35] possibly in the next version, it'll work
+[06:37] with the other rigs, but it is a super
+[06:38] nice feature. But, yeah, once again, it
+[06:40] sadly only works with the blocky rig.
+[06:42] So, to do this, you want to do the same
+[06:43] thing we did before with attaching
+[06:45] the uh accessories. So, select your
+[06:47] accessory, select the rig, go into pose
+[06:49] mode, and then instead of connecting
+[06:51] this to like the upper torso, which is
+[06:52] where you'd usually connect it, you
+[06:54] actually want to connect it to the
+[06:56] squiggly one right here, this lower
+[06:57] torso that stretches. You want to select
+[06:59] that one, and you want to click control
+[07:00] P, and instead of doing bone, you
+[07:02] actually want to do with empty groups.
+[07:04] The last thing we need to do is go out
+[07:05] of pose mode, back into object mode,
+[07:07] select your accessory here, tab to go
+[07:09] into edit mode, click A to select
+[07:11] everything like that, and then you want
+[07:12] to head into the little um object data
+[07:15] properties tab right here. And these
+[07:17] will be all of the vertex groups that
+[07:18] are available on the rig. You want to go
+[07:20] ahead and find the torso bendy one right
+[07:22] here. This is, of course, this bone
+[07:24] here, the torso bendy bone. You want to
+[07:25] select it, and then with all of the
+[07:27] vertices selected like this, you can
+[07:29] then click assign. What you'll see now
+[07:30] is if I bend this upper torso, it
+[07:32] actually stretches and warps along with
+[07:35] the character, which is pretty useful
+[07:37] because if it wasn't for that, you'd do
+[07:38] what I've just done here and connect it
+[07:40] to like the upper torso, which then has
+[07:42] it so it's like clipping through the
+[07:44] character. It's still actually warping
+[07:45] with it a bit. I did it wrong, but you
+[07:46] get the point. You would have You'd have
+[07:48] to attach it to the upper or the lower
+[07:49] torso. So either way it's going to clip
+[07:51] one way or another. So it is just a
+[07:52] little uh handy little thing you can do.
+[07:55] So the last thing we need to go over is
+[07:56] all of the settings of the rig. To
+[07:58] access all of these settings, you want
+[07:59] to select your rig, change it into a
+[08:01] pose mode, click in on your keyboard,
+[08:03] and that should pop up the side menu
+[08:05] here. Select the settings cog at the
+[08:07] top, and then under item, and then under
+[08:09] properties, you'll have all of the
+[08:10] different settings right here for you to
+[08:11] access. There's of course these stars as
+[08:13] well, which all have their own different
+[08:15] settings. This star right here is
+[08:17] obviously modifying all of these
+[08:18] settings of this arm. This star here is
+[08:20] for this leg. This leg, etc., etc. This
+[08:23] right here, the settings cog at the top
+[08:25] is just general settings for the whole
+[08:26] rig. The reason I have two rigs is that
+[08:28] they actually all have slightly
+[08:29] different settings. But starting off
+[08:31] here with the blocky rig settings cog at
+[08:33] the top, we have flip bone. Parvus, the
+[08:35] creator of the starter rigs, explained
+[08:37] that this is just kind of for animation
+[08:39] if you want to flip your rig around type
+[08:41] of thing. This is what he said right
+[08:42] here on screen. It just lets you rotate
+[08:44] the entire rig without actually rotating
+[08:46] the actual root of the bone. So yeah,
+[08:47] it's good for animation. If you've done
+[08:49] animation, you might know what it is
+[08:50] for. Next is of course head type, which
+[08:52] you can see if you just increase this by
+[08:54] one number. So if I increase this to
+[08:55] two, you can see it changes it to a man
+[08:58] head. If we go to three, it changes it
+[09:00] to whatever head that is. Uh and there's
+[09:02] only three. On some of the other rigs,
+[09:04] they have different head types you can
+[09:05] get. But that's pretty handy if you do
+[09:07] want to switch the head types around.
+[09:08] Less lag, of course, it does exactly
+[09:10] that. It just makes it a bit less laggy
+[09:12] if you want to enable that. The next two
+[09:14] settings here, subdivision render and
+[09:15] subdivision viewport, are just for how
+[09:17] many subdivisions the rig has. So if I
+[09:19] just zoom into the arm here, and this
+[09:21] applies to the whole rig, but if we
+[09:22] actually just look at the corner of the
+[09:24] arm here, if I set the subdivision for
+[09:26] the viewport to zero, you'll see it's
+[09:27] super straight and pointy. Of course, if
+[09:29] you then increase that to one, it adds a
+[09:31] subdivision, makes it a little bit more
+[09:33] rounded. If you increase it to two,
+[09:34] makes it even more rounded. And then
+[09:35] three is the max where it's completely
+[09:37] rounded on the edges. And then, of
+[09:39] course, there's just those settings for
+[09:40] both render and viewport. So, the
+[09:42] viewport is just this right here, what
+[09:44] you're seeing, what you you you're kind
+[09:45] of workspace that you're working in is
+[09:47] the viewport, and the render is, of
+[09:49] course, just your actual render. So, if
+[09:50] I set this to zero in the render, it'll
+[09:53] still show up rounded because the
+[09:55] subdivision render here is set to two.
+[09:56] If I set this to zero, it'll now show up
+[09:59] pointy in the renders. I can, of course,
+[10:00] set this to three, so now it's super
+[10:02] rounded in the viewport, but then in the
+[10:04] render it's set to zero. So, it'll still
+[10:05] be pointy in the actual render.
+[10:07] Hopefully, that makes sense. Usually,
+[10:08] you want to keep this quite low. One
+[10:10] should be enough. In fact, if your
+[10:11] computer isn't that good, you can set
+[10:13] the viewport one to just zero, and then
+[10:14] make sure it's set to two or three or
+[10:16] one or two or three for the actual
+[10:18] render. That'll just make it a little
+[10:19] bit less laggy, except for when it's
+[10:21] actually rendering. And the last thing
+[10:22] is the torso bendiness. This torso
+[10:24] bendiness is only available on the
+[10:26] actual blocky rig. All of the rest of
+[10:28] the rigs, you'll see if I switch over to
+[10:30] the boy rig here, you'll see that that
+[10:31] doesn't have the torso bendiness. But,
+[10:33] essentially, what this torso bendiness
+[10:35] does is it's exactly what it sounds
+[10:36] like. If you rotate the torso here, if I
+[10:38] go ahead and select the settings cog,
+[10:40] and we look at the torso bent from the
+[10:42] side of If I set that to zero, you can
+[10:44] see there's absolutely no bendiness at
+[10:45] all. That could be pretty nice if you're
+[10:47] doing R6 animations and stuff, or even
+[10:49] just R6 renders at all, because, of
+[10:51] course, R6 rigs wouldn't bend. One
+[10:53] doesn't do anything, but two, you'll see
+[10:55] it gives it two little cuts across
+[10:57] there, where it's now sectioned into
+[10:59] three pieces bending along the torso.
+[11:01] Then, you can just increase it as much
+[11:03] as you want. 10's the default, and for
+[11:05] some reason, you can go all the way up
+[11:06] to 10,000. So, that'll have a whole lot
+[11:09] of bends. That's probably really laggy,
+[11:10] especially if you don't have that good
+[11:12] of a computer. So, that's the sort of
+[11:13] setting you just want to leave it to,
+[11:14] and you don't really need to mess around
+[11:16] with it. And now, we'll move on to the
+[11:17] settings for both of the arms. Click on
+[11:18] one of the stars, and it'll be, once
+[11:20] again, under item and then properties in
+[11:22] the in menu on the side. First up, the
+[11:24] fancy wrist. I wasn't fully able to
+[11:27] figure out what this is for, but I think
+[11:28] it is, once again, just for like
+[11:29] animations, or it's for some sort of
+[11:31] thing. It just makes the wrists stay
+[11:33] pointed down like that. You can't
+[11:35] actually rotate them or anything like
+[11:36] that. So, I'm not 100% sure the use case
+[11:38] for it. If I can find out exactly what
+[11:40] this fancy wrist does, I'll put it in a
+[11:42] part of the video. I'll put it on screen
+[11:43] right now.
+[11:53] The next setting is the IK/FK switch.
+[11:55] Now, this IK/FK switch is also on the
+[11:57] legs, and this is one of the most
+[11:59] important settings you'll be using the
+[12:01] robot starter rigs. And the reason for
+[12:03] that is if I actually enable this here,
+[12:05] it'll give us access to this bone right
+[12:07] here. Which you'll see if I actually
+[12:08] move this around by using the move tool
+[12:10] or you can just click G to move stuff.
+[12:12] You'll see that it moves the arm just
+[12:14] like that. So, it's really useful
+[12:15] because as you can see it does just let
+[12:17] you move only the arm or sorry, only the
+[12:19] hand and the whole wrist of the arm
+[12:21] moves as well. And then there's also
+[12:23] this little cube that you can use to
+[12:24] kind of bend the arm. You'll see if I
+[12:26] bend it there and then we move it, it's
+[12:28] kind of locked onto that position. So,
+[12:31] that can be something you might want to
+[12:32] use. But, I don't really use this cube
+[12:34] and stuff to rotate it around too much.
+[12:36] But yeah, that is a really really handy
+[12:37] setting and it's a really good one to
+[12:38] know. But, most of the time I don't
+[12:40] think people use it on the arms. They
+[12:41] mainly use it on the legs. So, in fact,
+[12:43] we'll just move on to the leg settings
+[12:45] right here. Which it's the same thing as
+[12:46] before. Instead of it being fancy
+[12:48] wrists, we've got fancy feet which you
+[12:50] can see when I bend the legs are just
+[12:52] going to stay pointing down. And it's
+[12:53] the same thing with the IK switches. If
+[12:55] you actually go ahead and now move the
+[12:57] tool show like this with the IK enabled,
+[12:59] you'll see it bends the legs pretty
+[13:01] nice. Now, the reason we got this boy
+[13:03] rig here is because this boy rig
+[13:04] actually has a few extra settings. And
+[13:06] that is mainly on the arms here which
+[13:08] you will see we have fist control and
+[13:10] finger bones. And that of course
+[13:11] revolves around the hands which the
+[13:14] blocky rig doesn't have. So, this little
+[13:16] finger bones, this is going to be by
+[13:17] default enabled on the next version of
+[13:19] the starter rigs I'm pretty sure. But,
+[13:21] for now a lot of people didn't know that
+[13:23] these rigs actually had finger bones.
+[13:25] But, you can simply just switch it on
+[13:27] right here and it'll give it finger
+[13:28] bones, which you can then come in and
+[13:30] pose them up however you'd like, which
+[13:31] is actually pretty cool. But, there's
+[13:33] actually one a lot of people don't know
+[13:34] about, and that is fist control. Fist
+[13:36] control is really, really handy, cuz
+[13:38] what it lets you do is it just enables
+[13:39] this little ball right here. So, when
+[13:41] you then click on this ball, this is a
+[13:42] whole another setting here, which is
+[13:44] fist. And you might already be able to
+[13:45] guess what this does. It literally bends
+[13:47] the hand into like a fist. Sitting it to
+[13:49] 0.1, you've got a nice little fist
+[13:51] there. Opening it right up, you can bend
+[13:52] the fingers back, and it's a really,
+[13:54] really cool little setting to use. Of
+[13:56] course, if you're trying to make them
+[13:56] hold like a sword or something, instead
+[13:58] of needing to bend each bone into the
+[14:00] right place, this fist control is
+[14:02] really, really handy for doing that. And
+[14:03] then there's just the fancy wrist and
+[14:05] IK/FK switch we went over before. But,
+[14:07] on the legs, there's also this one extra
+[14:09] setting here, the toe IK. So, the toes
+[14:11] here, you can see, it just let you kind
+[14:13] of bend the toes, which is pretty nice.
+[14:15] Toe IK just means you can bend it around
+[14:17] like this, which is a bit um odd, I'd
+[14:20] say. I don't really use toes much. I
+[14:22] don't think many people do use toes, but
+[14:24] I mean, toes are there if you do want to
+[14:25] use the toes for whatever reason, and
+[14:27] you of course get access to the IK
+[14:29] switch for them as well. Of course, this
+[14:32] wouldn't be a full Starter Rigs tutorial
+[14:33] course if I didn't show you how to
+[14:35] actually pose the rigs. It's simply just
+[14:37] selecting the rig here and going into
+[14:38] pose mode, then you can use all of the
+[14:40] different tools you have on the side
+[14:41] here. So, the move tool, if you want to
+[14:43] move around the arms and stuff for
+[14:44] whatever reason, rotating it, of course,
+[14:47] and then just messing around with all
+[14:48] these different settings. You can go up
+[14:49] to orientation at the top here, and you
+[14:51] can change this to local, and that'll
+[14:53] change the rotation tool so it's local.
+[14:55] There's of course this bone here, which
+[14:57] kind of stretches the torso, which could
+[14:58] be, I don't know, maybe that could be
+[15:00] useful. Of course, there's stretching
+[15:01] the head as well. And yeah, I think you
+[15:03] guys already kind of know the idea of
+[15:05] posing and how to pose everything. And
+[15:06] that's actually pretty much it. Make
+[15:08] sure to like, subscribe if this video
+[15:09] did help you understand how to use the
+[15:11] Starter Rigs, because these are very,
+[15:12] very powerful rigs. And yeah, when the
+[15:14] next version comes out, I'll remake this
+[15:16] tutorial showing you all the new
+[15:17] settings and everything there is to
+[15:18] offer. But, as for now, I hope this
+[15:20] video was helpful. If it was, make sure
+[15:22] to like, subscribe, join the GFX run of
+[15:23] the Discord server. First link in the
+[15:25] description below. As of right now, we
+[15:26] got a two-week Roblox GFX Christmas
+[15:29] event. You can win up to 2,000 Robux
+[15:32] just by making some Christmas Roblox GFX
+[15:34] and entering it into the contest. It
+[15:36] ends about on Christmas Day. To get
+[15:38] gfxrun.com for completely free Roblox
+[15:40] GFX assets, and I will see you all next
+[15:42] time. Peace out.
