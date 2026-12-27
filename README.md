@@ -17,3 +17,15 @@ Free Roblox GFX / rig assets collection (downloaded from Google Drive).
   `cat SFX-Pack-split/1000+UR.FASTEDITOR\ SFX.zip.part-* > "1000+UR.FASTEDITOR SFX.zip"`
 - Stylized Fantasy Tree 3.2.blend: Blender tree generator asset
 - Tree Parameters.pdf: parameter guide for the tree asset
+
+## texture/juios/ — Julio Sillet free PBR materials
+
+Source: https://juliosillet.gumroad.com/ (free $0 products)
+
+Products (29 free found; 3 downloaded in this session, more can be added):
+- Materials Fabric 03 (156MB) -> Fabric_03_split/
+- Materials Glass Windows 01 (230MB) -> GlassWindows_01_split/
+- Materials Wood 02 (272MB) -> Wood_02_split/
+- Preview.jpg
+
+Re-join any split zip: `cat <folder>/<name>.zip.part-* > <name>.zip`
