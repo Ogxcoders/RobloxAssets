@@ -10,3 +10,10 @@ Free Roblox GFX / rig assets collection (downloaded from Google Drive).
 - Text guides/tutorials (*.txt)
 - CTR-Pack-split/: CTR-Pack.zip was split (101 MiB > GitHub 100 MiB file limit). Re-join with:
   `cat CTR-Pack-split/CTR-Pack.zip.part-* > CTR-Pack.zip`
+
+## New additions (2026-12-27)
+
+- SFX-Pack-split/: 1000+ UR.FASTEDITOR SFX.zip (465MB, split into 5 parts due to GitHub 100MB limit). Re-join with:
+  `cat SFX-Pack-split/1000+UR.FASTEDITOR\ SFX.zip.part-* > "1000+UR.FASTEDITOR SFX.zip"`
+- Stylized Fantasy Tree 3.2.blend: Blender tree generator asset
+- Tree Parameters.pdf: parameter guide for the tree asset
