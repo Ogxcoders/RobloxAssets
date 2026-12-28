@@ -7,7 +7,7 @@ Central asset catalog for Roblox GFX, Blender rigs, PBR textures, lighting packs
   - `01_Zips/` — **20 complete `.zip` packs (1543.43 MB)** *(former split `.part-*` files are already joined)*
   - `02_Raw/` — **2265 unzipped files (2107.0 MB)** for instant single-file downloads (`2055` unique by SHA-256, `210` duplicates flagged)
   - `03_Catalog_Backup/` — backup mirror of this catalog
-- **GitHub `main` holds the lightweight index (`catalog/`)**, preview sheets, docs, and **12 new `texture/juios/` packs (26 files, 1571.07 MB)** pending migration to Google Drive.
+- **GitHub `main` holds the lightweight index (`catalog/`)**, preview sheets, docs, **9 VFX & animation files (42.38 MiB)** under `vfx/` & `animations/`, and **12 new `texture/juios/` packs (26 files, 1571.07 MB)** pending migration to Google Drive.
 
 ## Start Here (Humans & AI Agents)
 
@@ -62,6 +62,27 @@ Central asset catalog for Roblox GFX, Blender rigs, PBR textures, lighting packs
 ## `texture/juios/` Status
 
 See **[texture/juios/README.md](texture/juios/README.md)** — **6 packs** are migrated to Google Drive (`01_Zips/` + `02_Raw/`) and removed from GitHub; **12 newly added packs** remain on GitHub pending upload to Drive.
+
+<!-- NAAGSTUDIO_START -->
+## VFX & Animations on GitHub `main` (`vfx/` & `animations/`)
+
+Direct-hosted **9 files (42.38 MiB)** downloaded from `naagstudio.com` (stored directly on GitHub `main` — not yet migrated to Google Drive; indexed in `repo_index.json` under `naagstudio_vfx_and_animations`).
+
+| Repo Path | Size | Contents |
+| --- | ---: | --- |
+| [`vfx/Wildlight/Roblox.zip`](vfx/Wildlight/Roblox.zip) | 13.95 MB | Wildlight Intelfy VFX Roblox package (1,111 files: WildlightFX.rbxm, Preview.rbxl, 1,100 Luau presets P001-P100 & V0001-V1000, Rojo project JSONs, Catalog.csv, README.md). |
+| [`vfx/Wildlight/Catalog.csv`](vfx/Wildlight/Catalog.csv) | 170.7 KB | Wildlight VFX catalog (1,100 rows: 100 Natural P001-P100 + 1,000 Voxel V0001-V1000 across 39 groups). |
+| [`vfx/Effect-Guide.csv`](vfx/Effect-Guide.csv) | 871.1 KB | Field VFX effect guide (5,000 effects across 51 pack labels and 146 families; 515 loops, 664 actor-linked). |
+| [`vfx/Relief/README.md`](vfx/Relief/README.md) | 3.8 KB | Relief 600 Roblox effects documentation (docs only; ReliefFX.rbxm and Preview.rbxl not included). |
+| [`vfx/Wildlight/README.md`](vfx/Wildlight/README.md) | 4.6 KB | Wildlight VFX documentation and Studio/Luau usage guide (FX.play API). |
+| [`vfx/FieldFX.rbxmx`](vfx/FieldFX.rbxmx) | 3.8 KB | Client-side Luau ModuleScript for animating Field VFX flipbooks on an Attachment. |
+| [`vfx/recipes.json`](vfx/recipes.json) | 2.47 MB | Field VFX JSON recipes (5,000 entries: palette, timing, frames, pack, usage, keywords). |
+| [`animations/animation-pack.rbxm`](animations/animation-pack.rbxm) | 24.91 MB | Roblox binary model pack containing NAAG Studio animations (846 animations per roblox-animations SKILL.md). |
+| [`animations/roblox-animations.zip`](animations/roblox-animations.zip) | 13.2 KB | roblox-animations v0.11.0 helper skill & scripts bundle (12 entries: SKILL.md, Python CLI scripts, API/Roblox docs). |
+
+- Raw download base: `https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/<path>`
+- Note: `vfx/Relief/README.md` is documentation only (`ReliefFX.rbxm` / `Preview.rbxl` are not in this repo).
+<!-- NAAGSTUDIO_END -->
 
 <!-- EXT_LIB_START -->
 ## External 3D Filmmaking Library (`Assets/01_Zips/External_3D_Library/`)

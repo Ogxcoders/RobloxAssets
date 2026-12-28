@@ -1,0 +1,74 @@
+<roblox version="4"><Item class="ModuleScript" referent="RBX1"><Properties><string name="Name">FieldFX</string><ProtectedString name="Source"><![CDATA[-- Client-side animation of one Field flipbook on the supplied attachment.
+-- Pass the Roblox image ID of the matching PNG after upload.
+local FieldFX = {}
+local Debris = game:GetService("Debris")
+
+-- One source length per five consecutive Combat and Essentials designs.
+local sourceFrames = {
+    96,84,114,96,126,90,96,120,120,108,102,84,114,114,108,120,108,96,108,90,
+    108,66,96,132,120,108,96,90,72,108,96,96,102,144,144,108,120,108,126,114,
+}
+
+function FieldFX.create(id: number, attachment: Attachment, imageId: string | number, size: number?, rotation: number?)
+    assert(id >= 1 and id <= 5000 and id % 1 == 0, "Expected a Field effect number from 1 to 5000")
+    assert(attachment:IsA("Attachment"), "Use an Attachment at the emission point")
+    local asset = tostring(imageId):gsub("^rbxassetid://", "")
+    assert(asset:match("^[1-9]%d*$"), "Use the numeric image asset ID from Studio")
+    local long = (id >= 217 and id <= 228) or (id >= 245 and id <= 272) or id >= 277
+    local group = math.floor((id - 301) / 50)
+    if id >= 301 then
+        long = group == 4 or group == 7 or (group >= 10 and group <= 15) or group == 17 or group == 18 or group == 20 or group == 21
+    end
+    if id > 1500 then
+        local g = group - 24
+        long = g == 14 or (g >= 20 and g <= 29) or (g >= 37 and g <= 39) or g == 51 or g == 53 or g == 56 or g == 58 or g == 59 or g == 61 or g == 63 or g == 67 or g == 69
+    end
+    local fps = if id <= 200 then 3840 / sourceFrames[math.ceil(id / 5)] elseif long then 30 else 60
+    local width = size or (if id > 1500 then 16 elseif id <= 200 then 21 elseif group == 12 or (group >= 14 and group <= 19) then 18 elseif id >= 301 then 14 elseif id <= 204 then 7 elseif id >= 297 then 18 elseif id >= 245 then 14 elseif id >= 233 then 9 elseif id >= 229 then 6 elseif id >= 217 then 17 else 9)
+    assert(width > 0, "Expected a positive size in studs")
+    local fx = Instance.new("ParticleEmitter")
+    fx.Name = "Field_" .. id
+    fx.Enabled = false
+    fx.Rate = 0
+    fx.Speed = NumberRange.new(0)
+    fx.Texture = "rbxassetid://" .. asset
+    fx.FlipbookLayout = Enum.ParticleFlipbookLayout.Grid8x8
+    fx.FlipbookMode = Enum.ParticleFlipbookMode.OneShot
+    fx.FlipbookStartRandom = false
+    fx.FlipbookFramerate = NumberRange.new(fps)
+    fx.Lifetime = NumberRange.new(64 / fps)
+    fx.Size = NumberSequence.new(width)
+    fx.Rotation = NumberRange.new(rotation or 0)
+    fx.LightEmission = if (id >= 201 and id <= 204) or (id >= 213 and id <= 216) then 0.36 else 0
+    fx.LightInfluence = 0
+    fx.LockedToPart = group == 22 or (id >= 201 and id <= 204) or (id >= 277 and id <= 279)
+    fx.Parent = attachment
+    return fx
+end
+
+function FieldFX.play(id: number, attachment: Attachment, imageId: string | number, size: number?, rotation: number?)
+    local fx = FieldFX.create(id, attachment, imageId, size, rotation)
+    fx:Emit(1)
+    Debris:AddItem(fx, fx.Lifetime.Max + 0.2)
+    return fx
+end
+
+-- The caller owns this emitter. Destroy it to stop continuous playback.
+function FieldFX.createLoop(id: number, attachment: Attachment, imageId: string | number, size: number?, rotation: number?)
+    assert(id >= 2501 and id <= 3000, "Choose a Forge loop from 2501 to 3000")
+    local fx = FieldFX.create(id, attachment, imageId, size, rotation)
+    fx.FlipbookMode = Enum.ParticleFlipbookMode.Loop
+    fx.Lifetime = NumberRange.new(64 / 30 * 8)
+    fx.Rate = 1 / fx.Lifetime.Max
+    return fx
+end
+
+function FieldFX.loop(id: number, attachment: Attachment, imageId: string | number, size: number?, rotation: number?)
+    local fx = FieldFX.createLoop(id, attachment, imageId, size, rotation)
+    fx.Enabled = true
+    fx:Emit(1)
+    return fx
+end
+
+return FieldFX
+]]></ProtectedString></Properties></Item></roblox>

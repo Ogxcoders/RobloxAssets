@@ -2,7 +2,7 @@
 
 Central AI-agent & human catalog for **Ogxcoders/RobloxAssets**.
 - **Google Drive `Assets/`** ([open folder](https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o)): holds **all 20 complete `.zip` packs (1543.43 MB)** in `01_Zips/` and **all 2265 unzipped files (2107.0 MB)** in `02_Raw/` (`2055` unique by SHA-256, `210` exact duplicates flagged).
-- **GitHub `main`**: holds this lightweight catalog, preview sheets, docs, and **26 newly added files (1571.07 MB)** pending migration to Drive.
+- **GitHub `main`**: holds this lightweight catalog, preview sheets, docs, **9 VFX & animation files (42.38 MiB)** under `vfx/` & `animations/`, and **26 newly added files (1571.07 MB)** pending migration to Drive.
 
 ## AI Agent Quick-Start
 
@@ -13,7 +13,7 @@ Central AI-agent & human catalog for **Ogxcoders/RobloxAssets**.
 | [drive_files.csv](drive_files.csv) | CSV | Flat 2,285-row version of `drive_index.json`. |
 | [codes.csv](codes.csv) | CSV | All **2,618 asset codes (`A1`–`X937`)** with `location_status`, `drive_zip_id`, `drive_raw_id`, `archive_member`, and `gdown_cmd`. |
 | [all_files.csv](all_files.csv) | CSV | All **2,295 archive/repo entries** updated with `storage_location`, `drive_zip_id`, `drive_raw_id`, `drive_url`, `gdown_cmd`, `sha256`, and `duplicate_of`. |
-| [repo_files.csv](repo_files.csv) | CSV | Flat list of the **76 files** currently sitting on GitHub `main`. |
+| [repo_files.csv](repo_files.csv) | CSV | Flat list of the **87 files** currently sitting on GitHub `main`. |
 
 **Fetch one single asset fast (no full-zip download needed):**
 - **Signed-in agent (`rclone`):** `rclone copy "gdrive:<drive_raw_path>" ./`
@@ -150,6 +150,27 @@ These **26 files** were added to GitHub *after* the Drive migration snapshot and
 | `texture/juios/pcmaq/` | `Materials_CarvedStone.zip` | 3 (split+preview) | 173.13 MB |
 | `texture/juios/reibva/` | `Materials_Fabric_04.zip` | 3 (split+preview) | 196.17 MB |
 | `texture/juios/sscflx/` | `Materials_Asphalt_01.zip` | 2 (split) | 158.95 MB |
+
+<!-- NAAGSTUDIO_START -->
+## VFX & Animations on GitHub `main` (`vfx/` & `animations/`)
+
+Direct-hosted **9 files (42.38 MiB)** downloaded from `naagstudio.com` (stored directly on GitHub `main` — not yet migrated to Google Drive; indexed in `repo_index.json` under `naagstudio_vfx_and_animations`).
+
+| Repo Path | Size | Contents |
+| --- | ---: | --- |
+| [`vfx/Wildlight/Roblox.zip`](../vfx/Wildlight/Roblox.zip) | 13.95 MB | Wildlight Intelfy VFX Roblox package (1,111 files: WildlightFX.rbxm, Preview.rbxl, 1,100 Luau presets P001-P100 & V0001-V1000, Rojo project JSONs, Catalog.csv, README.md). |
+| [`vfx/Wildlight/Catalog.csv`](../vfx/Wildlight/Catalog.csv) | 170.7 KB | Wildlight VFX catalog (1,100 rows: 100 Natural P001-P100 + 1,000 Voxel V0001-V1000 across 39 groups). |
+| [`vfx/Effect-Guide.csv`](../vfx/Effect-Guide.csv) | 871.1 KB | Field VFX effect guide (5,000 effects across 51 pack labels and 146 families; 515 loops, 664 actor-linked). |
+| [`vfx/Relief/README.md`](../vfx/Relief/README.md) | 3.8 KB | Relief 600 Roblox effects documentation (docs only; ReliefFX.rbxm and Preview.rbxl not included). |
+| [`vfx/Wildlight/README.md`](../vfx/Wildlight/README.md) | 4.6 KB | Wildlight VFX documentation and Studio/Luau usage guide (FX.play API). |
+| [`vfx/FieldFX.rbxmx`](../vfx/FieldFX.rbxmx) | 3.8 KB | Client-side Luau ModuleScript for animating Field VFX flipbooks on an Attachment. |
+| [`vfx/recipes.json`](../vfx/recipes.json) | 2.47 MB | Field VFX JSON recipes (5,000 entries: palette, timing, frames, pack, usage, keywords). |
+| [`animations/animation-pack.rbxm`](../animations/animation-pack.rbxm) | 24.91 MB | Roblox binary model pack containing NAAG Studio animations (846 animations per roblox-animations SKILL.md). |
+| [`animations/roblox-animations.zip`](../animations/roblox-animations.zip) | 13.2 KB | roblox-animations v0.11.0 helper skill & scripts bundle (12 entries: SKILL.md, Python CLI scripts, API/Roblox docs). |
+
+- Raw download base: `https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/<path>`
+- Note: `vfx/Relief/README.md` is documentation only (`ReliefFX.rbxm` / `Preview.rbxl` are not in this repo).
+<!-- NAAGSTUDIO_END -->
 
 <!-- EXT_LIB_START -->
 ## External 3D Filmmaking Library (`Assets/01_Zips/External_3D_Library/`)

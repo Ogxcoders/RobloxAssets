@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_utc": "2026-12-28T16:26:56Z",
+  "generated_utc": "2026-12-28T16:35:38Z",
   "repository": {
     "owner": "Ogxcoders",
     "name": "RobloxAssets",
@@ -66,7 +66,8 @@
     "All 2,265 unzipped files (2,107.00 MB; 2,055 unique by SHA-256, 210 exact duplicates flagged) are stored on Google Drive under Assets/02_Raw/ for instant single-file downloads.",
     "Category U (Kenney fantasy textures, 117 items) is preview-only in catalog/images/20_Kenney_Textures.jpg; source files are NOT in GitHub or Google Drive.",
     "12 newer Julio Sillet PBR material packs (26 files, 1,571.08 MB) remain on GitHub under texture/juios/ pending migration to Google Drive — see pending_drive_upload_packs[].",
-    "Google Drive Assets/ (https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o) is PUBLIC ('Anyone with the link -> Viewer'). Any AI agent can download directly via gdown <drive_file_id> with no login required."
+    "Google Drive Assets/ (https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o) is PUBLIC ('Anyone with the link -> Viewer'). Any AI agent can download directly via gdown <drive_file_id> with no login required.",
+    "9 NAAG Studio VFX & animation files (42.38 MiB) are stored directly on GitHub main under vfx/ and animations/ — see naagstudio_vfx_and_animations."
   ],
   "categories": [
     {
@@ -994,5 +995,166 @@
       "Textures": "1fnud8gQLAVM3AvPKF7-DHUyTvPojUYiR",
       "VFX_VDB": "1nnA0BtWHVii3LGeaYNSaJFtbc34oxkyf"
     }
+  },
+  "naagstudio_vfx_and_animations": {
+    "added_utc": "2026-12-28T16:35:38Z",
+    "source_site": "https://naagstudio.com",
+    "storage_location": "github_main",
+    "file_count": 9,
+    "total_bytes": 44436342,
+    "total_mb": 42.38,
+    "collections": {
+      "wildlight_vfx": {
+        "folder": "vfx/Wildlight",
+        "preset_count": 1100,
+        "natural_ids": "P001-P100",
+        "voxel_ids": "V0001-V1000",
+        "groups": 39,
+        "files": [
+          "vfx/Wildlight/Roblox.zip",
+          "vfx/Wildlight/Catalog.csv",
+          "vfx/Wildlight/README.md"
+        ]
+      },
+      "relief_vfx_docs": {
+        "folder": "vfx/Relief",
+        "note": "Documentation README only; ReliefFX.rbxm and Preview.rbxl are not stored in this repo.",
+        "files": [
+          "vfx/Relief/README.md"
+        ]
+      },
+      "field_vfx": {
+        "folder": "vfx",
+        "effect_count": 5000,
+        "pack_labels": 51,
+        "families": 146,
+        "loops": 515,
+        "actor_linked": 664,
+        "files": [
+          "vfx/Effect-Guide.csv",
+          "vfx/FieldFX.rbxmx",
+          "vfx/recipes.json"
+        ]
+      },
+      "roblox_animations": {
+        "folder": "animations",
+        "animation_count": 846,
+        "skill_version": "0.11.0",
+        "files": [
+          "animations/animation-pack.rbxm",
+          "animations/roblox-animations.zip"
+        ]
+      }
+    },
+    "files": [
+      {
+        "path": "vfx/Wildlight/Roblox.zip",
+        "source_url": "https://naagstudio.com/vfx/Wildlight/Roblox.zip",
+        "bytes": 14632741,
+        "size_mb": 13.9549,
+        "sha256": "ccf5466005afcecc2e04dd21465988baf9181541cf91ca936be4e1a0b81fbd39",
+        "git_sha": "7b7f79591f30b3ea6ff0466a8c42a99552a59915",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/Wildlight/Roblox.zip",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/Wildlight/Roblox.zip",
+        "description": "Wildlight Intelfy VFX Roblox package (1,111 files: WildlightFX.rbxm, Preview.rbxl, 1,100 Luau presets P001-P100 & V0001-V1000, Rojo project JSONs, Catalog.csv, README.md)."
+      },
+      {
+        "path": "vfx/Wildlight/Catalog.csv",
+        "source_url": "https://naagstudio.com/vfx/Wildlight/Catalog.csv",
+        "bytes": 174778,
+        "size_mb": 0.1667,
+        "sha256": "ebc7264e3c7247260da9e996620dc7b11e0202cd8dfaf9d623927b296e832f96",
+        "git_sha": "8f3cae5d4443fad1b2511b3c386ac6eb75c6ea85",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/Wildlight/Catalog.csv",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/Wildlight/Catalog.csv",
+        "description": "Wildlight VFX catalog (1,100 rows: 100 Natural P001-P100 + 1,000 Voxel V0001-V1000 across 39 groups)."
+      },
+      {
+        "path": "vfx/Effect-Guide.csv",
+        "source_url": "https://naagstudio.com/vfx/Effect-Guide.csv",
+        "bytes": 892013,
+        "size_mb": 0.8507,
+        "sha256": "53aa0709696e9e25f4ae23788a379b2e79c35037db7e0685bf20c473687bec5c",
+        "git_sha": "429c48f99667ece8420ee5339cfeac50e7c690d8",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/Effect-Guide.csv",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/Effect-Guide.csv",
+        "description": "Field VFX effect guide (5,000 effects across 51 pack labels and 146 families; 515 loops, 664 actor-linked)."
+      },
+      {
+        "path": "vfx/Relief/README.md",
+        "source_url": "https://naagstudio.com/vfx/Relief/README.md",
+        "bytes": 3919,
+        "size_mb": 0.0037,
+        "sha256": "0c81c2b8aeddedb6100ec2fa4e2b550b1b2dcd228c8647e6a19bb28157873dc8",
+        "git_sha": "b9af2e05fa8e0e12748e93cdd6bbd19b58758673",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/Relief/README.md",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/Relief/README.md",
+        "description": "Relief 600 Roblox effects documentation (docs only; ReliefFX.rbxm and Preview.rbxl not included)."
+      },
+      {
+        "path": "vfx/Wildlight/README.md",
+        "source_url": "https://naagstudio.com/vfx/Wildlight/README.md",
+        "bytes": 4743,
+        "size_mb": 0.0045,
+        "sha256": "8098e452d66266e9375913df0725d1a2611b960fc470ec94fc4efd7e569ec4fd",
+        "git_sha": "73ef62406ae64c97c20b3a0abe13d3f13f3c4df4",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/Wildlight/README.md",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/Wildlight/README.md",
+        "description": "Wildlight VFX documentation and Studio/Luau usage guide (FX.play API)."
+      },
+      {
+        "path": "vfx/FieldFX.rbxmx",
+        "source_url": "https://naagstudio.com/vfx/FieldFX.rbxmx",
+        "bytes": 3920,
+        "size_mb": 0.0037,
+        "sha256": "70af85dfe68b92dd4458da1b949c988d589d2feaa59184e313cb98a25fb3221f",
+        "git_sha": "c3af21180cf0dc8355592a22f9ed47b16fd5f854",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/FieldFX.rbxmx",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/FieldFX.rbxmx",
+        "description": "Client-side Luau ModuleScript for animating Field VFX flipbooks on an Attachment."
+      },
+      {
+        "path": "vfx/recipes.json",
+        "source_url": "https://naagstudio.com/vfx/recipes.json",
+        "bytes": 2589158,
+        "size_mb": 2.4692,
+        "sha256": "ed983b05751fea058548b74f2b09e0ea9996c922bf3e8922a93c1c23237ba0aa",
+        "git_sha": "69615f1a7414f207213998885f255ea8d80bd799",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/vfx/recipes.json",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/vfx/recipes.json",
+        "description": "Field VFX JSON recipes (5,000 entries: palette, timing, frames, pack, usage, keywords)."
+      },
+      {
+        "path": "animations/animation-pack.rbxm",
+        "source_url": "https://naagstudio.com/animations/animation-pack.rbxm",
+        "bytes": 26121532,
+        "size_mb": 24.9114,
+        "sha256": "a81713eef0cdd56806ef80e9c04eff847f1b57855288cf625b4922b32f059473",
+        "git_sha": "29cfddc8aee0a400ea329f027a8fa9b2dccb77a7",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/animations/animation-pack.rbxm",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/animations/animation-pack.rbxm",
+        "description": "Roblox binary model pack containing NAAG Studio animations (846 animations per roblox-animations SKILL.md)."
+      },
+      {
+        "path": "animations/roblox-animations.zip",
+        "source_url": "https://naagstudio.com/animations/roblox-animations.zip",
+        "bytes": 13538,
+        "size_mb": 0.0129,
+        "sha256": "d3667ce66c1b3fa33a404c3ca5f0bea743122c063b8965e74ccbc9f48a11d621",
+        "git_sha": "16729f6693f13a4d89e2ef788925379e7b1dde9d",
+        "storage_location": "github_main",
+        "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/animations/roblox-animations.zip",
+        "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/animations/roblox-animations.zip",
+        "description": "roblox-animations v0.11.0 helper skill & scripts bundle (12 entries: SKILL.md, Python CLI scripts, API/Roblox docs)."
+      }
+    ]
   }
 }

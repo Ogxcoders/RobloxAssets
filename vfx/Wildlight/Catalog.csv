@@ -1,0 +1,1101 @@
+id,title,group,motion,use,style
+P001,Roof drip,Rain,,Add falling water and individual rebound droplets around a wet surface.,Natural
+P002,Wind-driven rain,Rain,,Add falling water and individual rebound droplets around a wet surface.,Natural
+P003,Storm curtain,Rain,,Add falling water and individual rebound droplets around a wet surface.,Natural
+P004,Sun shower,Rain,,Add falling water and individual rebound droplets around a wet surface.,Natural
+P005,Cave seep,Rain,,Add falling water and individual rebound droplets around a wet surface.,Natural
+P006,Garden fan,Fountains,,Mark a flowing water feature with directional jets and fine mist.,Natural
+P007,Twin arches,Fountains,,Mark a flowing water feature with directional jets and fine mist.,Natural
+P008,Geyser,Fountains,,Mark a flowing water feature with directional jets and fine mist.,Natural
+P009,Rotary sprinkler,Fountains,,Mark a flowing water feature with directional jets and fine mist.,Natural
+P010,Cascade wall,Fountains,,Mark a flowing water feature with directional jets and fine mist.,Natural
+P011,Diver exhale,Bubbles,,Release glinting trapped air during an underwater transition.,Natural
+P012,Thermal vent,Bubbles,,Release glinting trapped air during an underwater transition.,Natural
+P013,Reef streams,Bubbles,,Release glinting trapped air during an underwater transition.,Natural
+P014,Bubble curtain,Bubbles,,Release glinting trapped air during an underwater transition.,Natural
+P015,Air pocket,Bubbles,,Release glinting trapped air during an underwater transition.,Natural
+P016,Cherry drift,Petals,,"Scatter curved petals around a garden, arrival or seasonal event.",Natural
+P017,Rose spiral,Petals,,"Scatter curved petals around a garden, arrival or seasonal event.",Natural
+P018,Apple blossom gust,Petals,,"Scatter curved petals around a garden, arrival or seasonal event.",Natural
+P019,Marigold canopy,Petals,,"Scatter curved petals around a garden, arrival or seasonal event.",Natural
+P020,Peony fountain,Petals,,"Scatter curved petals around a garden, arrival or seasonal event.",Natural
+P021,Copper updraft,Foliage,,Show wind direction and seasonal movement through tumbling leaves.,Natural
+P022,Willow sweep,Foliage,,Show wind direction and seasonal movement through tumbling leaves.,Natural
+P023,Forest eddy,Foliage,,Show wind direction and seasonal movement through tumbling leaves.,Natural
+P024,Birch fall,Foliage,,Show wind direction and seasonal movement through tumbling leaves.,Natural
+P025,Autumn gust,Foliage,,Show wind direction and seasonal movement through tumbling leaves.,Natural
+P026,Milkweed lift,Seeds,,Add suspended seeds and pollen to a meadow or sunlit grove.,Natural
+P027,Pollen wave,Seeds,,Add suspended seeds and pollen to a meadow or sunlit grove.,Natural
+P028,Dandelion release,Seeds,,Add suspended seeds and pollen to a meadow or sunlit grove.,Natural
+P029,Floating spores,Seeds,,Add suspended seeds and pollen to a meadow or sunlit grove.,Natural
+P030,Cottonwood gust,Seeds,,Add suspended seeds and pollen to a meadow or sunlit grove.,Natural
+P031,Water lily,Flowering,,Reveal an opening flower for a garden upgrade or gathering interaction.,Natural
+P032,Magnolia,Flowering,,Reveal an opening flower for a garden upgrade or gathering interaction.,Natural
+P033,Dahlia,Flowering,,Reveal an opening flower for a garden upgrade or gathering interaction.,Natural
+P034,Orchid cluster,Flowering,,Reveal an opening flower for a garden upgrade or gathering interaction.,Natural
+P035,Sunflower,Flowering,,Reveal an opening flower for a garden upgrade or gathering interaction.,Natural
+P036,Marsh lights,Fireflies,,Guide players through a dark area with drifting points of bioluminescence.,Natural
+P037,Lantern circle,Fireflies,,Guide players through a dark area with drifting points of bioluminescence.,Natural
+P038,Ember meadow,Fireflies,,Guide players through a dark area with drifting points of bioluminescence.,Natural
+P039,Glowworm drift,Fireflies,,Guide players through a dark area with drifting points of bioluminescence.,Natural
+P040,Dusk migration,Fireflies,,Guide players through a dark area with drifting points of bioluminescence.,Natural
+P041,Valley fog,Mist,,"Build low atmospheric cover in a valley, cave or wetland.",Natural
+P042,Cloud bank,Mist,,"Build low atmospheric cover in a valley, cave or wetland.",Natural
+P043,Low tide haze,Mist,,"Build low atmospheric cover in a valley, cave or wetland.",Natural
+P044,Rolling frost,Mist,,"Build low atmospheric cover in a valley, cave or wetland.",Natural
+P045,Morning veil,Mist,,"Build low atmospheric cover in a valley, cave or wetland.",Natural
+P046,Kettle curl,Steam,,Show heat or an active machine with rising condensation.,Natural
+P047,Bathhouse vents,Steam,,Show heat or an active machine with rising condensation.,Natural
+P048,Hot spring,Steam,,Show heat or an active machine with rising condensation.,Natural
+P049,Laundry steam,Steam,,Show heat or an active machine with rising condensation.,Natural
+P050,Locomotive exhaust,Steam,,Show heat or an active machine with rising condensation.,Natural
+P051,Hearth flame,Fire,,Light a gathering place or campsite with flame and rising embers.,Natural
+P052,Campfire,Fire,,Light a gathering place or campsite with flame and rising embers.,Natural
+P053,Candle trio,Fire,,Light a gathering place or campsite with flame and rising embers.,Natural
+P054,Bonfire,Fire,,Light a gathering place or campsite with flame and rising embers.,Natural
+P055,Brazier,Fire,,Light a gathering place or campsite with flame and rising embers.,Natural
+P056,Incense ribbon,Smoke,,Show a fading heat source or ambient smoke carried by the wind.,Natural
+P057,Chimney plume,Smoke,,Show a fading heat source or ambient smoke carried by the wind.,Natural
+P058,Candle snuff,Smoke,,Show a fading heat source or ambient smoke carried by the wind.,Natural
+P059,Cooling coals,Smoke,,Show a fading heat source or ambient smoke carried by the wind.,Natural
+P060,Smoke ring,Smoke,,Show a fading heat source or ambient smoke carried by the wind.,Natural
+P061,Library motes,Dust,,"Catch fine dust in the air during crafting, cleaning or discovery.",Natural
+P062,Sunbeam drift,Dust,,"Catch fine dust in the air during crafting, cleaning or discovery.",Natural
+P063,Attic cloud,Dust,,"Catch fine dust in the air during crafting, cleaning or discovery.",Natural
+P064,Chalk cloud,Dust,,"Catch fine dust in the air during crafting, cleaning or discovery.",Natural
+P065,Flour toss,Dust,,"Catch fine dust in the air during crafting, cleaning or discovery.",Natural
+P066,Shale slide,Earth,,Animate loose stone on a slope or a shifting mining node.,Natural
+P067,Quarry tumble,Earth,,Animate loose stone on a slope or a shifting mining node.,Natural
+P068,Cliff erosion,Earth,,Animate loose stone on a slope or a shifting mining node.,Natural
+P069,Crystal gravel,Earth,,Animate loose stone on a slope or a shifting mining node.,Natural
+P070,Landslip,Earth,,Animate loose stone on a slope or a shifting mining node.,Natural
+P071,Carnival fan,Confetti,,Celebrate finishing a challenge with tumbling metallic streamers.,Natural
+P072,Paper cascade,Confetti,,Celebrate finishing a challenge with tumbling metallic streamers.,Natural
+P073,Ribbon sweep,Confetti,,Celebrate finishing a challenge with tumbling metallic streamers.,Natural
+P074,Podium shower,Confetti,,Celebrate finishing a challenge with tumbling metallic streamers.,Natural
+P075,Parade cyclone,Confetti,,Celebrate finishing a challenge with tumbling metallic streamers.,Natural
+P076,Mint fountain,Treasure,,Signal a currency reward with spinning embossed coins.,Natural
+P077,Jackpot spill,Treasure,,Signal a currency reward with spinning embossed coins.,Natural
+P078,Coin spiral,Treasure,,Signal a currency reward with spinning embossed coins.,Natural
+P079,Coffer overflow,Treasure,,Signal a currency reward with spinning embossed coins.,Natural
+P080,Silver rush,Treasure,,Signal a currency reward with spinning embossed coins.,Natural
+P081,Diamond dust,Ice,,"Add fractured glints to a frozen cave, winter scene or thaw.",Natural
+P082,Icicle thaw,Ice,,"Add fractured glints to a frozen cave, winter scene or thaw.",Natural
+P083,Frost plume,Ice,,"Add fractured glints to a frozen cave, winter scene or thaw.",Natural
+P084,Glacier chips,Ice,,"Add fractured glints to a frozen cave, winter scene or thaw.",Natural
+P085,Ice cave sparkle,Ice,,"Add fractured glints to a frozen cave, winter scene or thaw.",Natural
+P086,Chrysanthemum,Fireworks,,Play an aerial display during a festival or round victory.,Natural
+P087,Golden willow,Fireworks,,Play an aerial display during a festival or round victory.,Natural
+P088,Double peony,Fireworks,,Play an aerial display during a festival or round victory.,Natural
+P089,Catherine wheel,Fireworks,,Play an aerial display during a festival or round victory.,Natural
+P090,Festival finale,Fireworks,,Play an aerial display during a festival or round victory.,Natural
+P091,Indigo ink,Pigment,,"Diffuse colored ink in water during a dye, potion or crafting interaction.",Natural
+P092,Vermilion bloom,Pigment,,"Diffuse colored ink in water during a dye, potion or crafting interaction.",Natural
+P093,Jade dye,Pigment,,"Diffuse colored ink in water during a dye, potion or crafting interaction.",Natural
+P094,Saffron cloud,Pigment,,"Diffuse colored ink in water during a dye, potion or crafting interaction.",Natural
+P095,Two currents,Pigment,,"Diffuse colored ink in water during a dye, potion or crafting interaction.",Natural
+P096,Storm fork,Electricity,,Show atmospheric charge or an active power connection.,Natural
+P097,Static bridge,Electricity,,Show atmospheric charge or an active power connection.,Natural
+P098,Tesla crown,Electricity,,Show atmospheric charge or an active power connection.,Natural
+P099,Chain arc,Electricity,,Show atmospheric charge or an active power connection.,Natural
+P100,Cloud flicker,Electricity,,Show atmospheric charge or an active power connection.,Natural
+V0001,Ground detonation · Full spread,Explosion,Full spread,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Spread fragments in all directions.",Voxel
+V0002,Ground detonation · Narrow jets,Explosion,Narrow jets,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cluster the flow into three tight jets.",Voxel
+V0003,Ground detonation · Low fan,Explosion,Low fan,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Keep the main impulse close to the ground.",Voxel
+V0004,Ground detonation · Double pulse,Explosion,Double pulse,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Follow the first release with a smaller second wave.",Voxel
+V0005,Ground detonation · Vertical plume,Explosion,Vertical plume,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Bias the movement upward into a tall plume.",Voxel
+V0006,Ground detonation · Spiral release,Explosion,Spiral release,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Turn the launch direction over time.",Voxel
+V0007,Ground detonation · Crossing streams,Explosion,Crossing streams,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cross two opposing streams at the origin.",Voxel
+V0008,Ground detonation · Rippling edge,Explosion,Rippling edge,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Stagger emission around the perimeter.",Voxel
+V0009,Ground detonation · Delayed fragments,Explosion,Delayed fragments,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Send the smaller pieces out after the larger ones.",Voxel
+V0010,Ground detonation · Radial spokes,Explosion,Radial spokes,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Separate the debris into distinct radial spokes.",Voxel
+V0011,Aerial fireball · Full spread,Explosion,Full spread,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Spread fragments in all directions.",Voxel
+V0012,Aerial fireball · Narrow jets,Explosion,Narrow jets,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cluster the flow into three tight jets.",Voxel
+V0013,Aerial fireball · Low fan,Explosion,Low fan,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Keep the main impulse close to the ground.",Voxel
+V0014,Aerial fireball · Double pulse,Explosion,Double pulse,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Follow the first release with a smaller second wave.",Voxel
+V0015,Aerial fireball · Vertical plume,Explosion,Vertical plume,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Bias the movement upward into a tall plume.",Voxel
+V0016,Aerial fireball · Spiral release,Explosion,Spiral release,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Turn the launch direction over time.",Voxel
+V0017,Aerial fireball · Crossing streams,Explosion,Crossing streams,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cross two opposing streams at the origin.",Voxel
+V0018,Aerial fireball · Rippling edge,Explosion,Rippling edge,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Stagger emission around the perimeter.",Voxel
+V0019,Aerial fireball · Delayed fragments,Explosion,Delayed fragments,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Send the smaller pieces out after the larger ones.",Voxel
+V0020,Aerial fireball · Radial spokes,Explosion,Radial spokes,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Separate the debris into distinct radial spokes.",Voxel
+V0021,Sidewall blowout · Full spread,Explosion,Full spread,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Spread fragments in all directions.",Voxel
+V0022,Sidewall blowout · Narrow jets,Explosion,Narrow jets,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cluster the flow into three tight jets.",Voxel
+V0023,Sidewall blowout · Low fan,Explosion,Low fan,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Keep the main impulse close to the ground.",Voxel
+V0024,Sidewall blowout · Double pulse,Explosion,Double pulse,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Follow the first release with a smaller second wave.",Voxel
+V0025,Sidewall blowout · Vertical plume,Explosion,Vertical plume,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Bias the movement upward into a tall plume.",Voxel
+V0026,Sidewall blowout · Spiral release,Explosion,Spiral release,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Turn the launch direction over time.",Voxel
+V0027,Sidewall blowout · Crossing streams,Explosion,Crossing streams,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cross two opposing streams at the origin.",Voxel
+V0028,Sidewall blowout · Rippling edge,Explosion,Rippling edge,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Stagger emission around the perimeter.",Voxel
+V0029,Sidewall blowout · Delayed fragments,Explosion,Delayed fragments,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Send the smaller pieces out after the larger ones.",Voxel
+V0030,Sidewall blowout · Radial spokes,Explosion,Radial spokes,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Separate the debris into distinct radial spokes.",Voxel
+V0031,Linked blasts · Full spread,Explosion,Full spread,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Spread fragments in all directions.",Voxel
+V0032,Linked blasts · Narrow jets,Explosion,Narrow jets,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cluster the flow into three tight jets.",Voxel
+V0033,Linked blasts · Low fan,Explosion,Low fan,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Keep the main impulse close to the ground.",Voxel
+V0034,Linked blasts · Double pulse,Explosion,Double pulse,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Follow the first release with a smaller second wave.",Voxel
+V0035,Linked blasts · Vertical plume,Explosion,Vertical plume,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Bias the movement upward into a tall plume.",Voxel
+V0036,Linked blasts · Spiral release,Explosion,Spiral release,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Turn the launch direction over time.",Voxel
+V0037,Linked blasts · Crossing streams,Explosion,Crossing streams,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cross two opposing streams at the origin.",Voxel
+V0038,Linked blasts · Rippling edge,Explosion,Rippling edge,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Stagger emission around the perimeter.",Voxel
+V0039,Linked blasts · Delayed fragments,Explosion,Delayed fragments,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Send the smaller pieces out after the larger ones.",Voxel
+V0040,Linked blasts · Radial spokes,Explosion,Radial spokes,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Separate the debris into distinct radial spokes.",Voxel
+V0041,Crater burst · Full spread,Explosion,Full spread,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Spread fragments in all directions.",Voxel
+V0042,Crater burst · Narrow jets,Explosion,Narrow jets,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cluster the flow into three tight jets.",Voxel
+V0043,Crater burst · Low fan,Explosion,Low fan,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Keep the main impulse close to the ground.",Voxel
+V0044,Crater burst · Double pulse,Explosion,Double pulse,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Follow the first release with a smaller second wave.",Voxel
+V0045,Crater burst · Vertical plume,Explosion,Vertical plume,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Bias the movement upward into a tall plume.",Voxel
+V0046,Crater burst · Spiral release,Explosion,Spiral release,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Turn the launch direction over time.",Voxel
+V0047,Crater burst · Crossing streams,Explosion,Crossing streams,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Cross two opposing streams at the origin.",Voxel
+V0048,Crater burst · Rippling edge,Explosion,Rippling edge,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Stagger emission around the perimeter.",Voxel
+V0049,Crater burst · Delayed fragments,Explosion,Delayed fragments,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Send the smaller pieces out after the larger ones.",Voxel
+V0050,Crater burst · Radial spokes,Explosion,Radial spokes,"Throw glowing chunks out from a destructive event, then let the fragments bounce. Separate the debris into distinct radial spokes.",Voxel
+V0051,Basalt rupture · Full spread,Rupture,Full spread,Lift large stone chunks from a breaking surface. Spread fragments in all directions.,Voxel
+V0052,Basalt rupture · Narrow jets,Rupture,Narrow jets,Lift large stone chunks from a breaking surface. Cluster the flow into three tight jets.,Voxel
+V0053,Basalt rupture · Low fan,Rupture,Low fan,Lift large stone chunks from a breaking surface. Keep the main impulse close to the ground.,Voxel
+V0054,Basalt rupture · Double pulse,Rupture,Double pulse,Lift large stone chunks from a breaking surface. Follow the first release with a smaller second wave.,Voxel
+V0055,Basalt rupture · Vertical plume,Rupture,Vertical plume,Lift large stone chunks from a breaking surface. Bias the movement upward into a tall plume.,Voxel
+V0056,Basalt rupture · Spiral release,Rupture,Spiral release,Lift large stone chunks from a breaking surface. Turn the launch direction over time.,Voxel
+V0057,Basalt rupture · Crossing streams,Rupture,Crossing streams,Lift large stone chunks from a breaking surface. Cross two opposing streams at the origin.,Voxel
+V0058,Basalt rupture · Rippling edge,Rupture,Rippling edge,Lift large stone chunks from a breaking surface. Stagger emission around the perimeter.,Voxel
+V0059,Basalt rupture · Delayed fragments,Rupture,Delayed fragments,Lift large stone chunks from a breaking surface. Send the smaller pieces out after the larger ones.,Voxel
+V0060,Basalt rupture · Radial spokes,Rupture,Radial spokes,Lift large stone chunks from a breaking surface. Separate the debris into distinct radial spokes.,Voxel
+V0061,Granite heave · Full spread,Rupture,Full spread,Lift large stone chunks from a breaking surface. Spread fragments in all directions.,Voxel
+V0062,Granite heave · Narrow jets,Rupture,Narrow jets,Lift large stone chunks from a breaking surface. Cluster the flow into three tight jets.,Voxel
+V0063,Granite heave · Low fan,Rupture,Low fan,Lift large stone chunks from a breaking surface. Keep the main impulse close to the ground.,Voxel
+V0064,Granite heave · Double pulse,Rupture,Double pulse,Lift large stone chunks from a breaking surface. Follow the first release with a smaller second wave.,Voxel
+V0065,Granite heave · Vertical plume,Rupture,Vertical plume,Lift large stone chunks from a breaking surface. Bias the movement upward into a tall plume.,Voxel
+V0066,Granite heave · Spiral release,Rupture,Spiral release,Lift large stone chunks from a breaking surface. Turn the launch direction over time.,Voxel
+V0067,Granite heave · Crossing streams,Rupture,Crossing streams,Lift large stone chunks from a breaking surface. Cross two opposing streams at the origin.,Voxel
+V0068,Granite heave · Rippling edge,Rupture,Rippling edge,Lift large stone chunks from a breaking surface. Stagger emission around the perimeter.,Voxel
+V0069,Granite heave · Delayed fragments,Rupture,Delayed fragments,Lift large stone chunks from a breaking surface. Send the smaller pieces out after the larger ones.,Voxel
+V0070,Granite heave · Radial spokes,Rupture,Radial spokes,Lift large stone chunks from a breaking surface. Separate the debris into distinct radial spokes.,Voxel
+V0071,Sandstone heave · Full spread,Rupture,Full spread,Lift large stone chunks from a breaking surface. Spread fragments in all directions.,Voxel
+V0072,Sandstone heave · Narrow jets,Rupture,Narrow jets,Lift large stone chunks from a breaking surface. Cluster the flow into three tight jets.,Voxel
+V0073,Sandstone heave · Low fan,Rupture,Low fan,Lift large stone chunks from a breaking surface. Keep the main impulse close to the ground.,Voxel
+V0074,Sandstone heave · Double pulse,Rupture,Double pulse,Lift large stone chunks from a breaking surface. Follow the first release with a smaller second wave.,Voxel
+V0075,Sandstone heave · Vertical plume,Rupture,Vertical plume,Lift large stone chunks from a breaking surface. Bias the movement upward into a tall plume.,Voxel
+V0076,Sandstone heave · Spiral release,Rupture,Spiral release,Lift large stone chunks from a breaking surface. Turn the launch direction over time.,Voxel
+V0077,Sandstone heave · Crossing streams,Rupture,Crossing streams,Lift large stone chunks from a breaking surface. Cross two opposing streams at the origin.,Voxel
+V0078,Sandstone heave · Rippling edge,Rupture,Rippling edge,Lift large stone chunks from a breaking surface. Stagger emission around the perimeter.,Voxel
+V0079,Sandstone heave · Delayed fragments,Rupture,Delayed fragments,Lift large stone chunks from a breaking surface. Send the smaller pieces out after the larger ones.,Voxel
+V0080,Sandstone heave · Radial spokes,Rupture,Radial spokes,Lift large stone chunks from a breaking surface. Separate the debris into distinct radial spokes.,Voxel
+V0081,Slate crack · Full spread,Rupture,Full spread,Lift large stone chunks from a breaking surface. Spread fragments in all directions.,Voxel
+V0082,Slate crack · Narrow jets,Rupture,Narrow jets,Lift large stone chunks from a breaking surface. Cluster the flow into three tight jets.,Voxel
+V0083,Slate crack · Low fan,Rupture,Low fan,Lift large stone chunks from a breaking surface. Keep the main impulse close to the ground.,Voxel
+V0084,Slate crack · Double pulse,Rupture,Double pulse,Lift large stone chunks from a breaking surface. Follow the first release with a smaller second wave.,Voxel
+V0085,Slate crack · Vertical plume,Rupture,Vertical plume,Lift large stone chunks from a breaking surface. Bias the movement upward into a tall plume.,Voxel
+V0086,Slate crack · Spiral release,Rupture,Spiral release,Lift large stone chunks from a breaking surface. Turn the launch direction over time.,Voxel
+V0087,Slate crack · Crossing streams,Rupture,Crossing streams,Lift large stone chunks from a breaking surface. Cross two opposing streams at the origin.,Voxel
+V0088,Slate crack · Rippling edge,Rupture,Rippling edge,Lift large stone chunks from a breaking surface. Stagger emission around the perimeter.,Voxel
+V0089,Slate crack · Delayed fragments,Rupture,Delayed fragments,Lift large stone chunks from a breaking surface. Send the smaller pieces out after the larger ones.,Voxel
+V0090,Slate crack · Radial spokes,Rupture,Radial spokes,Lift large stone chunks from a breaking surface. Separate the debris into distinct radial spokes.,Voxel
+V0091,Obsidian break · Full spread,Rupture,Full spread,Lift large stone chunks from a breaking surface. Spread fragments in all directions.,Voxel
+V0092,Obsidian break · Narrow jets,Rupture,Narrow jets,Lift large stone chunks from a breaking surface. Cluster the flow into three tight jets.,Voxel
+V0093,Obsidian break · Low fan,Rupture,Low fan,Lift large stone chunks from a breaking surface. Keep the main impulse close to the ground.,Voxel
+V0094,Obsidian break · Double pulse,Rupture,Double pulse,Lift large stone chunks from a breaking surface. Follow the first release with a smaller second wave.,Voxel
+V0095,Obsidian break · Vertical plume,Rupture,Vertical plume,Lift large stone chunks from a breaking surface. Bias the movement upward into a tall plume.,Voxel
+V0096,Obsidian break · Spiral release,Rupture,Spiral release,Lift large stone chunks from a breaking surface. Turn the launch direction over time.,Voxel
+V0097,Obsidian break · Crossing streams,Rupture,Crossing streams,Lift large stone chunks from a breaking surface. Cross two opposing streams at the origin.,Voxel
+V0098,Obsidian break · Rippling edge,Rupture,Rippling edge,Lift large stone chunks from a breaking surface. Stagger emission around the perimeter.,Voxel
+V0099,Obsidian break · Delayed fragments,Rupture,Delayed fragments,Lift large stone chunks from a breaking surface. Send the smaller pieces out after the larger ones.,Voxel
+V0100,Obsidian break · Radial spokes,Rupture,Radial spokes,Lift large stone chunks from a breaking surface. Separate the debris into distinct radial spokes.,Voxel
+V0101,Volcanic vent · Full spread,Eruption,Full spread,Vent hot blocks above a bubbling hazard. Spread fragments in all directions.,Voxel
+V0102,Volcanic vent · Narrow jets,Eruption,Narrow jets,Vent hot blocks above a bubbling hazard. Cluster the flow into three tight jets.,Voxel
+V0103,Volcanic vent · Low fan,Eruption,Low fan,Vent hot blocks above a bubbling hazard. Keep the main impulse close to the ground.,Voxel
+V0104,Volcanic vent · Double pulse,Eruption,Double pulse,Vent hot blocks above a bubbling hazard. Follow the first release with a smaller second wave.,Voxel
+V0105,Volcanic vent · Vertical plume,Eruption,Vertical plume,Vent hot blocks above a bubbling hazard. Bias the movement upward into a tall plume.,Voxel
+V0106,Volcanic vent · Spiral release,Eruption,Spiral release,Vent hot blocks above a bubbling hazard. Turn the launch direction over time.,Voxel
+V0107,Volcanic vent · Crossing streams,Eruption,Crossing streams,Vent hot blocks above a bubbling hazard. Cross two opposing streams at the origin.,Voxel
+V0108,Volcanic vent · Rippling edge,Eruption,Rippling edge,Vent hot blocks above a bubbling hazard. Stagger emission around the perimeter.,Voxel
+V0109,Volcanic vent · Delayed fragments,Eruption,Delayed fragments,Vent hot blocks above a bubbling hazard. Send the smaller pieces out after the larger ones.,Voxel
+V0110,Volcanic vent · Radial spokes,Eruption,Radial spokes,Vent hot blocks above a bubbling hazard. Separate the debris into distinct radial spokes.,Voxel
+V0111,Lava jets · Full spread,Eruption,Full spread,Vent hot blocks above a bubbling hazard. Spread fragments in all directions.,Voxel
+V0112,Lava jets · Narrow jets,Eruption,Narrow jets,Vent hot blocks above a bubbling hazard. Cluster the flow into three tight jets.,Voxel
+V0113,Lava jets · Low fan,Eruption,Low fan,Vent hot blocks above a bubbling hazard. Keep the main impulse close to the ground.,Voxel
+V0114,Lava jets · Double pulse,Eruption,Double pulse,Vent hot blocks above a bubbling hazard. Follow the first release with a smaller second wave.,Voxel
+V0115,Lava jets · Vertical plume,Eruption,Vertical plume,Vent hot blocks above a bubbling hazard. Bias the movement upward into a tall plume.,Voxel
+V0116,Lava jets · Spiral release,Eruption,Spiral release,Vent hot blocks above a bubbling hazard. Turn the launch direction over time.,Voxel
+V0117,Lava jets · Crossing streams,Eruption,Crossing streams,Vent hot blocks above a bubbling hazard. Cross two opposing streams at the origin.,Voxel
+V0118,Lava jets · Rippling edge,Eruption,Rippling edge,Vent hot blocks above a bubbling hazard. Stagger emission around the perimeter.,Voxel
+V0119,Lava jets · Delayed fragments,Eruption,Delayed fragments,Vent hot blocks above a bubbling hazard. Send the smaller pieces out after the larger ones.,Voxel
+V0120,Lava jets · Radial spokes,Eruption,Radial spokes,Vent hot blocks above a bubbling hazard. Separate the debris into distinct radial spokes.,Voxel
+V0121,Magma fountain · Full spread,Eruption,Full spread,Vent hot blocks above a bubbling hazard. Spread fragments in all directions.,Voxel
+V0122,Magma fountain · Narrow jets,Eruption,Narrow jets,Vent hot blocks above a bubbling hazard. Cluster the flow into three tight jets.,Voxel
+V0123,Magma fountain · Low fan,Eruption,Low fan,Vent hot blocks above a bubbling hazard. Keep the main impulse close to the ground.,Voxel
+V0124,Magma fountain · Double pulse,Eruption,Double pulse,Vent hot blocks above a bubbling hazard. Follow the first release with a smaller second wave.,Voxel
+V0125,Magma fountain · Vertical plume,Eruption,Vertical plume,Vent hot blocks above a bubbling hazard. Bias the movement upward into a tall plume.,Voxel
+V0126,Magma fountain · Spiral release,Eruption,Spiral release,Vent hot blocks above a bubbling hazard. Turn the launch direction over time.,Voxel
+V0127,Magma fountain · Crossing streams,Eruption,Crossing streams,Vent hot blocks above a bubbling hazard. Cross two opposing streams at the origin.,Voxel
+V0128,Magma fountain · Rippling edge,Eruption,Rippling edge,Vent hot blocks above a bubbling hazard. Stagger emission around the perimeter.,Voxel
+V0129,Magma fountain · Delayed fragments,Eruption,Delayed fragments,Vent hot blocks above a bubbling hazard. Send the smaller pieces out after the larger ones.,Voxel
+V0130,Magma fountain · Radial spokes,Eruption,Radial spokes,Vent hot blocks above a bubbling hazard. Separate the debris into distinct radial spokes.,Voxel
+V0131,Cinder fissure · Full spread,Eruption,Full spread,Vent hot blocks above a bubbling hazard. Spread fragments in all directions.,Voxel
+V0132,Cinder fissure · Narrow jets,Eruption,Narrow jets,Vent hot blocks above a bubbling hazard. Cluster the flow into three tight jets.,Voxel
+V0133,Cinder fissure · Low fan,Eruption,Low fan,Vent hot blocks above a bubbling hazard. Keep the main impulse close to the ground.,Voxel
+V0134,Cinder fissure · Double pulse,Eruption,Double pulse,Vent hot blocks above a bubbling hazard. Follow the first release with a smaller second wave.,Voxel
+V0135,Cinder fissure · Vertical plume,Eruption,Vertical plume,Vent hot blocks above a bubbling hazard. Bias the movement upward into a tall plume.,Voxel
+V0136,Cinder fissure · Spiral release,Eruption,Spiral release,Vent hot blocks above a bubbling hazard. Turn the launch direction over time.,Voxel
+V0137,Cinder fissure · Crossing streams,Eruption,Crossing streams,Vent hot blocks above a bubbling hazard. Cross two opposing streams at the origin.,Voxel
+V0138,Cinder fissure · Rippling edge,Eruption,Rippling edge,Vent hot blocks above a bubbling hazard. Stagger emission around the perimeter.,Voxel
+V0139,Cinder fissure · Delayed fragments,Eruption,Delayed fragments,Vent hot blocks above a bubbling hazard. Send the smaller pieces out after the larger ones.,Voxel
+V0140,Cinder fissure · Radial spokes,Eruption,Radial spokes,Vent hot blocks above a bubbling hazard. Separate the debris into distinct radial spokes.,Voxel
+V0141,Molten caldera · Full spread,Eruption,Full spread,Vent hot blocks above a bubbling hazard. Spread fragments in all directions.,Voxel
+V0142,Molten caldera · Narrow jets,Eruption,Narrow jets,Vent hot blocks above a bubbling hazard. Cluster the flow into three tight jets.,Voxel
+V0143,Molten caldera · Low fan,Eruption,Low fan,Vent hot blocks above a bubbling hazard. Keep the main impulse close to the ground.,Voxel
+V0144,Molten caldera · Double pulse,Eruption,Double pulse,Vent hot blocks above a bubbling hazard. Follow the first release with a smaller second wave.,Voxel
+V0145,Molten caldera · Vertical plume,Eruption,Vertical plume,Vent hot blocks above a bubbling hazard. Bias the movement upward into a tall plume.,Voxel
+V0146,Molten caldera · Spiral release,Eruption,Spiral release,Vent hot blocks above a bubbling hazard. Turn the launch direction over time.,Voxel
+V0147,Molten caldera · Crossing streams,Eruption,Crossing streams,Vent hot blocks above a bubbling hazard. Cross two opposing streams at the origin.,Voxel
+V0148,Molten caldera · Rippling edge,Eruption,Rippling edge,Vent hot blocks above a bubbling hazard. Stagger emission around the perimeter.,Voxel
+V0149,Molten caldera · Delayed fragments,Eruption,Delayed fragments,Vent hot blocks above a bubbling hazard. Send the smaller pieces out after the larger ones.,Voxel
+V0150,Molten caldera · Radial spokes,Eruption,Radial spokes,Vent hot blocks above a bubbling hazard. Separate the debris into distinct radial spokes.,Voxel
+V0151,Deep entry · Full spread,Splash,Full spread,Kick up a crown of water and smaller returning droplets. Spread fragments in all directions.,Voxel
+V0152,Deep entry · Narrow jets,Splash,Narrow jets,Kick up a crown of water and smaller returning droplets. Cluster the flow into three tight jets.,Voxel
+V0153,Deep entry · Low fan,Splash,Low fan,Kick up a crown of water and smaller returning droplets. Keep the main impulse close to the ground.,Voxel
+V0154,Deep entry · Double pulse,Splash,Double pulse,Kick up a crown of water and smaller returning droplets. Follow the first release with a smaller second wave.,Voxel
+V0155,Deep entry · Vertical plume,Splash,Vertical plume,Kick up a crown of water and smaller returning droplets. Bias the movement upward into a tall plume.,Voxel
+V0156,Deep entry · Spiral release,Splash,Spiral release,Kick up a crown of water and smaller returning droplets. Turn the launch direction over time.,Voxel
+V0157,Deep entry · Crossing streams,Splash,Crossing streams,Kick up a crown of water and smaller returning droplets. Cross two opposing streams at the origin.,Voxel
+V0158,Deep entry · Rippling edge,Splash,Rippling edge,Kick up a crown of water and smaller returning droplets. Stagger emission around the perimeter.,Voxel
+V0159,Deep entry · Delayed fragments,Splash,Delayed fragments,Kick up a crown of water and smaller returning droplets. Send the smaller pieces out after the larger ones.,Voxel
+V0160,Deep entry · Radial spokes,Splash,Radial spokes,Kick up a crown of water and smaller returning droplets. Separate the debris into distinct radial spokes.,Voxel
+V0161,Shallow splash · Full spread,Splash,Full spread,Kick up a crown of water and smaller returning droplets. Spread fragments in all directions.,Voxel
+V0162,Shallow splash · Narrow jets,Splash,Narrow jets,Kick up a crown of water and smaller returning droplets. Cluster the flow into three tight jets.,Voxel
+V0163,Shallow splash · Low fan,Splash,Low fan,Kick up a crown of water and smaller returning droplets. Keep the main impulse close to the ground.,Voxel
+V0164,Shallow splash · Double pulse,Splash,Double pulse,Kick up a crown of water and smaller returning droplets. Follow the first release with a smaller second wave.,Voxel
+V0165,Shallow splash · Vertical plume,Splash,Vertical plume,Kick up a crown of water and smaller returning droplets. Bias the movement upward into a tall plume.,Voxel
+V0166,Shallow splash · Spiral release,Splash,Spiral release,Kick up a crown of water and smaller returning droplets. Turn the launch direction over time.,Voxel
+V0167,Shallow splash · Crossing streams,Splash,Crossing streams,Kick up a crown of water and smaller returning droplets. Cross two opposing streams at the origin.,Voxel
+V0168,Shallow splash · Rippling edge,Splash,Rippling edge,Kick up a crown of water and smaller returning droplets. Stagger emission around the perimeter.,Voxel
+V0169,Shallow splash · Delayed fragments,Splash,Delayed fragments,Kick up a crown of water and smaller returning droplets. Send the smaller pieces out after the larger ones.,Voxel
+V0170,Shallow splash · Radial spokes,Splash,Radial spokes,Kick up a crown of water and smaller returning droplets. Separate the debris into distinct radial spokes.,Voxel
+V0171,Tidal splash · Full spread,Splash,Full spread,Kick up a crown of water and smaller returning droplets. Spread fragments in all directions.,Voxel
+V0172,Tidal splash · Narrow jets,Splash,Narrow jets,Kick up a crown of water and smaller returning droplets. Cluster the flow into three tight jets.,Voxel
+V0173,Tidal splash · Low fan,Splash,Low fan,Kick up a crown of water and smaller returning droplets. Keep the main impulse close to the ground.,Voxel
+V0174,Tidal splash · Double pulse,Splash,Double pulse,Kick up a crown of water and smaller returning droplets. Follow the first release with a smaller second wave.,Voxel
+V0175,Tidal splash · Vertical plume,Splash,Vertical plume,Kick up a crown of water and smaller returning droplets. Bias the movement upward into a tall plume.,Voxel
+V0176,Tidal splash · Spiral release,Splash,Spiral release,Kick up a crown of water and smaller returning droplets. Turn the launch direction over time.,Voxel
+V0177,Tidal splash · Crossing streams,Splash,Crossing streams,Kick up a crown of water and smaller returning droplets. Cross two opposing streams at the origin.,Voxel
+V0178,Tidal splash · Rippling edge,Splash,Rippling edge,Kick up a crown of water and smaller returning droplets. Stagger emission around the perimeter.,Voxel
+V0179,Tidal splash · Delayed fragments,Splash,Delayed fragments,Kick up a crown of water and smaller returning droplets. Send the smaller pieces out after the larger ones.,Voxel
+V0180,Tidal splash · Radial spokes,Splash,Radial spokes,Kick up a crown of water and smaller returning droplets. Separate the debris into distinct radial spokes.,Voxel
+V0181,Wake burst · Full spread,Splash,Full spread,Kick up a crown of water and smaller returning droplets. Spread fragments in all directions.,Voxel
+V0182,Wake burst · Narrow jets,Splash,Narrow jets,Kick up a crown of water and smaller returning droplets. Cluster the flow into three tight jets.,Voxel
+V0183,Wake burst · Low fan,Splash,Low fan,Kick up a crown of water and smaller returning droplets. Keep the main impulse close to the ground.,Voxel
+V0184,Wake burst · Double pulse,Splash,Double pulse,Kick up a crown of water and smaller returning droplets. Follow the first release with a smaller second wave.,Voxel
+V0185,Wake burst · Vertical plume,Splash,Vertical plume,Kick up a crown of water and smaller returning droplets. Bias the movement upward into a tall plume.,Voxel
+V0186,Wake burst · Spiral release,Splash,Spiral release,Kick up a crown of water and smaller returning droplets. Turn the launch direction over time.,Voxel
+V0187,Wake burst · Crossing streams,Splash,Crossing streams,Kick up a crown of water and smaller returning droplets. Cross two opposing streams at the origin.,Voxel
+V0188,Wake burst · Rippling edge,Splash,Rippling edge,Kick up a crown of water and smaller returning droplets. Stagger emission around the perimeter.,Voxel
+V0189,Wake burst · Delayed fragments,Splash,Delayed fragments,Kick up a crown of water and smaller returning droplets. Send the smaller pieces out after the larger ones.,Voxel
+V0190,Wake burst · Radial spokes,Splash,Radial spokes,Kick up a crown of water and smaller returning droplets. Separate the debris into distinct radial spokes.,Voxel
+V0191,Falls spray · Full spread,Splash,Full spread,Kick up a crown of water and smaller returning droplets. Spread fragments in all directions.,Voxel
+V0192,Falls spray · Narrow jets,Splash,Narrow jets,Kick up a crown of water and smaller returning droplets. Cluster the flow into three tight jets.,Voxel
+V0193,Falls spray · Low fan,Splash,Low fan,Kick up a crown of water and smaller returning droplets. Keep the main impulse close to the ground.,Voxel
+V0194,Falls spray · Double pulse,Splash,Double pulse,Kick up a crown of water and smaller returning droplets. Follow the first release with a smaller second wave.,Voxel
+V0195,Falls spray · Vertical plume,Splash,Vertical plume,Kick up a crown of water and smaller returning droplets. Bias the movement upward into a tall plume.,Voxel
+V0196,Falls spray · Spiral release,Splash,Spiral release,Kick up a crown of water and smaller returning droplets. Turn the launch direction over time.,Voxel
+V0197,Falls spray · Crossing streams,Splash,Crossing streams,Kick up a crown of water and smaller returning droplets. Cross two opposing streams at the origin.,Voxel
+V0198,Falls spray · Rippling edge,Splash,Rippling edge,Kick up a crown of water and smaller returning droplets. Stagger emission around the perimeter.,Voxel
+V0199,Falls spray · Delayed fragments,Splash,Delayed fragments,Kick up a crown of water and smaller returning droplets. Send the smaller pieces out after the larger ones.,Voxel
+V0200,Falls spray · Radial spokes,Splash,Radial spokes,Kick up a crown of water and smaller returning droplets. Separate the debris into distinct radial spokes.,Voxel
+V0201,Ice burst · Full spread,Freeze,Full spread,Break a frozen layer into thick chunks and sharp glints. Spread fragments in all directions.,Voxel
+V0202,Ice burst · Narrow jets,Freeze,Narrow jets,Break a frozen layer into thick chunks and sharp glints. Cluster the flow into three tight jets.,Voxel
+V0203,Ice burst · Low fan,Freeze,Low fan,Break a frozen layer into thick chunks and sharp glints. Keep the main impulse close to the ground.,Voxel
+V0204,Ice burst · Double pulse,Freeze,Double pulse,Break a frozen layer into thick chunks and sharp glints. Follow the first release with a smaller second wave.,Voxel
+V0205,Ice burst · Vertical plume,Freeze,Vertical plume,Break a frozen layer into thick chunks and sharp glints. Bias the movement upward into a tall plume.,Voxel
+V0206,Ice burst · Spiral release,Freeze,Spiral release,Break a frozen layer into thick chunks and sharp glints. Turn the launch direction over time.,Voxel
+V0207,Ice burst · Crossing streams,Freeze,Crossing streams,Break a frozen layer into thick chunks and sharp glints. Cross two opposing streams at the origin.,Voxel
+V0208,Ice burst · Rippling edge,Freeze,Rippling edge,Break a frozen layer into thick chunks and sharp glints. Stagger emission around the perimeter.,Voxel
+V0209,Ice burst · Delayed fragments,Freeze,Delayed fragments,Break a frozen layer into thick chunks and sharp glints. Send the smaller pieces out after the larger ones.,Voxel
+V0210,Ice burst · Radial spokes,Freeze,Radial spokes,Break a frozen layer into thick chunks and sharp glints. Separate the debris into distinct radial spokes.,Voxel
+V0211,Frost bloom · Full spread,Freeze,Full spread,Break a frozen layer into thick chunks and sharp glints. Spread fragments in all directions.,Voxel
+V0212,Frost bloom · Narrow jets,Freeze,Narrow jets,Break a frozen layer into thick chunks and sharp glints. Cluster the flow into three tight jets.,Voxel
+V0213,Frost bloom · Low fan,Freeze,Low fan,Break a frozen layer into thick chunks and sharp glints. Keep the main impulse close to the ground.,Voxel
+V0214,Frost bloom · Double pulse,Freeze,Double pulse,Break a frozen layer into thick chunks and sharp glints. Follow the first release with a smaller second wave.,Voxel
+V0215,Frost bloom · Vertical plume,Freeze,Vertical plume,Break a frozen layer into thick chunks and sharp glints. Bias the movement upward into a tall plume.,Voxel
+V0216,Frost bloom · Spiral release,Freeze,Spiral release,Break a frozen layer into thick chunks and sharp glints. Turn the launch direction over time.,Voxel
+V0217,Frost bloom · Crossing streams,Freeze,Crossing streams,Break a frozen layer into thick chunks and sharp glints. Cross two opposing streams at the origin.,Voxel
+V0218,Frost bloom · Rippling edge,Freeze,Rippling edge,Break a frozen layer into thick chunks and sharp glints. Stagger emission around the perimeter.,Voxel
+V0219,Frost bloom · Delayed fragments,Freeze,Delayed fragments,Break a frozen layer into thick chunks and sharp glints. Send the smaller pieces out after the larger ones.,Voxel
+V0220,Frost bloom · Radial spokes,Freeze,Radial spokes,Break a frozen layer into thick chunks and sharp glints. Separate the debris into distinct radial spokes.,Voxel
+V0221,Glacier split · Full spread,Freeze,Full spread,Break a frozen layer into thick chunks and sharp glints. Spread fragments in all directions.,Voxel
+V0222,Glacier split · Narrow jets,Freeze,Narrow jets,Break a frozen layer into thick chunks and sharp glints. Cluster the flow into three tight jets.,Voxel
+V0223,Glacier split · Low fan,Freeze,Low fan,Break a frozen layer into thick chunks and sharp glints. Keep the main impulse close to the ground.,Voxel
+V0224,Glacier split · Double pulse,Freeze,Double pulse,Break a frozen layer into thick chunks and sharp glints. Follow the first release with a smaller second wave.,Voxel
+V0225,Glacier split · Vertical plume,Freeze,Vertical plume,Break a frozen layer into thick chunks and sharp glints. Bias the movement upward into a tall plume.,Voxel
+V0226,Glacier split · Spiral release,Freeze,Spiral release,Break a frozen layer into thick chunks and sharp glints. Turn the launch direction over time.,Voxel
+V0227,Glacier split · Crossing streams,Freeze,Crossing streams,Break a frozen layer into thick chunks and sharp glints. Cross two opposing streams at the origin.,Voxel
+V0228,Glacier split · Rippling edge,Freeze,Rippling edge,Break a frozen layer into thick chunks and sharp glints. Stagger emission around the perimeter.,Voxel
+V0229,Glacier split · Delayed fragments,Freeze,Delayed fragments,Break a frozen layer into thick chunks and sharp glints. Send the smaller pieces out after the larger ones.,Voxel
+V0230,Glacier split · Radial spokes,Freeze,Radial spokes,Break a frozen layer into thick chunks and sharp glints. Separate the debris into distinct radial spokes.,Voxel
+V0231,Shattering hail · Full spread,Freeze,Full spread,Break a frozen layer into thick chunks and sharp glints. Spread fragments in all directions.,Voxel
+V0232,Shattering hail · Narrow jets,Freeze,Narrow jets,Break a frozen layer into thick chunks and sharp glints. Cluster the flow into three tight jets.,Voxel
+V0233,Shattering hail · Low fan,Freeze,Low fan,Break a frozen layer into thick chunks and sharp glints. Keep the main impulse close to the ground.,Voxel
+V0234,Shattering hail · Double pulse,Freeze,Double pulse,Break a frozen layer into thick chunks and sharp glints. Follow the first release with a smaller second wave.,Voxel
+V0235,Shattering hail · Vertical plume,Freeze,Vertical plume,Break a frozen layer into thick chunks and sharp glints. Bias the movement upward into a tall plume.,Voxel
+V0236,Shattering hail · Spiral release,Freeze,Spiral release,Break a frozen layer into thick chunks and sharp glints. Turn the launch direction over time.,Voxel
+V0237,Shattering hail · Crossing streams,Freeze,Crossing streams,Break a frozen layer into thick chunks and sharp glints. Cross two opposing streams at the origin.,Voxel
+V0238,Shattering hail · Rippling edge,Freeze,Rippling edge,Break a frozen layer into thick chunks and sharp glints. Stagger emission around the perimeter.,Voxel
+V0239,Shattering hail · Delayed fragments,Freeze,Delayed fragments,Break a frozen layer into thick chunks and sharp glints. Send the smaller pieces out after the larger ones.,Voxel
+V0240,Shattering hail · Radial spokes,Freeze,Radial spokes,Break a frozen layer into thick chunks and sharp glints. Separate the debris into distinct radial spokes.,Voxel
+V0241,Frozen lake · Full spread,Freeze,Full spread,Break a frozen layer into thick chunks and sharp glints. Spread fragments in all directions.,Voxel
+V0242,Frozen lake · Narrow jets,Freeze,Narrow jets,Break a frozen layer into thick chunks and sharp glints. Cluster the flow into three tight jets.,Voxel
+V0243,Frozen lake · Low fan,Freeze,Low fan,Break a frozen layer into thick chunks and sharp glints. Keep the main impulse close to the ground.,Voxel
+V0244,Frozen lake · Double pulse,Freeze,Double pulse,Break a frozen layer into thick chunks and sharp glints. Follow the first release with a smaller second wave.,Voxel
+V0245,Frozen lake · Vertical plume,Freeze,Vertical plume,Break a frozen layer into thick chunks and sharp glints. Bias the movement upward into a tall plume.,Voxel
+V0246,Frozen lake · Spiral release,Freeze,Spiral release,Break a frozen layer into thick chunks and sharp glints. Turn the launch direction over time.,Voxel
+V0247,Frozen lake · Crossing streams,Freeze,Crossing streams,Break a frozen layer into thick chunks and sharp glints. Cross two opposing streams at the origin.,Voxel
+V0248,Frozen lake · Rippling edge,Freeze,Rippling edge,Break a frozen layer into thick chunks and sharp glints. Stagger emission around the perimeter.,Voxel
+V0249,Frozen lake · Delayed fragments,Freeze,Delayed fragments,Break a frozen layer into thick chunks and sharp glints. Send the smaller pieces out after the larger ones.,Voxel
+V0250,Frozen lake · Radial spokes,Freeze,Radial spokes,Break a frozen layer into thick chunks and sharp glints. Separate the debris into distinct radial spokes.,Voxel
+V0251,Cave collapse · Full spread,Crumble,Full spread,Drop fractured rubble onto a surface with secondary chips. Spread fragments in all directions.,Voxel
+V0252,Cave collapse · Narrow jets,Crumble,Narrow jets,Drop fractured rubble onto a surface with secondary chips. Cluster the flow into three tight jets.,Voxel
+V0253,Cave collapse · Low fan,Crumble,Low fan,Drop fractured rubble onto a surface with secondary chips. Keep the main impulse close to the ground.,Voxel
+V0254,Cave collapse · Double pulse,Crumble,Double pulse,Drop fractured rubble onto a surface with secondary chips. Follow the first release with a smaller second wave.,Voxel
+V0255,Cave collapse · Vertical plume,Crumble,Vertical plume,Drop fractured rubble onto a surface with secondary chips. Bias the movement upward into a tall plume.,Voxel
+V0256,Cave collapse · Spiral release,Crumble,Spiral release,Drop fractured rubble onto a surface with secondary chips. Turn the launch direction over time.,Voxel
+V0257,Cave collapse · Crossing streams,Crumble,Crossing streams,Drop fractured rubble onto a surface with secondary chips. Cross two opposing streams at the origin.,Voxel
+V0258,Cave collapse · Rippling edge,Crumble,Rippling edge,Drop fractured rubble onto a surface with secondary chips. Stagger emission around the perimeter.,Voxel
+V0259,Cave collapse · Delayed fragments,Crumble,Delayed fragments,Drop fractured rubble onto a surface with secondary chips. Send the smaller pieces out after the larger ones.,Voxel
+V0260,Cave collapse · Radial spokes,Crumble,Radial spokes,Drop fractured rubble onto a surface with secondary chips. Separate the debris into distinct radial spokes.,Voxel
+V0261,Ceiling fall · Full spread,Crumble,Full spread,Drop fractured rubble onto a surface with secondary chips. Spread fragments in all directions.,Voxel
+V0262,Ceiling fall · Narrow jets,Crumble,Narrow jets,Drop fractured rubble onto a surface with secondary chips. Cluster the flow into three tight jets.,Voxel
+V0263,Ceiling fall · Low fan,Crumble,Low fan,Drop fractured rubble onto a surface with secondary chips. Keep the main impulse close to the ground.,Voxel
+V0264,Ceiling fall · Double pulse,Crumble,Double pulse,Drop fractured rubble onto a surface with secondary chips. Follow the first release with a smaller second wave.,Voxel
+V0265,Ceiling fall · Vertical plume,Crumble,Vertical plume,Drop fractured rubble onto a surface with secondary chips. Bias the movement upward into a tall plume.,Voxel
+V0266,Ceiling fall · Spiral release,Crumble,Spiral release,Drop fractured rubble onto a surface with secondary chips. Turn the launch direction over time.,Voxel
+V0267,Ceiling fall · Crossing streams,Crumble,Crossing streams,Drop fractured rubble onto a surface with secondary chips. Cross two opposing streams at the origin.,Voxel
+V0268,Ceiling fall · Rippling edge,Crumble,Rippling edge,Drop fractured rubble onto a surface with secondary chips. Stagger emission around the perimeter.,Voxel
+V0269,Ceiling fall · Delayed fragments,Crumble,Delayed fragments,Drop fractured rubble onto a surface with secondary chips. Send the smaller pieces out after the larger ones.,Voxel
+V0270,Ceiling fall · Radial spokes,Crumble,Radial spokes,Drop fractured rubble onto a surface with secondary chips. Separate the debris into distinct radial spokes.,Voxel
+V0271,Brick collapse · Full spread,Crumble,Full spread,Drop fractured rubble onto a surface with secondary chips. Spread fragments in all directions.,Voxel
+V0272,Brick collapse · Narrow jets,Crumble,Narrow jets,Drop fractured rubble onto a surface with secondary chips. Cluster the flow into three tight jets.,Voxel
+V0273,Brick collapse · Low fan,Crumble,Low fan,Drop fractured rubble onto a surface with secondary chips. Keep the main impulse close to the ground.,Voxel
+V0274,Brick collapse · Double pulse,Crumble,Double pulse,Drop fractured rubble onto a surface with secondary chips. Follow the first release with a smaller second wave.,Voxel
+V0275,Brick collapse · Vertical plume,Crumble,Vertical plume,Drop fractured rubble onto a surface with secondary chips. Bias the movement upward into a tall plume.,Voxel
+V0276,Brick collapse · Spiral release,Crumble,Spiral release,Drop fractured rubble onto a surface with secondary chips. Turn the launch direction over time.,Voxel
+V0277,Brick collapse · Crossing streams,Crumble,Crossing streams,Drop fractured rubble onto a surface with secondary chips. Cross two opposing streams at the origin.,Voxel
+V0278,Brick collapse · Rippling edge,Crumble,Rippling edge,Drop fractured rubble onto a surface with secondary chips. Stagger emission around the perimeter.,Voxel
+V0279,Brick collapse · Delayed fragments,Crumble,Delayed fragments,Drop fractured rubble onto a surface with secondary chips. Send the smaller pieces out after the larger ones.,Voxel
+V0280,Brick collapse · Radial spokes,Crumble,Radial spokes,Drop fractured rubble onto a surface with secondary chips. Separate the debris into distinct radial spokes.,Voxel
+V0281,Gravel spill · Full spread,Crumble,Full spread,Drop fractured rubble onto a surface with secondary chips. Spread fragments in all directions.,Voxel
+V0282,Gravel spill · Narrow jets,Crumble,Narrow jets,Drop fractured rubble onto a surface with secondary chips. Cluster the flow into three tight jets.,Voxel
+V0283,Gravel spill · Low fan,Crumble,Low fan,Drop fractured rubble onto a surface with secondary chips. Keep the main impulse close to the ground.,Voxel
+V0284,Gravel spill · Double pulse,Crumble,Double pulse,Drop fractured rubble onto a surface with secondary chips. Follow the first release with a smaller second wave.,Voxel
+V0285,Gravel spill · Vertical plume,Crumble,Vertical plume,Drop fractured rubble onto a surface with secondary chips. Bias the movement upward into a tall plume.,Voxel
+V0286,Gravel spill · Spiral release,Crumble,Spiral release,Drop fractured rubble onto a surface with secondary chips. Turn the launch direction over time.,Voxel
+V0287,Gravel spill · Crossing streams,Crumble,Crossing streams,Drop fractured rubble onto a surface with secondary chips. Cross two opposing streams at the origin.,Voxel
+V0288,Gravel spill · Rippling edge,Crumble,Rippling edge,Drop fractured rubble onto a surface with secondary chips. Stagger emission around the perimeter.,Voxel
+V0289,Gravel spill · Delayed fragments,Crumble,Delayed fragments,Drop fractured rubble onto a surface with secondary chips. Send the smaller pieces out after the larger ones.,Voxel
+V0290,Gravel spill · Radial spokes,Crumble,Radial spokes,Drop fractured rubble onto a surface with secondary chips. Separate the debris into distinct radial spokes.,Voxel
+V0291,Crystal cavern · Full spread,Crumble,Full spread,Drop fractured rubble onto a surface with secondary chips. Spread fragments in all directions.,Voxel
+V0292,Crystal cavern · Narrow jets,Crumble,Narrow jets,Drop fractured rubble onto a surface with secondary chips. Cluster the flow into three tight jets.,Voxel
+V0293,Crystal cavern · Low fan,Crumble,Low fan,Drop fractured rubble onto a surface with secondary chips. Keep the main impulse close to the ground.,Voxel
+V0294,Crystal cavern · Double pulse,Crumble,Double pulse,Drop fractured rubble onto a surface with secondary chips. Follow the first release with a smaller second wave.,Voxel
+V0295,Crystal cavern · Vertical plume,Crumble,Vertical plume,Drop fractured rubble onto a surface with secondary chips. Bias the movement upward into a tall plume.,Voxel
+V0296,Crystal cavern · Spiral release,Crumble,Spiral release,Drop fractured rubble onto a surface with secondary chips. Turn the launch direction over time.,Voxel
+V0297,Crystal cavern · Crossing streams,Crumble,Crossing streams,Drop fractured rubble onto a surface with secondary chips. Cross two opposing streams at the origin.,Voxel
+V0298,Crystal cavern · Rippling edge,Crumble,Rippling edge,Drop fractured rubble onto a surface with secondary chips. Stagger emission around the perimeter.,Voxel
+V0299,Crystal cavern · Delayed fragments,Crumble,Delayed fragments,Drop fractured rubble onto a surface with secondary chips. Send the smaller pieces out after the larger ones.,Voxel
+V0300,Crystal cavern · Radial spokes,Crumble,Radial spokes,Drop fractured rubble onto a surface with secondary chips. Separate the debris into distinct radial spokes.,Voxel
+V0301,Landing wave · Full spread,Shockwave,Full spread,Send a ground-hugging pressure wave across a surface. Spread fragments in all directions.,Voxel
+V0302,Landing wave · Narrow jets,Shockwave,Narrow jets,Send a ground-hugging pressure wave across a surface. Cluster the flow into three tight jets.,Voxel
+V0303,Landing wave · Low fan,Shockwave,Low fan,Send a ground-hugging pressure wave across a surface. Keep the main impulse close to the ground.,Voxel
+V0304,Landing wave · Double pulse,Shockwave,Double pulse,Send a ground-hugging pressure wave across a surface. Follow the first release with a smaller second wave.,Voxel
+V0305,Landing wave · Vertical plume,Shockwave,Vertical plume,Send a ground-hugging pressure wave across a surface. Bias the movement upward into a tall plume.,Voxel
+V0306,Landing wave · Spiral release,Shockwave,Spiral release,Send a ground-hugging pressure wave across a surface. Turn the launch direction over time.,Voxel
+V0307,Landing wave · Crossing streams,Shockwave,Crossing streams,Send a ground-hugging pressure wave across a surface. Cross two opposing streams at the origin.,Voxel
+V0308,Landing wave · Rippling edge,Shockwave,Rippling edge,Send a ground-hugging pressure wave across a surface. Stagger emission around the perimeter.,Voxel
+V0309,Landing wave · Delayed fragments,Shockwave,Delayed fragments,Send a ground-hugging pressure wave across a surface. Send the smaller pieces out after the larger ones.,Voxel
+V0310,Landing wave · Radial spokes,Shockwave,Radial spokes,Send a ground-hugging pressure wave across a surface. Separate the debris into distinct radial spokes.,Voxel
+V0311,Seismic ring · Full spread,Shockwave,Full spread,Send a ground-hugging pressure wave across a surface. Spread fragments in all directions.,Voxel
+V0312,Seismic ring · Narrow jets,Shockwave,Narrow jets,Send a ground-hugging pressure wave across a surface. Cluster the flow into three tight jets.,Voxel
+V0313,Seismic ring · Low fan,Shockwave,Low fan,Send a ground-hugging pressure wave across a surface. Keep the main impulse close to the ground.,Voxel
+V0314,Seismic ring · Double pulse,Shockwave,Double pulse,Send a ground-hugging pressure wave across a surface. Follow the first release with a smaller second wave.,Voxel
+V0315,Seismic ring · Vertical plume,Shockwave,Vertical plume,Send a ground-hugging pressure wave across a surface. Bias the movement upward into a tall plume.,Voxel
+V0316,Seismic ring · Spiral release,Shockwave,Spiral release,Send a ground-hugging pressure wave across a surface. Turn the launch direction over time.,Voxel
+V0317,Seismic ring · Crossing streams,Shockwave,Crossing streams,Send a ground-hugging pressure wave across a surface. Cross two opposing streams at the origin.,Voxel
+V0318,Seismic ring · Rippling edge,Shockwave,Rippling edge,Send a ground-hugging pressure wave across a surface. Stagger emission around the perimeter.,Voxel
+V0319,Seismic ring · Delayed fragments,Shockwave,Delayed fragments,Send a ground-hugging pressure wave across a surface. Send the smaller pieces out after the larger ones.,Voxel
+V0320,Seismic ring · Radial spokes,Shockwave,Radial spokes,Send a ground-hugging pressure wave across a surface. Separate the debris into distinct radial spokes.,Voxel
+V0321,Sonic front · Full spread,Shockwave,Full spread,Send a ground-hugging pressure wave across a surface. Spread fragments in all directions.,Voxel
+V0322,Sonic front · Narrow jets,Shockwave,Narrow jets,Send a ground-hugging pressure wave across a surface. Cluster the flow into three tight jets.,Voxel
+V0323,Sonic front · Low fan,Shockwave,Low fan,Send a ground-hugging pressure wave across a surface. Keep the main impulse close to the ground.,Voxel
+V0324,Sonic front · Double pulse,Shockwave,Double pulse,Send a ground-hugging pressure wave across a surface. Follow the first release with a smaller second wave.,Voxel
+V0325,Sonic front · Vertical plume,Shockwave,Vertical plume,Send a ground-hugging pressure wave across a surface. Bias the movement upward into a tall plume.,Voxel
+V0326,Sonic front · Spiral release,Shockwave,Spiral release,Send a ground-hugging pressure wave across a surface. Turn the launch direction over time.,Voxel
+V0327,Sonic front · Crossing streams,Shockwave,Crossing streams,Send a ground-hugging pressure wave across a surface. Cross two opposing streams at the origin.,Voxel
+V0328,Sonic front · Rippling edge,Shockwave,Rippling edge,Send a ground-hugging pressure wave across a surface. Stagger emission around the perimeter.,Voxel
+V0329,Sonic front · Delayed fragments,Shockwave,Delayed fragments,Send a ground-hugging pressure wave across a surface. Send the smaller pieces out after the larger ones.,Voxel
+V0330,Sonic front · Radial spokes,Shockwave,Radial spokes,Send a ground-hugging pressure wave across a surface. Separate the debris into distinct radial spokes.,Voxel
+V0331,Rolling tremor · Full spread,Shockwave,Full spread,Send a ground-hugging pressure wave across a surface. Spread fragments in all directions.,Voxel
+V0332,Rolling tremor · Narrow jets,Shockwave,Narrow jets,Send a ground-hugging pressure wave across a surface. Cluster the flow into three tight jets.,Voxel
+V0333,Rolling tremor · Low fan,Shockwave,Low fan,Send a ground-hugging pressure wave across a surface. Keep the main impulse close to the ground.,Voxel
+V0334,Rolling tremor · Double pulse,Shockwave,Double pulse,Send a ground-hugging pressure wave across a surface. Follow the first release with a smaller second wave.,Voxel
+V0335,Rolling tremor · Vertical plume,Shockwave,Vertical plume,Send a ground-hugging pressure wave across a surface. Bias the movement upward into a tall plume.,Voxel
+V0336,Rolling tremor · Spiral release,Shockwave,Spiral release,Send a ground-hugging pressure wave across a surface. Turn the launch direction over time.,Voxel
+V0337,Rolling tremor · Crossing streams,Shockwave,Crossing streams,Send a ground-hugging pressure wave across a surface. Cross two opposing streams at the origin.,Voxel
+V0338,Rolling tremor · Rippling edge,Shockwave,Rippling edge,Send a ground-hugging pressure wave across a surface. Stagger emission around the perimeter.,Voxel
+V0339,Rolling tremor · Delayed fragments,Shockwave,Delayed fragments,Send a ground-hugging pressure wave across a surface. Send the smaller pieces out after the larger ones.,Voxel
+V0340,Rolling tremor · Radial spokes,Shockwave,Radial spokes,Send a ground-hugging pressure wave across a surface. Separate the debris into distinct radial spokes.,Voxel
+V0341,Echo rings · Full spread,Shockwave,Full spread,Send a ground-hugging pressure wave across a surface. Spread fragments in all directions.,Voxel
+V0342,Echo rings · Narrow jets,Shockwave,Narrow jets,Send a ground-hugging pressure wave across a surface. Cluster the flow into three tight jets.,Voxel
+V0343,Echo rings · Low fan,Shockwave,Low fan,Send a ground-hugging pressure wave across a surface. Keep the main impulse close to the ground.,Voxel
+V0344,Echo rings · Double pulse,Shockwave,Double pulse,Send a ground-hugging pressure wave across a surface. Follow the first release with a smaller second wave.,Voxel
+V0345,Echo rings · Vertical plume,Shockwave,Vertical plume,Send a ground-hugging pressure wave across a surface. Bias the movement upward into a tall plume.,Voxel
+V0346,Echo rings · Spiral release,Shockwave,Spiral release,Send a ground-hugging pressure wave across a surface. Turn the launch direction over time.,Voxel
+V0347,Echo rings · Crossing streams,Shockwave,Crossing streams,Send a ground-hugging pressure wave across a surface. Cross two opposing streams at the origin.,Voxel
+V0348,Echo rings · Rippling edge,Shockwave,Rippling edge,Send a ground-hugging pressure wave across a surface. Stagger emission around the perimeter.,Voxel
+V0349,Echo rings · Delayed fragments,Shockwave,Delayed fragments,Send a ground-hugging pressure wave across a surface. Send the smaller pieces out after the larger ones.,Voxel
+V0350,Echo rings · Radial spokes,Shockwave,Radial spokes,Send a ground-hugging pressure wave across a surface. Separate the debris into distinct radial spokes.,Voxel
+V0351,Vacuum pull · Full spread,Suction,Full spread,Draw drifting material toward a shrinking center. Spread fragments in all directions.,Voxel
+V0352,Vacuum pull · Narrow jets,Suction,Narrow jets,Draw drifting material toward a shrinking center. Cluster the flow into three tight jets.,Voxel
+V0353,Vacuum pull · Low fan,Suction,Low fan,Draw drifting material toward a shrinking center. Keep the main impulse close to the ground.,Voxel
+V0354,Vacuum pull · Double pulse,Suction,Double pulse,Draw drifting material toward a shrinking center. Follow the first release with a smaller second wave.,Voxel
+V0355,Vacuum pull · Vertical plume,Suction,Vertical plume,Draw drifting material toward a shrinking center. Bias the movement upward into a tall plume.,Voxel
+V0356,Vacuum pull · Spiral release,Suction,Spiral release,Draw drifting material toward a shrinking center. Turn the launch direction over time.,Voxel
+V0357,Vacuum pull · Crossing streams,Suction,Crossing streams,Draw drifting material toward a shrinking center. Cross two opposing streams at the origin.,Voxel
+V0358,Vacuum pull · Rippling edge,Suction,Rippling edge,Draw drifting material toward a shrinking center. Stagger emission around the perimeter.,Voxel
+V0359,Vacuum pull · Delayed fragments,Suction,Delayed fragments,Draw drifting material toward a shrinking center. Send the smaller pieces out after the larger ones.,Voxel
+V0360,Vacuum pull · Radial spokes,Suction,Radial spokes,Draw drifting material toward a shrinking center. Separate the debris into distinct radial spokes.,Voxel
+V0361,Gravity pocket · Full spread,Suction,Full spread,Draw drifting material toward a shrinking center. Spread fragments in all directions.,Voxel
+V0362,Gravity pocket · Narrow jets,Suction,Narrow jets,Draw drifting material toward a shrinking center. Cluster the flow into three tight jets.,Voxel
+V0363,Gravity pocket · Low fan,Suction,Low fan,Draw drifting material toward a shrinking center. Keep the main impulse close to the ground.,Voxel
+V0364,Gravity pocket · Double pulse,Suction,Double pulse,Draw drifting material toward a shrinking center. Follow the first release with a smaller second wave.,Voxel
+V0365,Gravity pocket · Vertical plume,Suction,Vertical plume,Draw drifting material toward a shrinking center. Bias the movement upward into a tall plume.,Voxel
+V0366,Gravity pocket · Spiral release,Suction,Spiral release,Draw drifting material toward a shrinking center. Turn the launch direction over time.,Voxel
+V0367,Gravity pocket · Crossing streams,Suction,Crossing streams,Draw drifting material toward a shrinking center. Cross two opposing streams at the origin.,Voxel
+V0368,Gravity pocket · Rippling edge,Suction,Rippling edge,Draw drifting material toward a shrinking center. Stagger emission around the perimeter.,Voxel
+V0369,Gravity pocket · Delayed fragments,Suction,Delayed fragments,Draw drifting material toward a shrinking center. Send the smaller pieces out after the larger ones.,Voxel
+V0370,Gravity pocket · Radial spokes,Suction,Radial spokes,Draw drifting material toward a shrinking center. Separate the debris into distinct radial spokes.,Voxel
+V0371,Side intake · Full spread,Suction,Full spread,Draw drifting material toward a shrinking center. Spread fragments in all directions.,Voxel
+V0372,Side intake · Narrow jets,Suction,Narrow jets,Draw drifting material toward a shrinking center. Cluster the flow into three tight jets.,Voxel
+V0373,Side intake · Low fan,Suction,Low fan,Draw drifting material toward a shrinking center. Keep the main impulse close to the ground.,Voxel
+V0374,Side intake · Double pulse,Suction,Double pulse,Draw drifting material toward a shrinking center. Follow the first release with a smaller second wave.,Voxel
+V0375,Side intake · Vertical plume,Suction,Vertical plume,Draw drifting material toward a shrinking center. Bias the movement upward into a tall plume.,Voxel
+V0376,Side intake · Spiral release,Suction,Spiral release,Draw drifting material toward a shrinking center. Turn the launch direction over time.,Voxel
+V0377,Side intake · Crossing streams,Suction,Crossing streams,Draw drifting material toward a shrinking center. Cross two opposing streams at the origin.,Voxel
+V0378,Side intake · Rippling edge,Suction,Rippling edge,Draw drifting material toward a shrinking center. Stagger emission around the perimeter.,Voxel
+V0379,Side intake · Delayed fragments,Suction,Delayed fragments,Draw drifting material toward a shrinking center. Send the smaller pieces out after the larger ones.,Voxel
+V0380,Side intake · Radial spokes,Suction,Radial spokes,Draw drifting material toward a shrinking center. Separate the debris into distinct radial spokes.,Voxel
+V0381,Rolling siphon · Full spread,Suction,Full spread,Draw drifting material toward a shrinking center. Spread fragments in all directions.,Voxel
+V0382,Rolling siphon · Narrow jets,Suction,Narrow jets,Draw drifting material toward a shrinking center. Cluster the flow into three tight jets.,Voxel
+V0383,Rolling siphon · Low fan,Suction,Low fan,Draw drifting material toward a shrinking center. Keep the main impulse close to the ground.,Voxel
+V0384,Rolling siphon · Double pulse,Suction,Double pulse,Draw drifting material toward a shrinking center. Follow the first release with a smaller second wave.,Voxel
+V0385,Rolling siphon · Vertical plume,Suction,Vertical plume,Draw drifting material toward a shrinking center. Bias the movement upward into a tall plume.,Voxel
+V0386,Rolling siphon · Spiral release,Suction,Spiral release,Draw drifting material toward a shrinking center. Turn the launch direction over time.,Voxel
+V0387,Rolling siphon · Crossing streams,Suction,Crossing streams,Draw drifting material toward a shrinking center. Cross two opposing streams at the origin.,Voxel
+V0388,Rolling siphon · Rippling edge,Suction,Rippling edge,Draw drifting material toward a shrinking center. Stagger emission around the perimeter.,Voxel
+V0389,Rolling siphon · Delayed fragments,Suction,Delayed fragments,Draw drifting material toward a shrinking center. Send the smaller pieces out after the larger ones.,Voxel
+V0390,Rolling siphon · Radial spokes,Suction,Radial spokes,Draw drifting material toward a shrinking center. Separate the debris into distinct radial spokes.,Voxel
+V0391,Drain vortex · Full spread,Suction,Full spread,Draw drifting material toward a shrinking center. Spread fragments in all directions.,Voxel
+V0392,Drain vortex · Narrow jets,Suction,Narrow jets,Draw drifting material toward a shrinking center. Cluster the flow into three tight jets.,Voxel
+V0393,Drain vortex · Low fan,Suction,Low fan,Draw drifting material toward a shrinking center. Keep the main impulse close to the ground.,Voxel
+V0394,Drain vortex · Double pulse,Suction,Double pulse,Draw drifting material toward a shrinking center. Follow the first release with a smaller second wave.,Voxel
+V0395,Drain vortex · Vertical plume,Suction,Vertical plume,Draw drifting material toward a shrinking center. Bias the movement upward into a tall plume.,Voxel
+V0396,Drain vortex · Spiral release,Suction,Spiral release,Draw drifting material toward a shrinking center. Turn the launch direction over time.,Voxel
+V0397,Drain vortex · Crossing streams,Suction,Crossing streams,Draw drifting material toward a shrinking center. Cross two opposing streams at the origin.,Voxel
+V0398,Drain vortex · Rippling edge,Suction,Rippling edge,Draw drifting material toward a shrinking center. Stagger emission around the perimeter.,Voxel
+V0399,Drain vortex · Delayed fragments,Suction,Delayed fragments,Draw drifting material toward a shrinking center. Send the smaller pieces out after the larger ones.,Voxel
+V0400,Drain vortex · Radial spokes,Suction,Radial spokes,Draw drifting material toward a shrinking center. Separate the debris into distinct radial spokes.,Voxel
+V0401,Campfire lift · Full spread,Embers,Full spread,Release rising sparks and cooling coals from a heat source. Spread fragments in all directions.,Voxel
+V0402,Campfire lift · Narrow jets,Embers,Narrow jets,Release rising sparks and cooling coals from a heat source. Cluster the flow into three tight jets.,Voxel
+V0403,Campfire lift · Low fan,Embers,Low fan,Release rising sparks and cooling coals from a heat source. Keep the main impulse close to the ground.,Voxel
+V0404,Campfire lift · Double pulse,Embers,Double pulse,Release rising sparks and cooling coals from a heat source. Follow the first release with a smaller second wave.,Voxel
+V0405,Campfire lift · Vertical plume,Embers,Vertical plume,Release rising sparks and cooling coals from a heat source. Bias the movement upward into a tall plume.,Voxel
+V0406,Campfire lift · Spiral release,Embers,Spiral release,Release rising sparks and cooling coals from a heat source. Turn the launch direction over time.,Voxel
+V0407,Campfire lift · Crossing streams,Embers,Crossing streams,Release rising sparks and cooling coals from a heat source. Cross two opposing streams at the origin.,Voxel
+V0408,Campfire lift · Rippling edge,Embers,Rippling edge,Release rising sparks and cooling coals from a heat source. Stagger emission around the perimeter.,Voxel
+V0409,Campfire lift · Delayed fragments,Embers,Delayed fragments,Release rising sparks and cooling coals from a heat source. Send the smaller pieces out after the larger ones.,Voxel
+V0410,Campfire lift · Radial spokes,Embers,Radial spokes,Release rising sparks and cooling coals from a heat source. Separate the debris into distinct radial spokes.,Voxel
+V0411,Forge draft · Full spread,Embers,Full spread,Release rising sparks and cooling coals from a heat source. Spread fragments in all directions.,Voxel
+V0412,Forge draft · Narrow jets,Embers,Narrow jets,Release rising sparks and cooling coals from a heat source. Cluster the flow into three tight jets.,Voxel
+V0413,Forge draft · Low fan,Embers,Low fan,Release rising sparks and cooling coals from a heat source. Keep the main impulse close to the ground.,Voxel
+V0414,Forge draft · Double pulse,Embers,Double pulse,Release rising sparks and cooling coals from a heat source. Follow the first release with a smaller second wave.,Voxel
+V0415,Forge draft · Vertical plume,Embers,Vertical plume,Release rising sparks and cooling coals from a heat source. Bias the movement upward into a tall plume.,Voxel
+V0416,Forge draft · Spiral release,Embers,Spiral release,Release rising sparks and cooling coals from a heat source. Turn the launch direction over time.,Voxel
+V0417,Forge draft · Crossing streams,Embers,Crossing streams,Release rising sparks and cooling coals from a heat source. Cross two opposing streams at the origin.,Voxel
+V0418,Forge draft · Rippling edge,Embers,Rippling edge,Release rising sparks and cooling coals from a heat source. Stagger emission around the perimeter.,Voxel
+V0419,Forge draft · Delayed fragments,Embers,Delayed fragments,Release rising sparks and cooling coals from a heat source. Send the smaller pieces out after the larger ones.,Voxel
+V0420,Forge draft · Radial spokes,Embers,Radial spokes,Release rising sparks and cooling coals from a heat source. Separate the debris into distinct radial spokes.,Voxel
+V0421,Lateral embers · Full spread,Embers,Full spread,Release rising sparks and cooling coals from a heat source. Spread fragments in all directions.,Voxel
+V0422,Lateral embers · Narrow jets,Embers,Narrow jets,Release rising sparks and cooling coals from a heat source. Cluster the flow into three tight jets.,Voxel
+V0423,Lateral embers · Low fan,Embers,Low fan,Release rising sparks and cooling coals from a heat source. Keep the main impulse close to the ground.,Voxel
+V0424,Lateral embers · Double pulse,Embers,Double pulse,Release rising sparks and cooling coals from a heat source. Follow the first release with a smaller second wave.,Voxel
+V0425,Lateral embers · Vertical plume,Embers,Vertical plume,Release rising sparks and cooling coals from a heat source. Bias the movement upward into a tall plume.,Voxel
+V0426,Lateral embers · Spiral release,Embers,Spiral release,Release rising sparks and cooling coals from a heat source. Turn the launch direction over time.,Voxel
+V0427,Lateral embers · Crossing streams,Embers,Crossing streams,Release rising sparks and cooling coals from a heat source. Cross two opposing streams at the origin.,Voxel
+V0428,Lateral embers · Rippling edge,Embers,Rippling edge,Release rising sparks and cooling coals from a heat source. Stagger emission around the perimeter.,Voxel
+V0429,Lateral embers · Delayed fragments,Embers,Delayed fragments,Release rising sparks and cooling coals from a heat source. Send the smaller pieces out after the larger ones.,Voxel
+V0430,Lateral embers · Radial spokes,Embers,Radial spokes,Release rising sparks and cooling coals from a heat source. Separate the debris into distinct radial spokes.,Voxel
+V0431,Burning seam · Full spread,Embers,Full spread,Release rising sparks and cooling coals from a heat source. Spread fragments in all directions.,Voxel
+V0432,Burning seam · Narrow jets,Embers,Narrow jets,Release rising sparks and cooling coals from a heat source. Cluster the flow into three tight jets.,Voxel
+V0433,Burning seam · Low fan,Embers,Low fan,Release rising sparks and cooling coals from a heat source. Keep the main impulse close to the ground.,Voxel
+V0434,Burning seam · Double pulse,Embers,Double pulse,Release rising sparks and cooling coals from a heat source. Follow the first release with a smaller second wave.,Voxel
+V0435,Burning seam · Vertical plume,Embers,Vertical plume,Release rising sparks and cooling coals from a heat source. Bias the movement upward into a tall plume.,Voxel
+V0436,Burning seam · Spiral release,Embers,Spiral release,Release rising sparks and cooling coals from a heat source. Turn the launch direction over time.,Voxel
+V0437,Burning seam · Crossing streams,Embers,Crossing streams,Release rising sparks and cooling coals from a heat source. Cross two opposing streams at the origin.,Voxel
+V0438,Burning seam · Rippling edge,Embers,Rippling edge,Release rising sparks and cooling coals from a heat source. Stagger emission around the perimeter.,Voxel
+V0439,Burning seam · Delayed fragments,Embers,Delayed fragments,Release rising sparks and cooling coals from a heat source. Send the smaller pieces out after the larger ones.,Voxel
+V0440,Burning seam · Radial spokes,Embers,Radial spokes,Release rising sparks and cooling coals from a heat source. Separate the debris into distinct radial spokes.,Voxel
+V0441,Cinder perimeter · Full spread,Embers,Full spread,Release rising sparks and cooling coals from a heat source. Spread fragments in all directions.,Voxel
+V0442,Cinder perimeter · Narrow jets,Embers,Narrow jets,Release rising sparks and cooling coals from a heat source. Cluster the flow into three tight jets.,Voxel
+V0443,Cinder perimeter · Low fan,Embers,Low fan,Release rising sparks and cooling coals from a heat source. Keep the main impulse close to the ground.,Voxel
+V0444,Cinder perimeter · Double pulse,Embers,Double pulse,Release rising sparks and cooling coals from a heat source. Follow the first release with a smaller second wave.,Voxel
+V0445,Cinder perimeter · Vertical plume,Embers,Vertical plume,Release rising sparks and cooling coals from a heat source. Bias the movement upward into a tall plume.,Voxel
+V0446,Cinder perimeter · Spiral release,Embers,Spiral release,Release rising sparks and cooling coals from a heat source. Turn the launch direction over time.,Voxel
+V0447,Cinder perimeter · Crossing streams,Embers,Crossing streams,Release rising sparks and cooling coals from a heat source. Cross two opposing streams at the origin.,Voxel
+V0448,Cinder perimeter · Rippling edge,Embers,Rippling edge,Release rising sparks and cooling coals from a heat source. Stagger emission around the perimeter.,Voxel
+V0449,Cinder perimeter · Delayed fragments,Embers,Delayed fragments,Release rising sparks and cooling coals from a heat source. Send the smaller pieces out after the larger ones.,Voxel
+V0450,Cinder perimeter · Radial spokes,Embers,Radial spokes,Release rising sparks and cooling coals from a heat source. Separate the debris into distinct radial spokes.,Voxel
+V0451,Timber burst · Full spread,Demolition,Full spread,Disperse fragments as a destructible prop breaks. Spread fragments in all directions.,Voxel
+V0452,Timber burst · Narrow jets,Demolition,Narrow jets,Disperse fragments as a destructible prop breaks. Cluster the flow into three tight jets.,Voxel
+V0453,Timber burst · Low fan,Demolition,Low fan,Disperse fragments as a destructible prop breaks. Keep the main impulse close to the ground.,Voxel
+V0454,Timber burst · Double pulse,Demolition,Double pulse,Disperse fragments as a destructible prop breaks. Follow the first release with a smaller second wave.,Voxel
+V0455,Timber burst · Vertical plume,Demolition,Vertical plume,Disperse fragments as a destructible prop breaks. Bias the movement upward into a tall plume.,Voxel
+V0456,Timber burst · Spiral release,Demolition,Spiral release,Disperse fragments as a destructible prop breaks. Turn the launch direction over time.,Voxel
+V0457,Timber burst · Crossing streams,Demolition,Crossing streams,Disperse fragments as a destructible prop breaks. Cross two opposing streams at the origin.,Voxel
+V0458,Timber burst · Rippling edge,Demolition,Rippling edge,Disperse fragments as a destructible prop breaks. Stagger emission around the perimeter.,Voxel
+V0459,Timber burst · Delayed fragments,Demolition,Delayed fragments,Disperse fragments as a destructible prop breaks. Send the smaller pieces out after the larger ones.,Voxel
+V0460,Timber burst · Radial spokes,Demolition,Radial spokes,Disperse fragments as a destructible prop breaks. Separate the debris into distinct radial spokes.,Voxel
+V0461,Glass blowout · Full spread,Demolition,Full spread,Disperse fragments as a destructible prop breaks. Spread fragments in all directions.,Voxel
+V0462,Glass blowout · Narrow jets,Demolition,Narrow jets,Disperse fragments as a destructible prop breaks. Cluster the flow into three tight jets.,Voxel
+V0463,Glass blowout · Low fan,Demolition,Low fan,Disperse fragments as a destructible prop breaks. Keep the main impulse close to the ground.,Voxel
+V0464,Glass blowout · Double pulse,Demolition,Double pulse,Disperse fragments as a destructible prop breaks. Follow the first release with a smaller second wave.,Voxel
+V0465,Glass blowout · Vertical plume,Demolition,Vertical plume,Disperse fragments as a destructible prop breaks. Bias the movement upward into a tall plume.,Voxel
+V0466,Glass blowout · Spiral release,Demolition,Spiral release,Disperse fragments as a destructible prop breaks. Turn the launch direction over time.,Voxel
+V0467,Glass blowout · Crossing streams,Demolition,Crossing streams,Disperse fragments as a destructible prop breaks. Cross two opposing streams at the origin.,Voxel
+V0468,Glass blowout · Rippling edge,Demolition,Rippling edge,Disperse fragments as a destructible prop breaks. Stagger emission around the perimeter.,Voxel
+V0469,Glass blowout · Delayed fragments,Demolition,Delayed fragments,Disperse fragments as a destructible prop breaks. Send the smaller pieces out after the larger ones.,Voxel
+V0470,Glass blowout · Radial spokes,Demolition,Radial spokes,Disperse fragments as a destructible prop breaks. Separate the debris into distinct radial spokes.,Voxel
+V0471,Brick spray · Full spread,Demolition,Full spread,Disperse fragments as a destructible prop breaks. Spread fragments in all directions.,Voxel
+V0472,Brick spray · Narrow jets,Demolition,Narrow jets,Disperse fragments as a destructible prop breaks. Cluster the flow into three tight jets.,Voxel
+V0473,Brick spray · Low fan,Demolition,Low fan,Disperse fragments as a destructible prop breaks. Keep the main impulse close to the ground.,Voxel
+V0474,Brick spray · Double pulse,Demolition,Double pulse,Disperse fragments as a destructible prop breaks. Follow the first release with a smaller second wave.,Voxel
+V0475,Brick spray · Vertical plume,Demolition,Vertical plume,Disperse fragments as a destructible prop breaks. Bias the movement upward into a tall plume.,Voxel
+V0476,Brick spray · Spiral release,Demolition,Spiral release,Disperse fragments as a destructible prop breaks. Turn the launch direction over time.,Voxel
+V0477,Brick spray · Crossing streams,Demolition,Crossing streams,Disperse fragments as a destructible prop breaks. Cross two opposing streams at the origin.,Voxel
+V0478,Brick spray · Rippling edge,Demolition,Rippling edge,Disperse fragments as a destructible prop breaks. Stagger emission around the perimeter.,Voxel
+V0479,Brick spray · Delayed fragments,Demolition,Delayed fragments,Disperse fragments as a destructible prop breaks. Send the smaller pieces out after the larger ones.,Voxel
+V0480,Brick spray · Radial spokes,Demolition,Radial spokes,Disperse fragments as a destructible prop breaks. Separate the debris into distinct radial spokes.,Voxel
+V0481,Splinter chain · Full spread,Demolition,Full spread,Disperse fragments as a destructible prop breaks. Spread fragments in all directions.,Voxel
+V0482,Splinter chain · Narrow jets,Demolition,Narrow jets,Disperse fragments as a destructible prop breaks. Cluster the flow into three tight jets.,Voxel
+V0483,Splinter chain · Low fan,Demolition,Low fan,Disperse fragments as a destructible prop breaks. Keep the main impulse close to the ground.,Voxel
+V0484,Splinter chain · Double pulse,Demolition,Double pulse,Disperse fragments as a destructible prop breaks. Follow the first release with a smaller second wave.,Voxel
+V0485,Splinter chain · Vertical plume,Demolition,Vertical plume,Disperse fragments as a destructible prop breaks. Bias the movement upward into a tall plume.,Voxel
+V0486,Splinter chain · Spiral release,Demolition,Spiral release,Disperse fragments as a destructible prop breaks. Turn the launch direction over time.,Voxel
+V0487,Splinter chain · Crossing streams,Demolition,Crossing streams,Disperse fragments as a destructible prop breaks. Cross two opposing streams at the origin.,Voxel
+V0488,Splinter chain · Rippling edge,Demolition,Rippling edge,Disperse fragments as a destructible prop breaks. Stagger emission around the perimeter.,Voxel
+V0489,Splinter chain · Delayed fragments,Demolition,Delayed fragments,Disperse fragments as a destructible prop breaks. Send the smaller pieces out after the larger ones.,Voxel
+V0490,Splinter chain · Radial spokes,Demolition,Radial spokes,Disperse fragments as a destructible prop breaks. Separate the debris into distinct radial spokes.,Voxel
+V0491,Ceramic break · Full spread,Demolition,Full spread,Disperse fragments as a destructible prop breaks. Spread fragments in all directions.,Voxel
+V0492,Ceramic break · Narrow jets,Demolition,Narrow jets,Disperse fragments as a destructible prop breaks. Cluster the flow into three tight jets.,Voxel
+V0493,Ceramic break · Low fan,Demolition,Low fan,Disperse fragments as a destructible prop breaks. Keep the main impulse close to the ground.,Voxel
+V0494,Ceramic break · Double pulse,Demolition,Double pulse,Disperse fragments as a destructible prop breaks. Follow the first release with a smaller second wave.,Voxel
+V0495,Ceramic break · Vertical plume,Demolition,Vertical plume,Disperse fragments as a destructible prop breaks. Bias the movement upward into a tall plume.,Voxel
+V0496,Ceramic break · Spiral release,Demolition,Spiral release,Disperse fragments as a destructible prop breaks. Turn the launch direction over time.,Voxel
+V0497,Ceramic break · Crossing streams,Demolition,Crossing streams,Disperse fragments as a destructible prop breaks. Cross two opposing streams at the origin.,Voxel
+V0498,Ceramic break · Rippling edge,Demolition,Rippling edge,Disperse fragments as a destructible prop breaks. Stagger emission around the perimeter.,Voxel
+V0499,Ceramic break · Delayed fragments,Demolition,Delayed fragments,Disperse fragments as a destructible prop breaks. Send the smaller pieces out after the larger ones.,Voxel
+V0500,Ceramic break · Radial spokes,Demolition,Radial spokes,Disperse fragments as a destructible prop breaks. Separate the debris into distinct radial spokes.,Voxel
+V0501,Dust devil · Full spread,Vortex,Full spread,Carry loose particles in a rotating column of air. Spread fragments in all directions.,Voxel
+V0502,Dust devil · Narrow jets,Vortex,Narrow jets,Carry loose particles in a rotating column of air. Cluster the flow into three tight jets.,Voxel
+V0503,Dust devil · Low fan,Vortex,Low fan,Carry loose particles in a rotating column of air. Keep the main impulse close to the ground.,Voxel
+V0504,Dust devil · Double pulse,Vortex,Double pulse,Carry loose particles in a rotating column of air. Follow the first release with a smaller second wave.,Voxel
+V0505,Dust devil · Vertical plume,Vortex,Vertical plume,Carry loose particles in a rotating column of air. Bias the movement upward into a tall plume.,Voxel
+V0506,Dust devil · Spiral release,Vortex,Spiral release,Carry loose particles in a rotating column of air. Turn the launch direction over time.,Voxel
+V0507,Dust devil · Crossing streams,Vortex,Crossing streams,Carry loose particles in a rotating column of air. Cross two opposing streams at the origin.,Voxel
+V0508,Dust devil · Rippling edge,Vortex,Rippling edge,Carry loose particles in a rotating column of air. Stagger emission around the perimeter.,Voxel
+V0509,Dust devil · Delayed fragments,Vortex,Delayed fragments,Carry loose particles in a rotating column of air. Send the smaller pieces out after the larger ones.,Voxel
+V0510,Dust devil · Radial spokes,Vortex,Radial spokes,Carry loose particles in a rotating column of air. Separate the debris into distinct radial spokes.,Voxel
+V0511,Cloud funnel · Full spread,Vortex,Full spread,Carry loose particles in a rotating column of air. Spread fragments in all directions.,Voxel
+V0512,Cloud funnel · Narrow jets,Vortex,Narrow jets,Carry loose particles in a rotating column of air. Cluster the flow into three tight jets.,Voxel
+V0513,Cloud funnel · Low fan,Vortex,Low fan,Carry loose particles in a rotating column of air. Keep the main impulse close to the ground.,Voxel
+V0514,Cloud funnel · Double pulse,Vortex,Double pulse,Carry loose particles in a rotating column of air. Follow the first release with a smaller second wave.,Voxel
+V0515,Cloud funnel · Vertical plume,Vortex,Vertical plume,Carry loose particles in a rotating column of air. Bias the movement upward into a tall plume.,Voxel
+V0516,Cloud funnel · Spiral release,Vortex,Spiral release,Carry loose particles in a rotating column of air. Turn the launch direction over time.,Voxel
+V0517,Cloud funnel · Crossing streams,Vortex,Crossing streams,Carry loose particles in a rotating column of air. Cross two opposing streams at the origin.,Voxel
+V0518,Cloud funnel · Rippling edge,Vortex,Rippling edge,Carry loose particles in a rotating column of air. Stagger emission around the perimeter.,Voxel
+V0519,Cloud funnel · Delayed fragments,Vortex,Delayed fragments,Carry loose particles in a rotating column of air. Send the smaller pieces out after the larger ones.,Voxel
+V0520,Cloud funnel · Radial spokes,Vortex,Radial spokes,Carry loose particles in a rotating column of air. Separate the debris into distinct radial spokes.,Voxel
+V0521,Crosswind spiral · Full spread,Vortex,Full spread,Carry loose particles in a rotating column of air. Spread fragments in all directions.,Voxel
+V0522,Crosswind spiral · Narrow jets,Vortex,Narrow jets,Carry loose particles in a rotating column of air. Cluster the flow into three tight jets.,Voxel
+V0523,Crosswind spiral · Low fan,Vortex,Low fan,Carry loose particles in a rotating column of air. Keep the main impulse close to the ground.,Voxel
+V0524,Crosswind spiral · Double pulse,Vortex,Double pulse,Carry loose particles in a rotating column of air. Follow the first release with a smaller second wave.,Voxel
+V0525,Crosswind spiral · Vertical plume,Vortex,Vertical plume,Carry loose particles in a rotating column of air. Bias the movement upward into a tall plume.,Voxel
+V0526,Crosswind spiral · Spiral release,Vortex,Spiral release,Carry loose particles in a rotating column of air. Turn the launch direction over time.,Voxel
+V0527,Crosswind spiral · Crossing streams,Vortex,Crossing streams,Carry loose particles in a rotating column of air. Cross two opposing streams at the origin.,Voxel
+V0528,Crosswind spiral · Rippling edge,Vortex,Rippling edge,Carry loose particles in a rotating column of air. Stagger emission around the perimeter.,Voxel
+V0529,Crosswind spiral · Delayed fragments,Vortex,Delayed fragments,Carry loose particles in a rotating column of air. Send the smaller pieces out after the larger ones.,Voxel
+V0530,Crosswind spiral · Radial spokes,Vortex,Radial spokes,Carry loose particles in a rotating column of air. Separate the debris into distinct radial spokes.,Voxel
+V0531,Twister track · Full spread,Vortex,Full spread,Carry loose particles in a rotating column of air. Spread fragments in all directions.,Voxel
+V0532,Twister track · Narrow jets,Vortex,Narrow jets,Carry loose particles in a rotating column of air. Cluster the flow into three tight jets.,Voxel
+V0533,Twister track · Low fan,Vortex,Low fan,Carry loose particles in a rotating column of air. Keep the main impulse close to the ground.,Voxel
+V0534,Twister track · Double pulse,Vortex,Double pulse,Carry loose particles in a rotating column of air. Follow the first release with a smaller second wave.,Voxel
+V0535,Twister track · Vertical plume,Vortex,Vertical plume,Carry loose particles in a rotating column of air. Bias the movement upward into a tall plume.,Voxel
+V0536,Twister track · Spiral release,Vortex,Spiral release,Carry loose particles in a rotating column of air. Turn the launch direction over time.,Voxel
+V0537,Twister track · Crossing streams,Vortex,Crossing streams,Carry loose particles in a rotating column of air. Cross two opposing streams at the origin.,Voxel
+V0538,Twister track · Rippling edge,Vortex,Rippling edge,Carry loose particles in a rotating column of air. Stagger emission around the perimeter.,Voxel
+V0539,Twister track · Delayed fragments,Vortex,Delayed fragments,Carry loose particles in a rotating column of air. Send the smaller pieces out after the larger ones.,Voxel
+V0540,Twister track · Radial spokes,Vortex,Radial spokes,Carry loose particles in a rotating column of air. Separate the debris into distinct radial spokes.,Voxel
+V0541,Vortex ring · Full spread,Vortex,Full spread,Carry loose particles in a rotating column of air. Spread fragments in all directions.,Voxel
+V0542,Vortex ring · Narrow jets,Vortex,Narrow jets,Carry loose particles in a rotating column of air. Cluster the flow into three tight jets.,Voxel
+V0543,Vortex ring · Low fan,Vortex,Low fan,Carry loose particles in a rotating column of air. Keep the main impulse close to the ground.,Voxel
+V0544,Vortex ring · Double pulse,Vortex,Double pulse,Carry loose particles in a rotating column of air. Follow the first release with a smaller second wave.,Voxel
+V0545,Vortex ring · Vertical plume,Vortex,Vertical plume,Carry loose particles in a rotating column of air. Bias the movement upward into a tall plume.,Voxel
+V0546,Vortex ring · Spiral release,Vortex,Spiral release,Carry loose particles in a rotating column of air. Turn the launch direction over time.,Voxel
+V0547,Vortex ring · Crossing streams,Vortex,Crossing streams,Carry loose particles in a rotating column of air. Cross two opposing streams at the origin.,Voxel
+V0548,Vortex ring · Rippling edge,Vortex,Rippling edge,Carry loose particles in a rotating column of air. Stagger emission around the perimeter.,Voxel
+V0549,Vortex ring · Delayed fragments,Vortex,Delayed fragments,Carry loose particles in a rotating column of air. Send the smaller pieces out after the larger ones.,Voxel
+V0550,Vortex ring · Radial spokes,Vortex,Radial spokes,Carry loose particles in a rotating column of air. Separate the debris into distinct radial spokes.,Voxel
+V0551,Wave break · Full spread,Surf,Full spread,Sweep a low crest of foam and tumbling water through a location. Spread fragments in all directions.,Voxel
+V0552,Wave break · Narrow jets,Surf,Narrow jets,Sweep a low crest of foam and tumbling water through a location. Cluster the flow into three tight jets.,Voxel
+V0553,Wave break · Low fan,Surf,Low fan,Sweep a low crest of foam and tumbling water through a location. Keep the main impulse close to the ground.,Voxel
+V0554,Wave break · Double pulse,Surf,Double pulse,Sweep a low crest of foam and tumbling water through a location. Follow the first release with a smaller second wave.,Voxel
+V0555,Wave break · Vertical plume,Surf,Vertical plume,Sweep a low crest of foam and tumbling water through a location. Bias the movement upward into a tall plume.,Voxel
+V0556,Wave break · Spiral release,Surf,Spiral release,Sweep a low crest of foam and tumbling water through a location. Turn the launch direction over time.,Voxel
+V0557,Wave break · Crossing streams,Surf,Crossing streams,Sweep a low crest of foam and tumbling water through a location. Cross two opposing streams at the origin.,Voxel
+V0558,Wave break · Rippling edge,Surf,Rippling edge,Sweep a low crest of foam and tumbling water through a location. Stagger emission around the perimeter.,Voxel
+V0559,Wave break · Delayed fragments,Surf,Delayed fragments,Sweep a low crest of foam and tumbling water through a location. Send the smaller pieces out after the larger ones.,Voxel
+V0560,Wave break · Radial spokes,Surf,Radial spokes,Sweep a low crest of foam and tumbling water through a location. Separate the debris into distinct radial spokes.,Voxel
+V0561,Foam collapse · Full spread,Surf,Full spread,Sweep a low crest of foam and tumbling water through a location. Spread fragments in all directions.,Voxel
+V0562,Foam collapse · Narrow jets,Surf,Narrow jets,Sweep a low crest of foam and tumbling water through a location. Cluster the flow into three tight jets.,Voxel
+V0563,Foam collapse · Low fan,Surf,Low fan,Sweep a low crest of foam and tumbling water through a location. Keep the main impulse close to the ground.,Voxel
+V0564,Foam collapse · Double pulse,Surf,Double pulse,Sweep a low crest of foam and tumbling water through a location. Follow the first release with a smaller second wave.,Voxel
+V0565,Foam collapse · Vertical plume,Surf,Vertical plume,Sweep a low crest of foam and tumbling water through a location. Bias the movement upward into a tall plume.,Voxel
+V0566,Foam collapse · Spiral release,Surf,Spiral release,Sweep a low crest of foam and tumbling water through a location. Turn the launch direction over time.,Voxel
+V0567,Foam collapse · Crossing streams,Surf,Crossing streams,Sweep a low crest of foam and tumbling water through a location. Cross two opposing streams at the origin.,Voxel
+V0568,Foam collapse · Rippling edge,Surf,Rippling edge,Sweep a low crest of foam and tumbling water through a location. Stagger emission around the perimeter.,Voxel
+V0569,Foam collapse · Delayed fragments,Surf,Delayed fragments,Sweep a low crest of foam and tumbling water through a location. Send the smaller pieces out after the larger ones.,Voxel
+V0570,Foam collapse · Radial spokes,Surf,Radial spokes,Sweep a low crest of foam and tumbling water through a location. Separate the debris into distinct radial spokes.,Voxel
+V0571,Current spray · Full spread,Surf,Full spread,Sweep a low crest of foam and tumbling water through a location. Spread fragments in all directions.,Voxel
+V0572,Current spray · Narrow jets,Surf,Narrow jets,Sweep a low crest of foam and tumbling water through a location. Cluster the flow into three tight jets.,Voxel
+V0573,Current spray · Low fan,Surf,Low fan,Sweep a low crest of foam and tumbling water through a location. Keep the main impulse close to the ground.,Voxel
+V0574,Current spray · Double pulse,Surf,Double pulse,Sweep a low crest of foam and tumbling water through a location. Follow the first release with a smaller second wave.,Voxel
+V0575,Current spray · Vertical plume,Surf,Vertical plume,Sweep a low crest of foam and tumbling water through a location. Bias the movement upward into a tall plume.,Voxel
+V0576,Current spray · Spiral release,Surf,Spiral release,Sweep a low crest of foam and tumbling water through a location. Turn the launch direction over time.,Voxel
+V0577,Current spray · Crossing streams,Surf,Crossing streams,Sweep a low crest of foam and tumbling water through a location. Cross two opposing streams at the origin.,Voxel
+V0578,Current spray · Rippling edge,Surf,Rippling edge,Sweep a low crest of foam and tumbling water through a location. Stagger emission around the perimeter.,Voxel
+V0579,Current spray · Delayed fragments,Surf,Delayed fragments,Sweep a low crest of foam and tumbling water through a location. Send the smaller pieces out after the larger ones.,Voxel
+V0580,Current spray · Radial spokes,Surf,Radial spokes,Sweep a low crest of foam and tumbling water through a location. Separate the debris into distinct radial spokes.,Voxel
+V0581,Rolling crest · Full spread,Surf,Full spread,Sweep a low crest of foam and tumbling water through a location. Spread fragments in all directions.,Voxel
+V0582,Rolling crest · Narrow jets,Surf,Narrow jets,Sweep a low crest of foam and tumbling water through a location. Cluster the flow into three tight jets.,Voxel
+V0583,Rolling crest · Low fan,Surf,Low fan,Sweep a low crest of foam and tumbling water through a location. Keep the main impulse close to the ground.,Voxel
+V0584,Rolling crest · Double pulse,Surf,Double pulse,Sweep a low crest of foam and tumbling water through a location. Follow the first release with a smaller second wave.,Voxel
+V0585,Rolling crest · Vertical plume,Surf,Vertical plume,Sweep a low crest of foam and tumbling water through a location. Bias the movement upward into a tall plume.,Voxel
+V0586,Rolling crest · Spiral release,Surf,Spiral release,Sweep a low crest of foam and tumbling water through a location. Turn the launch direction over time.,Voxel
+V0587,Rolling crest · Crossing streams,Surf,Crossing streams,Sweep a low crest of foam and tumbling water through a location. Cross two opposing streams at the origin.,Voxel
+V0588,Rolling crest · Rippling edge,Surf,Rippling edge,Sweep a low crest of foam and tumbling water through a location. Stagger emission around the perimeter.,Voxel
+V0589,Rolling crest · Delayed fragments,Surf,Delayed fragments,Sweep a low crest of foam and tumbling water through a location. Send the smaller pieces out after the larger ones.,Voxel
+V0590,Rolling crest · Radial spokes,Surf,Radial spokes,Sweep a low crest of foam and tumbling water through a location. Separate the debris into distinct radial spokes.,Voxel
+V0591,Sea surge · Full spread,Surf,Full spread,Sweep a low crest of foam and tumbling water through a location. Spread fragments in all directions.,Voxel
+V0592,Sea surge · Narrow jets,Surf,Narrow jets,Sweep a low crest of foam and tumbling water through a location. Cluster the flow into three tight jets.,Voxel
+V0593,Sea surge · Low fan,Surf,Low fan,Sweep a low crest of foam and tumbling water through a location. Keep the main impulse close to the ground.,Voxel
+V0594,Sea surge · Double pulse,Surf,Double pulse,Sweep a low crest of foam and tumbling water through a location. Follow the first release with a smaller second wave.,Voxel
+V0595,Sea surge · Vertical plume,Surf,Vertical plume,Sweep a low crest of foam and tumbling water through a location. Bias the movement upward into a tall plume.,Voxel
+V0596,Sea surge · Spiral release,Surf,Spiral release,Sweep a low crest of foam and tumbling water through a location. Turn the launch direction over time.,Voxel
+V0597,Sea surge · Crossing streams,Surf,Crossing streams,Sweep a low crest of foam and tumbling water through a location. Cross two opposing streams at the origin.,Voxel
+V0598,Sea surge · Rippling edge,Surf,Rippling edge,Sweep a low crest of foam and tumbling water through a location. Stagger emission around the perimeter.,Voxel
+V0599,Sea surge · Delayed fragments,Surf,Delayed fragments,Sweep a low crest of foam and tumbling water through a location. Send the smaller pieces out after the larger ones.,Voxel
+V0600,Sea surge · Radial spokes,Surf,Radial spokes,Sweep a low crest of foam and tumbling water through a location. Separate the debris into distinct radial spokes.,Voxel
+V0601,Stone upheaval · Full spread,Growth,Full spread,"Raise temporary spikes through a surface, then let them recede. Spread fragments in all directions.",Voxel
+V0602,Stone upheaval · Narrow jets,Growth,Narrow jets,"Raise temporary spikes through a surface, then let them recede. Cluster the flow into three tight jets.",Voxel
+V0603,Stone upheaval · Low fan,Growth,Low fan,"Raise temporary spikes through a surface, then let them recede. Keep the main impulse close to the ground.",Voxel
+V0604,Stone upheaval · Double pulse,Growth,Double pulse,"Raise temporary spikes through a surface, then let them recede. Follow the first release with a smaller second wave.",Voxel
+V0605,Stone upheaval · Vertical plume,Growth,Vertical plume,"Raise temporary spikes through a surface, then let them recede. Bias the movement upward into a tall plume.",Voxel
+V0606,Stone upheaval · Spiral release,Growth,Spiral release,"Raise temporary spikes through a surface, then let them recede. Turn the launch direction over time.",Voxel
+V0607,Stone upheaval · Crossing streams,Growth,Crossing streams,"Raise temporary spikes through a surface, then let them recede. Cross two opposing streams at the origin.",Voxel
+V0608,Stone upheaval · Rippling edge,Growth,Rippling edge,"Raise temporary spikes through a surface, then let them recede. Stagger emission around the perimeter.",Voxel
+V0609,Stone upheaval · Delayed fragments,Growth,Delayed fragments,"Raise temporary spikes through a surface, then let them recede. Send the smaller pieces out after the larger ones.",Voxel
+V0610,Stone upheaval · Radial spokes,Growth,Radial spokes,"Raise temporary spikes through a surface, then let them recede. Separate the debris into distinct radial spokes.",Voxel
+V0611,Crystal surge · Full spread,Growth,Full spread,"Raise temporary spikes through a surface, then let them recede. Spread fragments in all directions.",Voxel
+V0612,Crystal surge · Narrow jets,Growth,Narrow jets,"Raise temporary spikes through a surface, then let them recede. Cluster the flow into three tight jets.",Voxel
+V0613,Crystal surge · Low fan,Growth,Low fan,"Raise temporary spikes through a surface, then let them recede. Keep the main impulse close to the ground.",Voxel
+V0614,Crystal surge · Double pulse,Growth,Double pulse,"Raise temporary spikes through a surface, then let them recede. Follow the first release with a smaller second wave.",Voxel
+V0615,Crystal surge · Vertical plume,Growth,Vertical plume,"Raise temporary spikes through a surface, then let them recede. Bias the movement upward into a tall plume.",Voxel
+V0616,Crystal surge · Spiral release,Growth,Spiral release,"Raise temporary spikes through a surface, then let them recede. Turn the launch direction over time.",Voxel
+V0617,Crystal surge · Crossing streams,Growth,Crossing streams,"Raise temporary spikes through a surface, then let them recede. Cross two opposing streams at the origin.",Voxel
+V0618,Crystal surge · Rippling edge,Growth,Rippling edge,"Raise temporary spikes through a surface, then let them recede. Stagger emission around the perimeter.",Voxel
+V0619,Crystal surge · Delayed fragments,Growth,Delayed fragments,"Raise temporary spikes through a surface, then let them recede. Send the smaller pieces out after the larger ones.",Voxel
+V0620,Crystal surge · Radial spokes,Growth,Radial spokes,"Raise temporary spikes through a surface, then let them recede. Separate the debris into distinct radial spokes.",Voxel
+V0621,Ridge formation · Full spread,Growth,Full spread,"Raise temporary spikes through a surface, then let them recede. Spread fragments in all directions.",Voxel
+V0622,Ridge formation · Narrow jets,Growth,Narrow jets,"Raise temporary spikes through a surface, then let them recede. Cluster the flow into three tight jets.",Voxel
+V0623,Ridge formation · Low fan,Growth,Low fan,"Raise temporary spikes through a surface, then let them recede. Keep the main impulse close to the ground.",Voxel
+V0624,Ridge formation · Double pulse,Growth,Double pulse,"Raise temporary spikes through a surface, then let them recede. Follow the first release with a smaller second wave.",Voxel
+V0625,Ridge formation · Vertical plume,Growth,Vertical plume,"Raise temporary spikes through a surface, then let them recede. Bias the movement upward into a tall plume.",Voxel
+V0626,Ridge formation · Spiral release,Growth,Spiral release,"Raise temporary spikes through a surface, then let them recede. Turn the launch direction over time.",Voxel
+V0627,Ridge formation · Crossing streams,Growth,Crossing streams,"Raise temporary spikes through a surface, then let them recede. Cross two opposing streams at the origin.",Voxel
+V0628,Ridge formation · Rippling edge,Growth,Rippling edge,"Raise temporary spikes through a surface, then let them recede. Stagger emission around the perimeter.",Voxel
+V0629,Ridge formation · Delayed fragments,Growth,Delayed fragments,"Raise temporary spikes through a surface, then let them recede. Send the smaller pieces out after the larger ones.",Voxel
+V0630,Ridge formation · Radial spokes,Growth,Radial spokes,"Raise temporary spikes through a surface, then let them recede. Separate the debris into distinct radial spokes.",Voxel
+V0631,Rock fissure · Full spread,Growth,Full spread,"Raise temporary spikes through a surface, then let them recede. Spread fragments in all directions.",Voxel
+V0632,Rock fissure · Narrow jets,Growth,Narrow jets,"Raise temporary spikes through a surface, then let them recede. Cluster the flow into three tight jets.",Voxel
+V0633,Rock fissure · Low fan,Growth,Low fan,"Raise temporary spikes through a surface, then let them recede. Keep the main impulse close to the ground.",Voxel
+V0634,Rock fissure · Double pulse,Growth,Double pulse,"Raise temporary spikes through a surface, then let them recede. Follow the first release with a smaller second wave.",Voxel
+V0635,Rock fissure · Vertical plume,Growth,Vertical plume,"Raise temporary spikes through a surface, then let them recede. Bias the movement upward into a tall plume.",Voxel
+V0636,Rock fissure · Spiral release,Growth,Spiral release,"Raise temporary spikes through a surface, then let them recede. Turn the launch direction over time.",Voxel
+V0637,Rock fissure · Crossing streams,Growth,Crossing streams,"Raise temporary spikes through a surface, then let them recede. Cross two opposing streams at the origin.",Voxel
+V0638,Rock fissure · Rippling edge,Growth,Rippling edge,"Raise temporary spikes through a surface, then let them recede. Stagger emission around the perimeter.",Voxel
+V0639,Rock fissure · Delayed fragments,Growth,Delayed fragments,"Raise temporary spikes through a surface, then let them recede. Send the smaller pieces out after the larger ones.",Voxel
+V0640,Rock fissure · Radial spokes,Growth,Radial spokes,"Raise temporary spikes through a surface, then let them recede. Separate the debris into distinct radial spokes.",Voxel
+V0641,Crystal perimeter · Full spread,Growth,Full spread,"Raise temporary spikes through a surface, then let them recede. Spread fragments in all directions.",Voxel
+V0642,Crystal perimeter · Narrow jets,Growth,Narrow jets,"Raise temporary spikes through a surface, then let them recede. Cluster the flow into three tight jets.",Voxel
+V0643,Crystal perimeter · Low fan,Growth,Low fan,"Raise temporary spikes through a surface, then let them recede. Keep the main impulse close to the ground.",Voxel
+V0644,Crystal perimeter · Double pulse,Growth,Double pulse,"Raise temporary spikes through a surface, then let them recede. Follow the first release with a smaller second wave.",Voxel
+V0645,Crystal perimeter · Vertical plume,Growth,Vertical plume,"Raise temporary spikes through a surface, then let them recede. Bias the movement upward into a tall plume.",Voxel
+V0646,Crystal perimeter · Spiral release,Growth,Spiral release,"Raise temporary spikes through a surface, then let them recede. Turn the launch direction over time.",Voxel
+V0647,Crystal perimeter · Crossing streams,Growth,Crossing streams,"Raise temporary spikes through a surface, then let them recede. Cross two opposing streams at the origin.",Voxel
+V0648,Crystal perimeter · Rippling edge,Growth,Rippling edge,"Raise temporary spikes through a surface, then let them recede. Stagger emission around the perimeter.",Voxel
+V0649,Crystal perimeter · Delayed fragments,Growth,Delayed fragments,"Raise temporary spikes through a surface, then let them recede. Send the smaller pieces out after the larger ones.",Voxel
+V0650,Crystal perimeter · Radial spokes,Growth,Radial spokes,"Raise temporary spikes through a surface, then let them recede. Separate the debris into distinct radial spokes.",Voxel
+V0651,Power surge · Full spread,Charge,Full spread,Show an overloaded machine releasing luminous pieces. Spread fragments in all directions.,Voxel
+V0652,Power surge · Narrow jets,Charge,Narrow jets,Show an overloaded machine releasing luminous pieces. Cluster the flow into three tight jets.,Voxel
+V0653,Power surge · Low fan,Charge,Low fan,Show an overloaded machine releasing luminous pieces. Keep the main impulse close to the ground.,Voxel
+V0654,Power surge · Double pulse,Charge,Double pulse,Show an overloaded machine releasing luminous pieces. Follow the first release with a smaller second wave.,Voxel
+V0655,Power surge · Vertical plume,Charge,Vertical plume,Show an overloaded machine releasing luminous pieces. Bias the movement upward into a tall plume.,Voxel
+V0656,Power surge · Spiral release,Charge,Spiral release,Show an overloaded machine releasing luminous pieces. Turn the launch direction over time.,Voxel
+V0657,Power surge · Crossing streams,Charge,Crossing streams,Show an overloaded machine releasing luminous pieces. Cross two opposing streams at the origin.,Voxel
+V0658,Power surge · Rippling edge,Charge,Rippling edge,Show an overloaded machine releasing luminous pieces. Stagger emission around the perimeter.,Voxel
+V0659,Power surge · Delayed fragments,Charge,Delayed fragments,Show an overloaded machine releasing luminous pieces. Send the smaller pieces out after the larger ones.,Voxel
+V0660,Power surge · Radial spokes,Charge,Radial spokes,Show an overloaded machine releasing luminous pieces. Separate the debris into distinct radial spokes.,Voxel
+V0661,Arc overload · Full spread,Charge,Full spread,Show an overloaded machine releasing luminous pieces. Spread fragments in all directions.,Voxel
+V0662,Arc overload · Narrow jets,Charge,Narrow jets,Show an overloaded machine releasing luminous pieces. Cluster the flow into three tight jets.,Voxel
+V0663,Arc overload · Low fan,Charge,Low fan,Show an overloaded machine releasing luminous pieces. Keep the main impulse close to the ground.,Voxel
+V0664,Arc overload · Double pulse,Charge,Double pulse,Show an overloaded machine releasing luminous pieces. Follow the first release with a smaller second wave.,Voxel
+V0665,Arc overload · Vertical plume,Charge,Vertical plume,Show an overloaded machine releasing luminous pieces. Bias the movement upward into a tall plume.,Voxel
+V0666,Arc overload · Spiral release,Charge,Spiral release,Show an overloaded machine releasing luminous pieces. Turn the launch direction over time.,Voxel
+V0667,Arc overload · Crossing streams,Charge,Crossing streams,Show an overloaded machine releasing luminous pieces. Cross two opposing streams at the origin.,Voxel
+V0668,Arc overload · Rippling edge,Charge,Rippling edge,Show an overloaded machine releasing luminous pieces. Stagger emission around the perimeter.,Voxel
+V0669,Arc overload · Delayed fragments,Charge,Delayed fragments,Show an overloaded machine releasing luminous pieces. Send the smaller pieces out after the larger ones.,Voxel
+V0670,Arc overload · Radial spokes,Charge,Radial spokes,Show an overloaded machine releasing luminous pieces. Separate the debris into distinct radial spokes.,Voxel
+V0671,Energy vent · Full spread,Charge,Full spread,Show an overloaded machine releasing luminous pieces. Spread fragments in all directions.,Voxel
+V0672,Energy vent · Narrow jets,Charge,Narrow jets,Show an overloaded machine releasing luminous pieces. Cluster the flow into three tight jets.,Voxel
+V0673,Energy vent · Low fan,Charge,Low fan,Show an overloaded machine releasing luminous pieces. Keep the main impulse close to the ground.,Voxel
+V0674,Energy vent · Double pulse,Charge,Double pulse,Show an overloaded machine releasing luminous pieces. Follow the first release with a smaller second wave.,Voxel
+V0675,Energy vent · Vertical plume,Charge,Vertical plume,Show an overloaded machine releasing luminous pieces. Bias the movement upward into a tall plume.,Voxel
+V0676,Energy vent · Spiral release,Charge,Spiral release,Show an overloaded machine releasing luminous pieces. Turn the launch direction over time.,Voxel
+V0677,Energy vent · Crossing streams,Charge,Crossing streams,Show an overloaded machine releasing luminous pieces. Cross two opposing streams at the origin.,Voxel
+V0678,Energy vent · Rippling edge,Charge,Rippling edge,Show an overloaded machine releasing luminous pieces. Stagger emission around the perimeter.,Voxel
+V0679,Energy vent · Delayed fragments,Charge,Delayed fragments,Show an overloaded machine releasing luminous pieces. Send the smaller pieces out after the larger ones.,Voxel
+V0680,Energy vent · Radial spokes,Charge,Radial spokes,Show an overloaded machine releasing luminous pieces. Separate the debris into distinct radial spokes.,Voxel
+V0681,Chain discharge · Full spread,Charge,Full spread,Show an overloaded machine releasing luminous pieces. Spread fragments in all directions.,Voxel
+V0682,Chain discharge · Narrow jets,Charge,Narrow jets,Show an overloaded machine releasing luminous pieces. Cluster the flow into three tight jets.,Voxel
+V0683,Chain discharge · Low fan,Charge,Low fan,Show an overloaded machine releasing luminous pieces. Keep the main impulse close to the ground.,Voxel
+V0684,Chain discharge · Double pulse,Charge,Double pulse,Show an overloaded machine releasing luminous pieces. Follow the first release with a smaller second wave.,Voxel
+V0685,Chain discharge · Vertical plume,Charge,Vertical plume,Show an overloaded machine releasing luminous pieces. Bias the movement upward into a tall plume.,Voxel
+V0686,Chain discharge · Spiral release,Charge,Spiral release,Show an overloaded machine releasing luminous pieces. Turn the launch direction over time.,Voxel
+V0687,Chain discharge · Crossing streams,Charge,Crossing streams,Show an overloaded machine releasing luminous pieces. Cross two opposing streams at the origin.,Voxel
+V0688,Chain discharge · Rippling edge,Charge,Rippling edge,Show an overloaded machine releasing luminous pieces. Stagger emission around the perimeter.,Voxel
+V0689,Chain discharge · Delayed fragments,Charge,Delayed fragments,Show an overloaded machine releasing luminous pieces. Send the smaller pieces out after the larger ones.,Voxel
+V0690,Chain discharge · Radial spokes,Charge,Radial spokes,Show an overloaded machine releasing luminous pieces. Separate the debris into distinct radial spokes.,Voxel
+V0691,Plasma ring · Full spread,Charge,Full spread,Show an overloaded machine releasing luminous pieces. Spread fragments in all directions.,Voxel
+V0692,Plasma ring · Narrow jets,Charge,Narrow jets,Show an overloaded machine releasing luminous pieces. Cluster the flow into three tight jets.,Voxel
+V0693,Plasma ring · Low fan,Charge,Low fan,Show an overloaded machine releasing luminous pieces. Keep the main impulse close to the ground.,Voxel
+V0694,Plasma ring · Double pulse,Charge,Double pulse,Show an overloaded machine releasing luminous pieces. Follow the first release with a smaller second wave.,Voxel
+V0695,Plasma ring · Vertical plume,Charge,Vertical plume,Show an overloaded machine releasing luminous pieces. Bias the movement upward into a tall plume.,Voxel
+V0696,Plasma ring · Spiral release,Charge,Spiral release,Show an overloaded machine releasing luminous pieces. Turn the launch direction over time.,Voxel
+V0697,Plasma ring · Crossing streams,Charge,Crossing streams,Show an overloaded machine releasing luminous pieces. Cross two opposing streams at the origin.,Voxel
+V0698,Plasma ring · Rippling edge,Charge,Rippling edge,Show an overloaded machine releasing luminous pieces. Stagger emission around the perimeter.,Voxel
+V0699,Plasma ring · Delayed fragments,Charge,Delayed fragments,Show an overloaded machine releasing luminous pieces. Send the smaller pieces out after the larger ones.,Voxel
+V0700,Plasma ring · Radial spokes,Charge,Radial spokes,Show an overloaded machine releasing luminous pieces. Separate the debris into distinct radial spokes.,Voxel
+V0701,Pollen pop · Full spread,Spore,Full spread,Scatter suspended motes from a harvested plant or magical grove. Spread fragments in all directions.,Voxel
+V0702,Pollen pop · Narrow jets,Spore,Narrow jets,Scatter suspended motes from a harvested plant or magical grove. Cluster the flow into three tight jets.,Voxel
+V0703,Pollen pop · Low fan,Spore,Low fan,Scatter suspended motes from a harvested plant or magical grove. Keep the main impulse close to the ground.,Voxel
+V0704,Pollen pop · Double pulse,Spore,Double pulse,Scatter suspended motes from a harvested plant or magical grove. Follow the first release with a smaller second wave.,Voxel
+V0705,Pollen pop · Vertical plume,Spore,Vertical plume,Scatter suspended motes from a harvested plant or magical grove. Bias the movement upward into a tall plume.,Voxel
+V0706,Pollen pop · Spiral release,Spore,Spiral release,Scatter suspended motes from a harvested plant or magical grove. Turn the launch direction over time.,Voxel
+V0707,Pollen pop · Crossing streams,Spore,Crossing streams,Scatter suspended motes from a harvested plant or magical grove. Cross two opposing streams at the origin.,Voxel
+V0708,Pollen pop · Rippling edge,Spore,Rippling edge,Scatter suspended motes from a harvested plant or magical grove. Stagger emission around the perimeter.,Voxel
+V0709,Pollen pop · Delayed fragments,Spore,Delayed fragments,Scatter suspended motes from a harvested plant or magical grove. Send the smaller pieces out after the larger ones.,Voxel
+V0710,Pollen pop · Radial spokes,Spore,Radial spokes,Scatter suspended motes from a harvested plant or magical grove. Separate the debris into distinct radial spokes.,Voxel
+V0711,Fungal puff · Full spread,Spore,Full spread,Scatter suspended motes from a harvested plant or magical grove. Spread fragments in all directions.,Voxel
+V0712,Fungal puff · Narrow jets,Spore,Narrow jets,Scatter suspended motes from a harvested plant or magical grove. Cluster the flow into three tight jets.,Voxel
+V0713,Fungal puff · Low fan,Spore,Low fan,Scatter suspended motes from a harvested plant or magical grove. Keep the main impulse close to the ground.,Voxel
+V0714,Fungal puff · Double pulse,Spore,Double pulse,Scatter suspended motes from a harvested plant or magical grove. Follow the first release with a smaller second wave.,Voxel
+V0715,Fungal puff · Vertical plume,Spore,Vertical plume,Scatter suspended motes from a harvested plant or magical grove. Bias the movement upward into a tall plume.,Voxel
+V0716,Fungal puff · Spiral release,Spore,Spiral release,Scatter suspended motes from a harvested plant or magical grove. Turn the launch direction over time.,Voxel
+V0717,Fungal puff · Crossing streams,Spore,Crossing streams,Scatter suspended motes from a harvested plant or magical grove. Cross two opposing streams at the origin.,Voxel
+V0718,Fungal puff · Rippling edge,Spore,Rippling edge,Scatter suspended motes from a harvested plant or magical grove. Stagger emission around the perimeter.,Voxel
+V0719,Fungal puff · Delayed fragments,Spore,Delayed fragments,Scatter suspended motes from a harvested plant or magical grove. Send the smaller pieces out after the larger ones.,Voxel
+V0720,Fungal puff · Radial spokes,Spore,Radial spokes,Scatter suspended motes from a harvested plant or magical grove. Separate the debris into distinct radial spokes.,Voxel
+V0721,Seed dispersal · Full spread,Spore,Full spread,Scatter suspended motes from a harvested plant or magical grove. Spread fragments in all directions.,Voxel
+V0722,Seed dispersal · Narrow jets,Spore,Narrow jets,Scatter suspended motes from a harvested plant or magical grove. Cluster the flow into three tight jets.,Voxel
+V0723,Seed dispersal · Low fan,Spore,Low fan,Scatter suspended motes from a harvested plant or magical grove. Keep the main impulse close to the ground.,Voxel
+V0724,Seed dispersal · Double pulse,Spore,Double pulse,Scatter suspended motes from a harvested plant or magical grove. Follow the first release with a smaller second wave.,Voxel
+V0725,Seed dispersal · Vertical plume,Spore,Vertical plume,Scatter suspended motes from a harvested plant or magical grove. Bias the movement upward into a tall plume.,Voxel
+V0726,Seed dispersal · Spiral release,Spore,Spiral release,Scatter suspended motes from a harvested plant or magical grove. Turn the launch direction over time.,Voxel
+V0727,Seed dispersal · Crossing streams,Spore,Crossing streams,Scatter suspended motes from a harvested plant or magical grove. Cross two opposing streams at the origin.,Voxel
+V0728,Seed dispersal · Rippling edge,Spore,Rippling edge,Scatter suspended motes from a harvested plant or magical grove. Stagger emission around the perimeter.,Voxel
+V0729,Seed dispersal · Delayed fragments,Spore,Delayed fragments,Scatter suspended motes from a harvested plant or magical grove. Send the smaller pieces out after the larger ones.,Voxel
+V0730,Seed dispersal · Radial spokes,Spore,Radial spokes,Scatter suspended motes from a harvested plant or magical grove. Separate the debris into distinct radial spokes.,Voxel
+V0731,Bloom trail · Full spread,Spore,Full spread,Scatter suspended motes from a harvested plant or magical grove. Spread fragments in all directions.,Voxel
+V0732,Bloom trail · Narrow jets,Spore,Narrow jets,Scatter suspended motes from a harvested plant or magical grove. Cluster the flow into three tight jets.,Voxel
+V0733,Bloom trail · Low fan,Spore,Low fan,Scatter suspended motes from a harvested plant or magical grove. Keep the main impulse close to the ground.,Voxel
+V0734,Bloom trail · Double pulse,Spore,Double pulse,Scatter suspended motes from a harvested plant or magical grove. Follow the first release with a smaller second wave.,Voxel
+V0735,Bloom trail · Vertical plume,Spore,Vertical plume,Scatter suspended motes from a harvested plant or magical grove. Bias the movement upward into a tall plume.,Voxel
+V0736,Bloom trail · Spiral release,Spore,Spiral release,Scatter suspended motes from a harvested plant or magical grove. Turn the launch direction over time.,Voxel
+V0737,Bloom trail · Crossing streams,Spore,Crossing streams,Scatter suspended motes from a harvested plant or magical grove. Cross two opposing streams at the origin.,Voxel
+V0738,Bloom trail · Rippling edge,Spore,Rippling edge,Scatter suspended motes from a harvested plant or magical grove. Stagger emission around the perimeter.,Voxel
+V0739,Bloom trail · Delayed fragments,Spore,Delayed fragments,Scatter suspended motes from a harvested plant or magical grove. Send the smaller pieces out after the larger ones.,Voxel
+V0740,Bloom trail · Radial spokes,Spore,Radial spokes,Scatter suspended motes from a harvested plant or magical grove. Separate the debris into distinct radial spokes.,Voxel
+V0741,Spore circle · Full spread,Spore,Full spread,Scatter suspended motes from a harvested plant or magical grove. Spread fragments in all directions.,Voxel
+V0742,Spore circle · Narrow jets,Spore,Narrow jets,Scatter suspended motes from a harvested plant or magical grove. Cluster the flow into three tight jets.,Voxel
+V0743,Spore circle · Low fan,Spore,Low fan,Scatter suspended motes from a harvested plant or magical grove. Keep the main impulse close to the ground.,Voxel
+V0744,Spore circle · Double pulse,Spore,Double pulse,Scatter suspended motes from a harvested plant or magical grove. Follow the first release with a smaller second wave.,Voxel
+V0745,Spore circle · Vertical plume,Spore,Vertical plume,Scatter suspended motes from a harvested plant or magical grove. Bias the movement upward into a tall plume.,Voxel
+V0746,Spore circle · Spiral release,Spore,Spiral release,Scatter suspended motes from a harvested plant or magical grove. Turn the launch direction over time.,Voxel
+V0747,Spore circle · Crossing streams,Spore,Crossing streams,Scatter suspended motes from a harvested plant or magical grove. Cross two opposing streams at the origin.,Voxel
+V0748,Spore circle · Rippling edge,Spore,Rippling edge,Scatter suspended motes from a harvested plant or magical grove. Stagger emission around the perimeter.,Voxel
+V0749,Spore circle · Delayed fragments,Spore,Delayed fragments,Scatter suspended motes from a harvested plant or magical grove. Send the smaller pieces out after the larger ones.,Voxel
+V0750,Spore circle · Radial spokes,Spore,Radial spokes,Scatter suspended motes from a harvested plant or magical grove. Separate the debris into distinct radial spokes.,Voxel
+V0751,Gold shower · Full spread,Burst reward,Full spread,Celebrate a reward by releasing bright pieces that fall back down. Spread fragments in all directions.,Voxel
+V0752,Gold shower · Narrow jets,Burst reward,Narrow jets,Celebrate a reward by releasing bright pieces that fall back down. Cluster the flow into three tight jets.,Voxel
+V0753,Gold shower · Low fan,Burst reward,Low fan,Celebrate a reward by releasing bright pieces that fall back down. Keep the main impulse close to the ground.,Voxel
+V0754,Gold shower · Double pulse,Burst reward,Double pulse,Celebrate a reward by releasing bright pieces that fall back down. Follow the first release with a smaller second wave.,Voxel
+V0755,Gold shower · Vertical plume,Burst reward,Vertical plume,Celebrate a reward by releasing bright pieces that fall back down. Bias the movement upward into a tall plume.,Voxel
+V0756,Gold shower · Spiral release,Burst reward,Spiral release,Celebrate a reward by releasing bright pieces that fall back down. Turn the launch direction over time.,Voxel
+V0757,Gold shower · Crossing streams,Burst reward,Crossing streams,Celebrate a reward by releasing bright pieces that fall back down. Cross two opposing streams at the origin.,Voxel
+V0758,Gold shower · Rippling edge,Burst reward,Rippling edge,Celebrate a reward by releasing bright pieces that fall back down. Stagger emission around the perimeter.,Voxel
+V0759,Gold shower · Delayed fragments,Burst reward,Delayed fragments,Celebrate a reward by releasing bright pieces that fall back down. Send the smaller pieces out after the larger ones.,Voxel
+V0760,Gold shower · Radial spokes,Burst reward,Radial spokes,Celebrate a reward by releasing bright pieces that fall back down. Separate the debris into distinct radial spokes.,Voxel
+V0761,Gem spray · Full spread,Burst reward,Full spread,Celebrate a reward by releasing bright pieces that fall back down. Spread fragments in all directions.,Voxel
+V0762,Gem spray · Narrow jets,Burst reward,Narrow jets,Celebrate a reward by releasing bright pieces that fall back down. Cluster the flow into three tight jets.,Voxel
+V0763,Gem spray · Low fan,Burst reward,Low fan,Celebrate a reward by releasing bright pieces that fall back down. Keep the main impulse close to the ground.,Voxel
+V0764,Gem spray · Double pulse,Burst reward,Double pulse,Celebrate a reward by releasing bright pieces that fall back down. Follow the first release with a smaller second wave.,Voxel
+V0765,Gem spray · Vertical plume,Burst reward,Vertical plume,Celebrate a reward by releasing bright pieces that fall back down. Bias the movement upward into a tall plume.,Voxel
+V0766,Gem spray · Spiral release,Burst reward,Spiral release,Celebrate a reward by releasing bright pieces that fall back down. Turn the launch direction over time.,Voxel
+V0767,Gem spray · Crossing streams,Burst reward,Crossing streams,Celebrate a reward by releasing bright pieces that fall back down. Cross two opposing streams at the origin.,Voxel
+V0768,Gem spray · Rippling edge,Burst reward,Rippling edge,Celebrate a reward by releasing bright pieces that fall back down. Stagger emission around the perimeter.,Voxel
+V0769,Gem spray · Delayed fragments,Burst reward,Delayed fragments,Celebrate a reward by releasing bright pieces that fall back down. Send the smaller pieces out after the larger ones.,Voxel
+V0770,Gem spray · Radial spokes,Burst reward,Radial spokes,Celebrate a reward by releasing bright pieces that fall back down. Separate the debris into distinct radial spokes.,Voxel
+V0771,Loot spill · Full spread,Burst reward,Full spread,Celebrate a reward by releasing bright pieces that fall back down. Spread fragments in all directions.,Voxel
+V0772,Loot spill · Narrow jets,Burst reward,Narrow jets,Celebrate a reward by releasing bright pieces that fall back down. Cluster the flow into three tight jets.,Voxel
+V0773,Loot spill · Low fan,Burst reward,Low fan,Celebrate a reward by releasing bright pieces that fall back down. Keep the main impulse close to the ground.,Voxel
+V0774,Loot spill · Double pulse,Burst reward,Double pulse,Celebrate a reward by releasing bright pieces that fall back down. Follow the first release with a smaller second wave.,Voxel
+V0775,Loot spill · Vertical plume,Burst reward,Vertical plume,Celebrate a reward by releasing bright pieces that fall back down. Bias the movement upward into a tall plume.,Voxel
+V0776,Loot spill · Spiral release,Burst reward,Spiral release,Celebrate a reward by releasing bright pieces that fall back down. Turn the launch direction over time.,Voxel
+V0777,Loot spill · Crossing streams,Burst reward,Crossing streams,Celebrate a reward by releasing bright pieces that fall back down. Cross two opposing streams at the origin.,Voxel
+V0778,Loot spill · Rippling edge,Burst reward,Rippling edge,Celebrate a reward by releasing bright pieces that fall back down. Stagger emission around the perimeter.,Voxel
+V0779,Loot spill · Delayed fragments,Burst reward,Delayed fragments,Celebrate a reward by releasing bright pieces that fall back down. Send the smaller pieces out after the larger ones.,Voxel
+V0780,Loot spill · Radial spokes,Burst reward,Radial spokes,Celebrate a reward by releasing bright pieces that fall back down. Separate the debris into distinct radial spokes.,Voxel
+V0781,Reward trail · Full spread,Burst reward,Full spread,Celebrate a reward by releasing bright pieces that fall back down. Spread fragments in all directions.,Voxel
+V0782,Reward trail · Narrow jets,Burst reward,Narrow jets,Celebrate a reward by releasing bright pieces that fall back down. Cluster the flow into three tight jets.,Voxel
+V0783,Reward trail · Low fan,Burst reward,Low fan,Celebrate a reward by releasing bright pieces that fall back down. Keep the main impulse close to the ground.,Voxel
+V0784,Reward trail · Double pulse,Burst reward,Double pulse,Celebrate a reward by releasing bright pieces that fall back down. Follow the first release with a smaller second wave.,Voxel
+V0785,Reward trail · Vertical plume,Burst reward,Vertical plume,Celebrate a reward by releasing bright pieces that fall back down. Bias the movement upward into a tall plume.,Voxel
+V0786,Reward trail · Spiral release,Burst reward,Spiral release,Celebrate a reward by releasing bright pieces that fall back down. Turn the launch direction over time.,Voxel
+V0787,Reward trail · Crossing streams,Burst reward,Crossing streams,Celebrate a reward by releasing bright pieces that fall back down. Cross two opposing streams at the origin.,Voxel
+V0788,Reward trail · Rippling edge,Burst reward,Rippling edge,Celebrate a reward by releasing bright pieces that fall back down. Stagger emission around the perimeter.,Voxel
+V0789,Reward trail · Delayed fragments,Burst reward,Delayed fragments,Celebrate a reward by releasing bright pieces that fall back down. Send the smaller pieces out after the larger ones.,Voxel
+V0790,Reward trail · Radial spokes,Burst reward,Radial spokes,Celebrate a reward by releasing bright pieces that fall back down. Separate the debris into distinct radial spokes.,Voxel
+V0791,Jackpot wave · Full spread,Burst reward,Full spread,Celebrate a reward by releasing bright pieces that fall back down. Spread fragments in all directions.,Voxel
+V0792,Jackpot wave · Narrow jets,Burst reward,Narrow jets,Celebrate a reward by releasing bright pieces that fall back down. Cluster the flow into three tight jets.,Voxel
+V0793,Jackpot wave · Low fan,Burst reward,Low fan,Celebrate a reward by releasing bright pieces that fall back down. Keep the main impulse close to the ground.,Voxel
+V0794,Jackpot wave · Double pulse,Burst reward,Double pulse,Celebrate a reward by releasing bright pieces that fall back down. Follow the first release with a smaller second wave.,Voxel
+V0795,Jackpot wave · Vertical plume,Burst reward,Vertical plume,Celebrate a reward by releasing bright pieces that fall back down. Bias the movement upward into a tall plume.,Voxel
+V0796,Jackpot wave · Spiral release,Burst reward,Spiral release,Celebrate a reward by releasing bright pieces that fall back down. Turn the launch direction over time.,Voxel
+V0797,Jackpot wave · Crossing streams,Burst reward,Crossing streams,Celebrate a reward by releasing bright pieces that fall back down. Cross two opposing streams at the origin.,Voxel
+V0798,Jackpot wave · Rippling edge,Burst reward,Rippling edge,Celebrate a reward by releasing bright pieces that fall back down. Stagger emission around the perimeter.,Voxel
+V0799,Jackpot wave · Delayed fragments,Burst reward,Delayed fragments,Celebrate a reward by releasing bright pieces that fall back down. Send the smaller pieces out after the larger ones.,Voxel
+V0800,Jackpot wave · Radial spokes,Burst reward,Radial spokes,Celebrate a reward by releasing bright pieces that fall back down. Separate the debris into distinct radial spokes.,Voxel
+V0801,Ground scuff · Full spread,Dust,Full spread,"Raise a low, short-lived cloud of loose grit. Spread fragments in all directions.",Voxel
+V0802,Ground scuff · Narrow jets,Dust,Narrow jets,"Raise a low, short-lived cloud of loose grit. Cluster the flow into three tight jets.",Voxel
+V0803,Ground scuff · Low fan,Dust,Low fan,"Raise a low, short-lived cloud of loose grit. Keep the main impulse close to the ground.",Voxel
+V0804,Ground scuff · Double pulse,Dust,Double pulse,"Raise a low, short-lived cloud of loose grit. Follow the first release with a smaller second wave.",Voxel
+V0805,Ground scuff · Vertical plume,Dust,Vertical plume,"Raise a low, short-lived cloud of loose grit. Bias the movement upward into a tall plume.",Voxel
+V0806,Ground scuff · Spiral release,Dust,Spiral release,"Raise a low, short-lived cloud of loose grit. Turn the launch direction over time.",Voxel
+V0807,Ground scuff · Crossing streams,Dust,Crossing streams,"Raise a low, short-lived cloud of loose grit. Cross two opposing streams at the origin.",Voxel
+V0808,Ground scuff · Rippling edge,Dust,Rippling edge,"Raise a low, short-lived cloud of loose grit. Stagger emission around the perimeter.",Voxel
+V0809,Ground scuff · Delayed fragments,Dust,Delayed fragments,"Raise a low, short-lived cloud of loose grit. Send the smaller pieces out after the larger ones.",Voxel
+V0810,Ground scuff · Radial spokes,Dust,Radial spokes,"Raise a low, short-lived cloud of loose grit. Separate the debris into distinct radial spokes.",Voxel
+V0811,Dust puff · Full spread,Dust,Full spread,"Raise a low, short-lived cloud of loose grit. Spread fragments in all directions.",Voxel
+V0812,Dust puff · Narrow jets,Dust,Narrow jets,"Raise a low, short-lived cloud of loose grit. Cluster the flow into three tight jets.",Voxel
+V0813,Dust puff · Low fan,Dust,Low fan,"Raise a low, short-lived cloud of loose grit. Keep the main impulse close to the ground.",Voxel
+V0814,Dust puff · Double pulse,Dust,Double pulse,"Raise a low, short-lived cloud of loose grit. Follow the first release with a smaller second wave.",Voxel
+V0815,Dust puff · Vertical plume,Dust,Vertical plume,"Raise a low, short-lived cloud of loose grit. Bias the movement upward into a tall plume.",Voxel
+V0816,Dust puff · Spiral release,Dust,Spiral release,"Raise a low, short-lived cloud of loose grit. Turn the launch direction over time.",Voxel
+V0817,Dust puff · Crossing streams,Dust,Crossing streams,"Raise a low, short-lived cloud of loose grit. Cross two opposing streams at the origin.",Voxel
+V0818,Dust puff · Rippling edge,Dust,Rippling edge,"Raise a low, short-lived cloud of loose grit. Stagger emission around the perimeter.",Voxel
+V0819,Dust puff · Delayed fragments,Dust,Delayed fragments,"Raise a low, short-lived cloud of loose grit. Send the smaller pieces out after the larger ones.",Voxel
+V0820,Dust puff · Radial spokes,Dust,Radial spokes,"Raise a low, short-lived cloud of loose grit. Separate the debris into distinct radial spokes.",Voxel
+V0821,Skid plume · Full spread,Dust,Full spread,"Raise a low, short-lived cloud of loose grit. Spread fragments in all directions.",Voxel
+V0822,Skid plume · Narrow jets,Dust,Narrow jets,"Raise a low, short-lived cloud of loose grit. Cluster the flow into three tight jets.",Voxel
+V0823,Skid plume · Low fan,Dust,Low fan,"Raise a low, short-lived cloud of loose grit. Keep the main impulse close to the ground.",Voxel
+V0824,Skid plume · Double pulse,Dust,Double pulse,"Raise a low, short-lived cloud of loose grit. Follow the first release with a smaller second wave.",Voxel
+V0825,Skid plume · Vertical plume,Dust,Vertical plume,"Raise a low, short-lived cloud of loose grit. Bias the movement upward into a tall plume.",Voxel
+V0826,Skid plume · Spiral release,Dust,Spiral release,"Raise a low, short-lived cloud of loose grit. Turn the launch direction over time.",Voxel
+V0827,Skid plume · Crossing streams,Dust,Crossing streams,"Raise a low, short-lived cloud of loose grit. Cross two opposing streams at the origin.",Voxel
+V0828,Skid plume · Rippling edge,Dust,Rippling edge,"Raise a low, short-lived cloud of loose grit. Stagger emission around the perimeter.",Voxel
+V0829,Skid plume · Delayed fragments,Dust,Delayed fragments,"Raise a low, short-lived cloud of loose grit. Send the smaller pieces out after the larger ones.",Voxel
+V0830,Skid plume · Radial spokes,Dust,Radial spokes,"Raise a low, short-lived cloud of loose grit. Separate the debris into distinct radial spokes.",Voxel
+V0831,Sprint wake · Full spread,Dust,Full spread,"Raise a low, short-lived cloud of loose grit. Spread fragments in all directions.",Voxel
+V0832,Sprint wake · Narrow jets,Dust,Narrow jets,"Raise a low, short-lived cloud of loose grit. Cluster the flow into three tight jets.",Voxel
+V0833,Sprint wake · Low fan,Dust,Low fan,"Raise a low, short-lived cloud of loose grit. Keep the main impulse close to the ground.",Voxel
+V0834,Sprint wake · Double pulse,Dust,Double pulse,"Raise a low, short-lived cloud of loose grit. Follow the first release with a smaller second wave.",Voxel
+V0835,Sprint wake · Vertical plume,Dust,Vertical plume,"Raise a low, short-lived cloud of loose grit. Bias the movement upward into a tall plume.",Voxel
+V0836,Sprint wake · Spiral release,Dust,Spiral release,"Raise a low, short-lived cloud of loose grit. Turn the launch direction over time.",Voxel
+V0837,Sprint wake · Crossing streams,Dust,Crossing streams,"Raise a low, short-lived cloud of loose grit. Cross two opposing streams at the origin.",Voxel
+V0838,Sprint wake · Rippling edge,Dust,Rippling edge,"Raise a low, short-lived cloud of loose grit. Stagger emission around the perimeter.",Voxel
+V0839,Sprint wake · Delayed fragments,Dust,Delayed fragments,"Raise a low, short-lived cloud of loose grit. Send the smaller pieces out after the larger ones.",Voxel
+V0840,Sprint wake · Radial spokes,Dust,Radial spokes,"Raise a low, short-lived cloud of loose grit. Separate the debris into distinct radial spokes.",Voxel
+V0841,Landing cloud · Full spread,Dust,Full spread,"Raise a low, short-lived cloud of loose grit. Spread fragments in all directions.",Voxel
+V0842,Landing cloud · Narrow jets,Dust,Narrow jets,"Raise a low, short-lived cloud of loose grit. Cluster the flow into three tight jets.",Voxel
+V0843,Landing cloud · Low fan,Dust,Low fan,"Raise a low, short-lived cloud of loose grit. Keep the main impulse close to the ground.",Voxel
+V0844,Landing cloud · Double pulse,Dust,Double pulse,"Raise a low, short-lived cloud of loose grit. Follow the first release with a smaller second wave.",Voxel
+V0845,Landing cloud · Vertical plume,Dust,Vertical plume,"Raise a low, short-lived cloud of loose grit. Bias the movement upward into a tall plume.",Voxel
+V0846,Landing cloud · Spiral release,Dust,Spiral release,"Raise a low, short-lived cloud of loose grit. Turn the launch direction over time.",Voxel
+V0847,Landing cloud · Crossing streams,Dust,Crossing streams,"Raise a low, short-lived cloud of loose grit. Cross two opposing streams at the origin.",Voxel
+V0848,Landing cloud · Rippling edge,Dust,Rippling edge,"Raise a low, short-lived cloud of loose grit. Stagger emission around the perimeter.",Voxel
+V0849,Landing cloud · Delayed fragments,Dust,Delayed fragments,"Raise a low, short-lived cloud of loose grit. Send the smaller pieces out after the larger ones.",Voxel
+V0850,Landing cloud · Radial spokes,Dust,Radial spokes,"Raise a low, short-lived cloud of loose grit. Separate the debris into distinct radial spokes.",Voxel
+V0851,Warp arrival · Full spread,Warp,Full spread,Pull blocks inward before reversing into a release. Spread fragments in all directions.,Voxel
+V0852,Warp arrival · Narrow jets,Warp,Narrow jets,Pull blocks inward before reversing into a release. Cluster the flow into three tight jets.,Voxel
+V0853,Warp arrival · Low fan,Warp,Low fan,Pull blocks inward before reversing into a release. Keep the main impulse close to the ground.,Voxel
+V0854,Warp arrival · Double pulse,Warp,Double pulse,Pull blocks inward before reversing into a release. Follow the first release with a smaller second wave.,Voxel
+V0855,Warp arrival · Vertical plume,Warp,Vertical plume,Pull blocks inward before reversing into a release. Bias the movement upward into a tall plume.,Voxel
+V0856,Warp arrival · Spiral release,Warp,Spiral release,Pull blocks inward before reversing into a release. Turn the launch direction over time.,Voxel
+V0857,Warp arrival · Crossing streams,Warp,Crossing streams,Pull blocks inward before reversing into a release. Cross two opposing streams at the origin.,Voxel
+V0858,Warp arrival · Rippling edge,Warp,Rippling edge,Pull blocks inward before reversing into a release. Stagger emission around the perimeter.,Voxel
+V0859,Warp arrival · Delayed fragments,Warp,Delayed fragments,Pull blocks inward before reversing into a release. Send the smaller pieces out after the larger ones.,Voxel
+V0860,Warp arrival · Radial spokes,Warp,Radial spokes,Pull blocks inward before reversing into a release. Separate the debris into distinct radial spokes.,Voxel
+V0861,Phase scatter · Full spread,Warp,Full spread,Pull blocks inward before reversing into a release. Spread fragments in all directions.,Voxel
+V0862,Phase scatter · Narrow jets,Warp,Narrow jets,Pull blocks inward before reversing into a release. Cluster the flow into three tight jets.,Voxel
+V0863,Phase scatter · Low fan,Warp,Low fan,Pull blocks inward before reversing into a release. Keep the main impulse close to the ground.,Voxel
+V0864,Phase scatter · Double pulse,Warp,Double pulse,Pull blocks inward before reversing into a release. Follow the first release with a smaller second wave.,Voxel
+V0865,Phase scatter · Vertical plume,Warp,Vertical plume,Pull blocks inward before reversing into a release. Bias the movement upward into a tall plume.,Voxel
+V0866,Phase scatter · Spiral release,Warp,Spiral release,Pull blocks inward before reversing into a release. Turn the launch direction over time.,Voxel
+V0867,Phase scatter · Crossing streams,Warp,Crossing streams,Pull blocks inward before reversing into a release. Cross two opposing streams at the origin.,Voxel
+V0868,Phase scatter · Rippling edge,Warp,Rippling edge,Pull blocks inward before reversing into a release. Stagger emission around the perimeter.,Voxel
+V0869,Phase scatter · Delayed fragments,Warp,Delayed fragments,Pull blocks inward before reversing into a release. Send the smaller pieces out after the larger ones.,Voxel
+V0870,Phase scatter · Radial spokes,Warp,Radial spokes,Pull blocks inward before reversing into a release. Separate the debris into distinct radial spokes.,Voxel
+V0871,Portal ejection · Full spread,Warp,Full spread,Pull blocks inward before reversing into a release. Spread fragments in all directions.,Voxel
+V0872,Portal ejection · Narrow jets,Warp,Narrow jets,Pull blocks inward before reversing into a release. Cluster the flow into three tight jets.,Voxel
+V0873,Portal ejection · Low fan,Warp,Low fan,Pull blocks inward before reversing into a release. Keep the main impulse close to the ground.,Voxel
+V0874,Portal ejection · Double pulse,Warp,Double pulse,Pull blocks inward before reversing into a release. Follow the first release with a smaller second wave.,Voxel
+V0875,Portal ejection · Vertical plume,Warp,Vertical plume,Pull blocks inward before reversing into a release. Bias the movement upward into a tall plume.,Voxel
+V0876,Portal ejection · Spiral release,Warp,Spiral release,Pull blocks inward before reversing into a release. Turn the launch direction over time.,Voxel
+V0877,Portal ejection · Crossing streams,Warp,Crossing streams,Pull blocks inward before reversing into a release. Cross two opposing streams at the origin.,Voxel
+V0878,Portal ejection · Rippling edge,Warp,Rippling edge,Pull blocks inward before reversing into a release. Stagger emission around the perimeter.,Voxel
+V0879,Portal ejection · Delayed fragments,Warp,Delayed fragments,Pull blocks inward before reversing into a release. Send the smaller pieces out after the larger ones.,Voxel
+V0880,Portal ejection · Radial spokes,Warp,Radial spokes,Pull blocks inward before reversing into a release. Separate the debris into distinct radial spokes.,Voxel
+V0881,Blink trail · Full spread,Warp,Full spread,Pull blocks inward before reversing into a release. Spread fragments in all directions.,Voxel
+V0882,Blink trail · Narrow jets,Warp,Narrow jets,Pull blocks inward before reversing into a release. Cluster the flow into three tight jets.,Voxel
+V0883,Blink trail · Low fan,Warp,Low fan,Pull blocks inward before reversing into a release. Keep the main impulse close to the ground.,Voxel
+V0884,Blink trail · Double pulse,Warp,Double pulse,Pull blocks inward before reversing into a release. Follow the first release with a smaller second wave.,Voxel
+V0885,Blink trail · Vertical plume,Warp,Vertical plume,Pull blocks inward before reversing into a release. Bias the movement upward into a tall plume.,Voxel
+V0886,Blink trail · Spiral release,Warp,Spiral release,Pull blocks inward before reversing into a release. Turn the launch direction over time.,Voxel
+V0887,Blink trail · Crossing streams,Warp,Crossing streams,Pull blocks inward before reversing into a release. Cross two opposing streams at the origin.,Voxel
+V0888,Blink trail · Rippling edge,Warp,Rippling edge,Pull blocks inward before reversing into a release. Stagger emission around the perimeter.,Voxel
+V0889,Blink trail · Delayed fragments,Warp,Delayed fragments,Pull blocks inward before reversing into a release. Send the smaller pieces out after the larger ones.,Voxel
+V0890,Blink trail · Radial spokes,Warp,Radial spokes,Pull blocks inward before reversing into a release. Separate the debris into distinct radial spokes.,Voxel
+V0891,Gate activation · Full spread,Warp,Full spread,Pull blocks inward before reversing into a release. Spread fragments in all directions.,Voxel
+V0892,Gate activation · Narrow jets,Warp,Narrow jets,Pull blocks inward before reversing into a release. Cluster the flow into three tight jets.,Voxel
+V0893,Gate activation · Low fan,Warp,Low fan,Pull blocks inward before reversing into a release. Keep the main impulse close to the ground.,Voxel
+V0894,Gate activation · Double pulse,Warp,Double pulse,Pull blocks inward before reversing into a release. Follow the first release with a smaller second wave.,Voxel
+V0895,Gate activation · Vertical plume,Warp,Vertical plume,Pull blocks inward before reversing into a release. Bias the movement upward into a tall plume.,Voxel
+V0896,Gate activation · Spiral release,Warp,Spiral release,Pull blocks inward before reversing into a release. Turn the launch direction over time.,Voxel
+V0897,Gate activation · Crossing streams,Warp,Crossing streams,Pull blocks inward before reversing into a release. Cross two opposing streams at the origin.,Voxel
+V0898,Gate activation · Rippling edge,Warp,Rippling edge,Pull blocks inward before reversing into a release. Stagger emission around the perimeter.,Voxel
+V0899,Gate activation · Delayed fragments,Warp,Delayed fragments,Pull blocks inward before reversing into a release. Send the smaller pieces out after the larger ones.,Voxel
+V0900,Gate activation · Radial spokes,Warp,Radial spokes,Pull blocks inward before reversing into a release. Separate the debris into distinct radial spokes.,Voxel
+V0901,Downpour · Full spread,Weather,Full spread,Bring falling blocks through a localized weather zone. Spread fragments in all directions.,Voxel
+V0902,Downpour · Narrow jets,Weather,Narrow jets,Bring falling blocks through a localized weather zone. Cluster the flow into three tight jets.,Voxel
+V0903,Downpour · Low fan,Weather,Low fan,Bring falling blocks through a localized weather zone. Keep the main impulse close to the ground.,Voxel
+V0904,Downpour · Double pulse,Weather,Double pulse,Bring falling blocks through a localized weather zone. Follow the first release with a smaller second wave.,Voxel
+V0905,Downpour · Vertical plume,Weather,Vertical plume,Bring falling blocks through a localized weather zone. Bias the movement upward into a tall plume.,Voxel
+V0906,Downpour · Spiral release,Weather,Spiral release,Bring falling blocks through a localized weather zone. Turn the launch direction over time.,Voxel
+V0907,Downpour · Crossing streams,Weather,Crossing streams,Bring falling blocks through a localized weather zone. Cross two opposing streams at the origin.,Voxel
+V0908,Downpour · Rippling edge,Weather,Rippling edge,Bring falling blocks through a localized weather zone. Stagger emission around the perimeter.,Voxel
+V0909,Downpour · Delayed fragments,Weather,Delayed fragments,Bring falling blocks through a localized weather zone. Send the smaller pieces out after the larger ones.,Voxel
+V0910,Downpour · Radial spokes,Weather,Radial spokes,Bring falling blocks through a localized weather zone. Separate the debris into distinct radial spokes.,Voxel
+V0911,Hailstorm · Full spread,Weather,Full spread,Bring falling blocks through a localized weather zone. Spread fragments in all directions.,Voxel
+V0912,Hailstorm · Narrow jets,Weather,Narrow jets,Bring falling blocks through a localized weather zone. Cluster the flow into three tight jets.,Voxel
+V0913,Hailstorm · Low fan,Weather,Low fan,Bring falling blocks through a localized weather zone. Keep the main impulse close to the ground.,Voxel
+V0914,Hailstorm · Double pulse,Weather,Double pulse,Bring falling blocks through a localized weather zone. Follow the first release with a smaller second wave.,Voxel
+V0915,Hailstorm · Vertical plume,Weather,Vertical plume,Bring falling blocks through a localized weather zone. Bias the movement upward into a tall plume.,Voxel
+V0916,Hailstorm · Spiral release,Weather,Spiral release,Bring falling blocks through a localized weather zone. Turn the launch direction over time.,Voxel
+V0917,Hailstorm · Crossing streams,Weather,Crossing streams,Bring falling blocks through a localized weather zone. Cross two opposing streams at the origin.,Voxel
+V0918,Hailstorm · Rippling edge,Weather,Rippling edge,Bring falling blocks through a localized weather zone. Stagger emission around the perimeter.,Voxel
+V0919,Hailstorm · Delayed fragments,Weather,Delayed fragments,Bring falling blocks through a localized weather zone. Send the smaller pieces out after the larger ones.,Voxel
+V0920,Hailstorm · Radial spokes,Weather,Radial spokes,Bring falling blocks through a localized weather zone. Separate the debris into distinct radial spokes.,Voxel
+V0921,Windblown snow · Full spread,Weather,Full spread,Bring falling blocks through a localized weather zone. Spread fragments in all directions.,Voxel
+V0922,Windblown snow · Narrow jets,Weather,Narrow jets,Bring falling blocks through a localized weather zone. Cluster the flow into three tight jets.,Voxel
+V0923,Windblown snow · Low fan,Weather,Low fan,Bring falling blocks through a localized weather zone. Keep the main impulse close to the ground.,Voxel
+V0924,Windblown snow · Double pulse,Weather,Double pulse,Bring falling blocks through a localized weather zone. Follow the first release with a smaller second wave.,Voxel
+V0925,Windblown snow · Vertical plume,Weather,Vertical plume,Bring falling blocks through a localized weather zone. Bias the movement upward into a tall plume.,Voxel
+V0926,Windblown snow · Spiral release,Weather,Spiral release,Bring falling blocks through a localized weather zone. Turn the launch direction over time.,Voxel
+V0927,Windblown snow · Crossing streams,Weather,Crossing streams,Bring falling blocks through a localized weather zone. Cross two opposing streams at the origin.,Voxel
+V0928,Windblown snow · Rippling edge,Weather,Rippling edge,Bring falling blocks through a localized weather zone. Stagger emission around the perimeter.,Voxel
+V0929,Windblown snow · Delayed fragments,Weather,Delayed fragments,Bring falling blocks through a localized weather zone. Send the smaller pieces out after the larger ones.,Voxel
+V0930,Windblown snow · Radial spokes,Weather,Radial spokes,Bring falling blocks through a localized weather zone. Separate the debris into distinct radial spokes.,Voxel
+V0931,Passing squall · Full spread,Weather,Full spread,Bring falling blocks through a localized weather zone. Spread fragments in all directions.,Voxel
+V0932,Passing squall · Narrow jets,Weather,Narrow jets,Bring falling blocks through a localized weather zone. Cluster the flow into three tight jets.,Voxel
+V0933,Passing squall · Low fan,Weather,Low fan,Bring falling blocks through a localized weather zone. Keep the main impulse close to the ground.,Voxel
+V0934,Passing squall · Double pulse,Weather,Double pulse,Bring falling blocks through a localized weather zone. Follow the first release with a smaller second wave.,Voxel
+V0935,Passing squall · Vertical plume,Weather,Vertical plume,Bring falling blocks through a localized weather zone. Bias the movement upward into a tall plume.,Voxel
+V0936,Passing squall · Spiral release,Weather,Spiral release,Bring falling blocks through a localized weather zone. Turn the launch direction over time.,Voxel
+V0937,Passing squall · Crossing streams,Weather,Crossing streams,Bring falling blocks through a localized weather zone. Cross two opposing streams at the origin.,Voxel
+V0938,Passing squall · Rippling edge,Weather,Rippling edge,Bring falling blocks through a localized weather zone. Stagger emission around the perimeter.,Voxel
+V0939,Passing squall · Delayed fragments,Weather,Delayed fragments,Bring falling blocks through a localized weather zone. Send the smaller pieces out after the larger ones.,Voxel
+V0940,Passing squall · Radial spokes,Weather,Radial spokes,Bring falling blocks through a localized weather zone. Separate the debris into distinct radial spokes.,Voxel
+V0941,Freezing mist · Full spread,Weather,Full spread,Bring falling blocks through a localized weather zone. Spread fragments in all directions.,Voxel
+V0942,Freezing mist · Narrow jets,Weather,Narrow jets,Bring falling blocks through a localized weather zone. Cluster the flow into three tight jets.,Voxel
+V0943,Freezing mist · Low fan,Weather,Low fan,Bring falling blocks through a localized weather zone. Keep the main impulse close to the ground.,Voxel
+V0944,Freezing mist · Double pulse,Weather,Double pulse,Bring falling blocks through a localized weather zone. Follow the first release with a smaller second wave.,Voxel
+V0945,Freezing mist · Vertical plume,Weather,Vertical plume,Bring falling blocks through a localized weather zone. Bias the movement upward into a tall plume.,Voxel
+V0946,Freezing mist · Spiral release,Weather,Spiral release,Bring falling blocks through a localized weather zone. Turn the launch direction over time.,Voxel
+V0947,Freezing mist · Crossing streams,Weather,Crossing streams,Bring falling blocks through a localized weather zone. Cross two opposing streams at the origin.,Voxel
+V0948,Freezing mist · Rippling edge,Weather,Rippling edge,Bring falling blocks through a localized weather zone. Stagger emission around the perimeter.,Voxel
+V0949,Freezing mist · Delayed fragments,Weather,Delayed fragments,Bring falling blocks through a localized weather zone. Send the smaller pieces out after the larger ones.,Voxel
+V0950,Freezing mist · Radial spokes,Weather,Radial spokes,Bring falling blocks through a localized weather zone. Separate the debris into distinct radial spokes.,Voxel
+V0951,Slime splat · Full spread,Slime,Full spread,Land heavy viscous clumps that flatten and shrink. Spread fragments in all directions.,Voxel
+V0952,Slime splat · Narrow jets,Slime,Narrow jets,Land heavy viscous clumps that flatten and shrink. Cluster the flow into three tight jets.,Voxel
+V0953,Slime splat · Low fan,Slime,Low fan,Land heavy viscous clumps that flatten and shrink. Keep the main impulse close to the ground.,Voxel
+V0954,Slime splat · Double pulse,Slime,Double pulse,Land heavy viscous clumps that flatten and shrink. Follow the first release with a smaller second wave.,Voxel
+V0955,Slime splat · Vertical plume,Slime,Vertical plume,Land heavy viscous clumps that flatten and shrink. Bias the movement upward into a tall plume.,Voxel
+V0956,Slime splat · Spiral release,Slime,Spiral release,Land heavy viscous clumps that flatten and shrink. Turn the launch direction over time.,Voxel
+V0957,Slime splat · Crossing streams,Slime,Crossing streams,Land heavy viscous clumps that flatten and shrink. Cross two opposing streams at the origin.,Voxel
+V0958,Slime splat · Rippling edge,Slime,Rippling edge,Land heavy viscous clumps that flatten and shrink. Stagger emission around the perimeter.,Voxel
+V0959,Slime splat · Delayed fragments,Slime,Delayed fragments,Land heavy viscous clumps that flatten and shrink. Send the smaller pieces out after the larger ones.,Voxel
+V0960,Slime splat · Radial spokes,Slime,Radial spokes,Land heavy viscous clumps that flatten and shrink. Separate the debris into distinct radial spokes.,Voxel
+V0961,Bubble pop · Full spread,Slime,Full spread,Land heavy viscous clumps that flatten and shrink. Spread fragments in all directions.,Voxel
+V0962,Bubble pop · Narrow jets,Slime,Narrow jets,Land heavy viscous clumps that flatten and shrink. Cluster the flow into three tight jets.,Voxel
+V0963,Bubble pop · Low fan,Slime,Low fan,Land heavy viscous clumps that flatten and shrink. Keep the main impulse close to the ground.,Voxel
+V0964,Bubble pop · Double pulse,Slime,Double pulse,Land heavy viscous clumps that flatten and shrink. Follow the first release with a smaller second wave.,Voxel
+V0965,Bubble pop · Vertical plume,Slime,Vertical plume,Land heavy viscous clumps that flatten and shrink. Bias the movement upward into a tall plume.,Voxel
+V0966,Bubble pop · Spiral release,Slime,Spiral release,Land heavy viscous clumps that flatten and shrink. Turn the launch direction over time.,Voxel
+V0967,Bubble pop · Crossing streams,Slime,Crossing streams,Land heavy viscous clumps that flatten and shrink. Cross two opposing streams at the origin.,Voxel
+V0968,Bubble pop · Rippling edge,Slime,Rippling edge,Land heavy viscous clumps that flatten and shrink. Stagger emission around the perimeter.,Voxel
+V0969,Bubble pop · Delayed fragments,Slime,Delayed fragments,Land heavy viscous clumps that flatten and shrink. Send the smaller pieces out after the larger ones.,Voxel
+V0970,Bubble pop · Radial spokes,Slime,Radial spokes,Land heavy viscous clumps that flatten and shrink. Separate the debris into distinct radial spokes.,Voxel
+V0971,Acid splash · Full spread,Slime,Full spread,Land heavy viscous clumps that flatten and shrink. Spread fragments in all directions.,Voxel
+V0972,Acid splash · Narrow jets,Slime,Narrow jets,Land heavy viscous clumps that flatten and shrink. Cluster the flow into three tight jets.,Voxel
+V0973,Acid splash · Low fan,Slime,Low fan,Land heavy viscous clumps that flatten and shrink. Keep the main impulse close to the ground.,Voxel
+V0974,Acid splash · Double pulse,Slime,Double pulse,Land heavy viscous clumps that flatten and shrink. Follow the first release with a smaller second wave.,Voxel
+V0975,Acid splash · Vertical plume,Slime,Vertical plume,Land heavy viscous clumps that flatten and shrink. Bias the movement upward into a tall plume.,Voxel
+V0976,Acid splash · Spiral release,Slime,Spiral release,Land heavy viscous clumps that flatten and shrink. Turn the launch direction over time.,Voxel
+V0977,Acid splash · Crossing streams,Slime,Crossing streams,Land heavy viscous clumps that flatten and shrink. Cross two opposing streams at the origin.,Voxel
+V0978,Acid splash · Rippling edge,Slime,Rippling edge,Land heavy viscous clumps that flatten and shrink. Stagger emission around the perimeter.,Voxel
+V0979,Acid splash · Delayed fragments,Slime,Delayed fragments,Land heavy viscous clumps that flatten and shrink. Send the smaller pieces out after the larger ones.,Voxel
+V0980,Acid splash · Radial spokes,Slime,Radial spokes,Land heavy viscous clumps that flatten and shrink. Separate the debris into distinct radial spokes.,Voxel
+V0981,Goo trail · Full spread,Slime,Full spread,Land heavy viscous clumps that flatten and shrink. Spread fragments in all directions.,Voxel
+V0982,Goo trail · Narrow jets,Slime,Narrow jets,Land heavy viscous clumps that flatten and shrink. Cluster the flow into three tight jets.,Voxel
+V0983,Goo trail · Low fan,Slime,Low fan,Land heavy viscous clumps that flatten and shrink. Keep the main impulse close to the ground.,Voxel
+V0984,Goo trail · Double pulse,Slime,Double pulse,Land heavy viscous clumps that flatten and shrink. Follow the first release with a smaller second wave.,Voxel
+V0985,Goo trail · Vertical plume,Slime,Vertical plume,Land heavy viscous clumps that flatten and shrink. Bias the movement upward into a tall plume.,Voxel
+V0986,Goo trail · Spiral release,Slime,Spiral release,Land heavy viscous clumps that flatten and shrink. Turn the launch direction over time.,Voxel
+V0987,Goo trail · Crossing streams,Slime,Crossing streams,Land heavy viscous clumps that flatten and shrink. Cross two opposing streams at the origin.,Voxel
+V0988,Goo trail · Rippling edge,Slime,Rippling edge,Land heavy viscous clumps that flatten and shrink. Stagger emission around the perimeter.,Voxel
+V0989,Goo trail · Delayed fragments,Slime,Delayed fragments,Land heavy viscous clumps that flatten and shrink. Send the smaller pieces out after the larger ones.,Voxel
+V0990,Goo trail · Radial spokes,Slime,Radial spokes,Land heavy viscous clumps that flatten and shrink. Separate the debris into distinct radial spokes.,Voxel
+V0991,Swamp churn · Full spread,Slime,Full spread,Land heavy viscous clumps that flatten and shrink. Spread fragments in all directions.,Voxel
+V0992,Swamp churn · Narrow jets,Slime,Narrow jets,Land heavy viscous clumps that flatten and shrink. Cluster the flow into three tight jets.,Voxel
+V0993,Swamp churn · Low fan,Slime,Low fan,Land heavy viscous clumps that flatten and shrink. Keep the main impulse close to the ground.,Voxel
+V0994,Swamp churn · Double pulse,Slime,Double pulse,Land heavy viscous clumps that flatten and shrink. Follow the first release with a smaller second wave.,Voxel
+V0995,Swamp churn · Vertical plume,Slime,Vertical plume,Land heavy viscous clumps that flatten and shrink. Bias the movement upward into a tall plume.,Voxel
+V0996,Swamp churn · Spiral release,Slime,Spiral release,Land heavy viscous clumps that flatten and shrink. Turn the launch direction over time.,Voxel
+V0997,Swamp churn · Crossing streams,Slime,Crossing streams,Land heavy viscous clumps that flatten and shrink. Cross two opposing streams at the origin.,Voxel
+V0998,Swamp churn · Rippling edge,Slime,Rippling edge,Land heavy viscous clumps that flatten and shrink. Stagger emission around the perimeter.,Voxel
+V0999,Swamp churn · Delayed fragments,Slime,Delayed fragments,Land heavy viscous clumps that flatten and shrink. Send the smaller pieces out after the larger ones.,Voxel
+V1000,Swamp churn · Radial spokes,Slime,Radial spokes,Land heavy viscous clumps that flatten and shrink. Separate the debris into distinct radial spokes.,Voxel
