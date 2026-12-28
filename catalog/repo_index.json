@@ -951,5 +951,29 @@
   "migrated_to_drive_removed_from_github": {
     "file_count": 46,
     "total_mb": 1552.65
+  },
+  "external_3d_library": {
+    "drive_folder_id": "1tu4qnbuOFpAN8zCMWvSxK8M43aDZ5Ojj",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1tu4qnbuOFpAN8zCMWvSxK8M43aDZ5Ojj",
+    "drive_path": "Assets/01_Zips/External_3D_Library",
+    "index_json": "catalog/external_library_index.json",
+    "files_csv": "catalog/external_library_files.csv",
+    "summary": {
+      "source_file_count": 54,
+      "copied_new": 54,
+      "skipped_existing": 0,
+      "skipped_duplicates": 0,
+      "total_gb": 75.04
+    },
+    "category_folders": {
+      "Animations": "16DrlgjJOewlIf-iA526sWUIgxrD0sx6u",
+      "Docs": "1aw8uoV2zEHz1A-fmpAho4UzeWQx6rYn7",
+      "Fonts": "1kf3nCpWuJ2jtGQZg8Z39CAfJoN9yFO5H",
+      "HDRIs": "19DdkBVIPaeePOwPSxH0BBUvP8Zv7sc_n",
+      "Lookdev": "1mdlO0OsfTeeJydeNU2ia32pX_jseqZGM",
+      "Props": "1ITWNU-wBl73v_nXkucmEoqrmgQgozDBc",
+      "Textures": "1fnud8gQLAVM3AvPKF7-DHUyTvPojUYiR",
+      "VFX_VDB": "1nnA0BtWHVii3LGeaYNSaJFtbc34oxkyf"
+    }
   }
 }

@@ -25,3 +25,21 @@ Central asset catalog for Roblox GFX, Blender rigs, PBR textures, lighting packs
 ## `texture/juios/` Status
 
 See **[texture/juios/README.md](texture/juios/README.md)** — **6 packs** are migrated to Google Drive (`01_Zips/` + `02_Raw/`) and removed from GitHub; **12 newly added packs** remain on GitHub pending upload to Drive.
+
+<!-- EXT_LIB_START -->
+## External 3D Filmmaking Library (`Assets/01_Zips/External_3D_Library/`)
+
+Server-side copied from shared folder `1YDhvA2Sj7iuSU8mNsUSpi4SkAKGcn4Nr` — **54 files (75.04 GB)** indexed in [external_library_index.json](catalog/external_library_index.json) and [external_library_files.csv](catalog/external_library_files.csv) ([open Drive folder](https://drive.google.com/drive/folders/1tu4qnbuOFpAN8zCMWvSxK8M43aDZ5Ojj)).
+
+| Category | Files | Size | Drive Folder ID |
+| --- | ---: | ---: | --- |
+| `Animations` | 9 | 3.04 GB | `16DrlgjJOewlIf-iA526sWUIgxrD0sx6u` |
+| `Docs` | 3 | 0.00 GB | `1aw8uoV2zEHz1A-fmpAho4UzeWQx6rYn7` |
+| `Fonts` | 1 | 0.04 GB | `1kf3nCpWuJ2jtGQZg8Z39CAfJoN9yFO5H` |
+| `HDRIs` | 7 | 23.63 GB | `19DdkBVIPaeePOwPSxH0BBUvP8Zv7sc_n` |
+| `Lookdev` | 2 | 0.00 GB | `1mdlO0OsfTeeJydeNU2ia32pX_jseqZGM` |
+| `Props` | 4 | 1.27 GB | `1ITWNU-wBl73v_nXkucmEoqrmgQgozDBc` |
+| `Textures` | 10 | 23.25 GB | `1fnud8gQLAVM3AvPKF7-DHUyTvPojUYiR` |
+| `VFX_VDB` | 18 | 23.83 GB | `1nnA0BtWHVii3LGeaYNSaJFtbc34oxkyf` |
+<!-- EXT_LIB_END -->
+
