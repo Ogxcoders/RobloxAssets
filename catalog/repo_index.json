@@ -1798,5 +1798,22 @@
       "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01",
       "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01"
     }
-  ]
+  ],
+  "google_drive": {
+    "assets_folder_id": "18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o",
+    "zips_folder_id": "1Ybf3GzFWrvFd16g9KTI2Pe9en0kf5I-A",
+    "raw_folder_id": "1bYcqBWTf3PKp-BS90tvL0w69NsRI2IDr",
+    "catalog_backup_folder_id": "1mE7CwQz6jq0kW3bfEBLd7QsX_nySiDVE",
+    "folder_url": "https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o",
+    "drive_index_json": "catalog/drive_index.json",
+    "drive_files_csv": "catalog/drive_files.csv",
+    "summary": {
+      "zip_count": 20,
+      "zip_total_mb": 1543.43,
+      "raw_count": 2265,
+      "raw_total_mb": 2107.0,
+      "unique_raw_files": 2055,
+      "duplicate_raw_files": 210
+    }
+  }
 }

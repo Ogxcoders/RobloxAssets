@@ -2,6 +2,21 @@
 
 Complete AI-agent and human index for [Ogxcoders/RobloxAssets](https://github.com/Ogxcoders/RobloxAssets) (`main`, **92 repo files**, **1570.9 MB**, **2618 catalog codes**, **2,247 unpacked archive entries**).
 
+<!-- GDRIVE_START -->
+## Google Drive Storage (`Assets/`)
+
+Primary full-file storage lives in Google Drive (`Assets/`):
+- **Root folder:** [https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o](https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o) (`18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o`)
+- **`01_Zips/`** (`1Ybf3GzFWrvFd16g9KTI2Pe9en0kf5I-A`): **20** complete joined `.zip` packs (**1543.43 MB**) — no `.part-*` splits needed.
+- **`02_Raw/`** (`1bYcqBWTf3PKp-BS90tvL0w69NsRI2IDr`): **2265** unzipped files (**2107.0 MB**, 2055 unique by SHA-256, 210 exact duplicates flagged via `duplicate_of`).
+- **`03_Catalog_Backup/`** (`1mE7CwQz6jq0kW3bfEBLd7QsX_nySiDVE`): backup copy of catalog files.
+- **Machine indexes:** [drive_index.json](drive_index.json) (all Drive IDs, SHA-256, URLs, `gdown_cmd`), [drive_files.csv](drive_files.csv) (flat CSV), [codes.csv](codes.csv) (enriched with `drive_zip_id`, `drive_raw_id`, `gdown_cmd`).
+
+**How AI agents fetch a single file without downloading a full pack:**
+- Signed-in agent (`rclone`): `rclone copy "gdrive:<drive_path>" ./`
+- Public agent (after `Assets/` is shared as *Anyone with the link → Viewer*): `gdown <drive_file_id>`
+<!-- GDRIVE_END -->
+
 ## AI Agent Quick-Start (start here)
 
 | File | Format | Use it for |
