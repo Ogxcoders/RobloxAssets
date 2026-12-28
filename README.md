@@ -57,7 +57,7 @@ Central asset catalog for Roblox GFX, Blender rigs, PBR textures, lighting packs
 ## How AI Agents Download a Single File
 
 - **Signed-in agent (`rclone`):** `rclone copy "gdrive:<drive_raw_path>" ./`
-- **Public agent (`gdown`, when `Assets/` is shared as *Anyone with the link → Viewer*):** `gdown <drive_file_id>`
+- **Public agent (`gdown`, public — no login required):** `gdown <drive_file_id>`
 
 ## `texture/juios/` Status
 

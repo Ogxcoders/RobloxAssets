@@ -17,7 +17,7 @@ Central AI-agent & human catalog for **Ogxcoders/RobloxAssets**.
 
 **Fetch one single asset fast (no full-zip download needed):**
 - **Signed-in agent (`rclone`):** `rclone copy "gdrive:<drive_raw_path>" ./`
-- **Public / unauthenticated agent (`gdown`, once `Assets/` is shared as *Anyone with the link → Viewer*):** `gdown <drive_raw_id>` *(or `<drive_zip_id>` for full multi-file packs)*
+- **Public / unauthenticated agent (`gdown`, public — no login required):** `gdown <drive_raw_id>` *(or `<drive_zip_id>` for full multi-file packs)*
 
 <!-- PUBLIC_DRIVE_START -->
 ## Public Google Drive Access (No Login Required for AI Agents)
