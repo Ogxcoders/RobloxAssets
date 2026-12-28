@@ -1,0 +1,1802 @@
+{
+  "schema_version": "2.0",
+  "generated_utc": "2026-12-28T13:58:44Z",
+  "repository": {
+    "owner": "Ogxcoders",
+    "name": "RobloxAssets",
+    "branch": "main",
+    "url": "https://github.com/Ogxcoders/RobloxAssets",
+    "raw_base_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main",
+    "blob_base_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main",
+    "indexed_from_commit": "ce43ab1e0cebfc5467f9ea9eeb8adf2074858c17",
+    "total_files": 92,
+    "total_bytes": 1647237540,
+    "total_mb": 1570.93,
+    "total_catalog_codes": 2618,
+    "total_unpacked_file_entries": 2247
+  },
+  "catalog_entry_points": {
+    "human_and_agent_readme": "catalog/README.md",
+    "machine_index_json": "catalog/repo_index.json",
+    "all_repo_files_csv": "catalog/repo_files.csv",
+    "asset_codes_csv": "catalog/codes.csv",
+    "unpacked_and_repo_files_csv": "catalog/all_files.csv"
+  },
+  "notes": [
+    "Root README.md says '3 downloaded in this session' under texture/juios/, while texture/juios/ actually contains 6 downloaded PBR material packs (~737 MB).",
+    "Category U (Kenney fantasy textures, 117 items) is preview-only in catalog/images/20_Kenney_Textures.jpg; source zip is not stored in this repository.",
+    "SHAs/sizes in files[] reflect commit ce43ab1e0cebfc5467f9ea9eeb8adf2074858c17; catalog/README.md, codes.csv, all_files.csv, repo_files.csv, and repo_index.json are updated in the commit adding this index."
+  ],
+  "split_archives": [
+    {
+      "id": "CTR-Pack",
+      "output_zip": "CTR-Pack.zip",
+      "part_count": 2,
+      "total_bytes": 105961073,
+      "total_mb": 101.05,
+      "contains": "CTR Template 1.2.blend (Bacon boy/girl I1-I2), CTR Asset Pack.psd (J1-J104), skies & thumbnail assets",
+      "bash_join_command": "cat 'CTR-Pack-split/CTR-Pack.zip.part-00' 'CTR-Pack-split/CTR-Pack.zip.part-01' > 'CTR-Pack.zip'",
+      "powershell_join_command": "$out=[IO.File]::Create('CTR-Pack.zip'); $b=[IO.File]::ReadAllBytes('CTR-Pack-split/CTR-Pack.zip.part-00'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('CTR-Pack-split/CTR-Pack.zip.part-01'); $out.Write($b,0,$b.Length); $out.Close()",
+      "parts": [
+        {
+          "path": "CTR-Pack-split/CTR-Pack.zip.part-00",
+          "bytes": 99614720,
+          "sha": "315059b13a2f4c124b5f2b8f7d188f71b1635883",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/CTR-Pack-split/CTR-Pack.zip.part-00"
+        },
+        {
+          "path": "CTR-Pack-split/CTR-Pack.zip.part-01",
+          "bytes": 6346353,
+          "sha": "1ae065461748b912d554ead150c5fa8e372d7afb",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/CTR-Pack-split/CTR-Pack.zip.part-01"
+        }
+      ]
+    },
+    {
+      "id": "SFX-Pack",
+      "output_zip": "1000+UR.FASTEDITOR SFX.zip",
+      "part_count": 5,
+      "total_bytes": 486647109,
+      "total_mb": 464.1,
+      "contains": "937 sound effects (X1-X937)",
+      "bash_join_command": "cat 'SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-00' 'SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-01' 'SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-02' 'SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-03' 'SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-04' > '1000+UR.FASTEDITOR SFX.zip'",
+      "powershell_join_command": "$out=[IO.File]::Create('1000+UR.FASTEDITOR SFX.zip'); $b=[IO.File]::ReadAllBytes('SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-00'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-01'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-02'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-03'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-04'); $out.Write($b,0,$b.Length); $out.Close()",
+      "parts": [
+        {
+          "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-00",
+          "bytes": 99614720,
+          "sha": "7a2bf34b99c81c7cb4097585797c565941387f2e",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-00"
+        },
+        {
+          "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-01",
+          "bytes": 99614720,
+          "sha": "e609d08cf8582ab5c543cce26ceb153cace82de6",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-01"
+        },
+        {
+          "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-02",
+          "bytes": 99614720,
+          "sha": "d1ec34e2a54b40567687c9c3e365cc7661f49866",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-02"
+        },
+        {
+          "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-03",
+          "bytes": 99614720,
+          "sha": "f6a0b291947551543c21899c1ff069798bffdf89",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-03"
+        },
+        {
+          "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-04",
+          "bytes": 88188229,
+          "sha": "719288b8c24cdae23152a2e62496f7f43c7885e8",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-04"
+        }
+      ]
+    },
+    {
+      "id": "Materials_GlassWindows_01",
+      "output_zip": "Materials_GlassWindows_01.zip",
+      "part_count": 3,
+      "total_bytes": 240199746,
+      "total_mb": 229.07,
+      "contains": "9 Julio Sillet Glass/Window PBR materials (part of T1-T54)",
+      "bash_join_command": "cat 'texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00' 'texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01' 'texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02' > 'Materials_GlassWindows_01.zip'",
+      "powershell_join_command": "$out=[IO.File]::Create('Materials_GlassWindows_01.zip'); $b=[IO.File]::ReadAllBytes('texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02'); $out.Write($b,0,$b.Length); $out.Close()",
+      "parts": [
+        {
+          "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00",
+          "bytes": 99614720,
+          "sha": "807c7a799d69b73fffe824de45a428f7c02c5e50",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00"
+        },
+        {
+          "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01",
+          "bytes": 99614720,
+          "sha": "a9c0d5ca2c4739605ecbac3ca7311b2e65cd1def",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01"
+        },
+        {
+          "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02",
+          "bytes": 40970306,
+          "sha": "220d2923fa05e743b9d364515231cd4167286a11",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02"
+        }
+      ]
+    },
+    {
+      "id": "Materials_Wood_02",
+      "output_zip": "Materials_Wood_02.zip",
+      "part_count": 3,
+      "total_bytes": 284931022,
+      "total_mb": 271.73,
+      "contains": "9 Julio Sillet Wood 4K PBR materials (part of T1-T54)",
+      "bash_join_command": "cat 'texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00' 'texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01' 'texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02' > 'Materials_Wood_02.zip'",
+      "powershell_join_command": "$out=[IO.File]::Create('Materials_Wood_02.zip'); $b=[IO.File]::ReadAllBytes('texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02'); $out.Write($b,0,$b.Length); $out.Close()",
+      "parts": [
+        {
+          "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00",
+          "bytes": 99614720,
+          "sha": "970961bb88560e1bde5a6dacb5c03d1c90e3827a",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00"
+        },
+        {
+          "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01",
+          "bytes": 99614720,
+          "sha": "2f5260f29449b1dd15adce5bd4c80882627a213a",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01"
+        },
+        {
+          "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02",
+          "bytes": 85701582,
+          "sha": "ec4b8f9c149639792bc4c0ae7cc09f19f4e46c32",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02"
+        }
+      ]
+    },
+    {
+      "id": "Materials_Fabric_03",
+      "output_zip": "Materials_Fabric_03.zip",
+      "part_count": 2,
+      "total_bytes": 163097260,
+      "total_mb": 155.54,
+      "contains": "9 Julio Sillet Fabric PBR materials (part of T1-T54 & G26-G34)",
+      "bash_join_command": "cat 'texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00' 'texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01' > 'Materials_Fabric_03.zip'",
+      "powershell_join_command": "$out=[IO.File]::Create('Materials_Fabric_03.zip'); $b=[IO.File]::ReadAllBytes('texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00'); $out.Write($b,0,$b.Length); $b=[IO.File]::ReadAllBytes('texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01'); $out.Write($b,0,$b.Length); $out.Close()",
+      "parts": [
+        {
+          "path": "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00",
+          "bytes": 99614720,
+          "sha": "a778c14b0088ab0ca7f41436cb92b498e889b5b4",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00"
+        },
+        {
+          "path": "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01",
+          "bytes": 63482540,
+          "sha": "a00c37469913150cb72ff4b4b715a07f28af850c",
+          "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "prefix": "A",
+      "title": "Rig Vault characters",
+      "count": 19,
+      "repo_paths": [
+        "RobloxRigVault_Free_Release.zip"
+      ],
+      "sheets": [
+        "catalog/images/1_Characters_RigVault.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "A14 has hair and a beanie."
+    },
+    {
+      "prefix": "B",
+      "title": "Starter Rigs",
+      "count": 7,
+      "repo_paths": [
+        "Roblox Starter Rigs v1.2.zip"
+      ],
+      "sheets": [
+        "catalog/images/2_Characters_Starter.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Mostly blank bodies; add face and clothes."
+    },
+    {
+      "prefix": "C",
+      "title": "Rigs Suite R15 bodies (R6 also included)",
+      "count": 12,
+      "repo_paths": [
+        "RobloxRigsSuite.zip"
+      ],
+      "sheets": [
+        "catalog/images/3_Characters_RigsSuite.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Some show missing textures or render stripes."
+    },
+    {
+      "prefix": "D",
+      "title": "Fluid Rig, ViRig, Comix rig",
+      "count": 7,
+      "repo_paths": [
+        "Fluid Rig E2.zip",
+        "ViRig_Addon_1_2_1.zip",
+        "BlockyRigByComixProd.blend"
+      ],
+      "sheets": [
+        "catalog/images/4_Characters_Other.jpg"
+      ],
+      "status": "in_repo_mixed",
+      "note": "D7 is BlockyRigByComixProd.blend (renders pink, missing texture)."
+    },
+    {
+      "prefix": "E",
+      "title": "Hair, hats and accessories",
+      "count": 11,
+      "repo_paths": [
+        "RobloxRigVault_Free_Release.zip"
+      ],
+      "sheets": [
+        "catalog/images/5_Accessories.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Extracted from Rig Vault characters."
+    },
+    {
+      "prefix": "F",
+      "title": "Faces and expressions",
+      "count": 449,
+      "repo_paths": [
+        "Content.zip",
+        "Fluid Rig E2.zip"
+      ],
+      "sheets": [
+        "catalog/images/6_Faces_1.jpg",
+        "catalog/images/6_Faces_2.jpg",
+        "catalog/images/6_Faces_3.jpg",
+        "catalog/images/6_Faces_4.jpg",
+        "catalog/images/6_Faces_5.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "383 in Content.zip/Content/Roblox HD Faces.zip; 134 in Fluid Rig E2.zip."
+    },
+    {
+      "prefix": "G",
+      "title": "Clothing fabrics and patterns",
+      "count": 34,
+      "repo_paths": [
+        "Starter-Clothing-Kit.zip",
+        "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00..01"
+      ],
+      "sheets": [
+        "catalog/images/7_Clothing_Fabrics.jpg"
+      ],
+      "status": "in_repo_mixed",
+      "note": "G1-G25 in Starter-Clothing-Kit.zip; G26-G34 in Materials_Fabric_03_split."
+    },
+    {
+      "prefix": "H",
+      "title": "Belts, buttons, pockets, shoes, zips, shading",
+      "count": 61,
+      "repo_paths": [
+        "Starter-Clothing-Kit.zip"
+      ],
+      "sheets": [
+        "catalog/images/8_Clothing_Details.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Clothing overlay textures and details."
+    },
+    {
+      "prefix": "I",
+      "title": "Bacon boy and girl with hair and outfits",
+      "count": 2,
+      "repo_paths": [
+        "CTR-Pack-split/CTR-Pack.zip.part-00..01"
+      ],
+      "sheets": [
+        "catalog/images/10_Bacon_Characters.jpg"
+      ],
+      "status": "in_repo_split_zip",
+      "note": "Inside CTR-Pack/CTR Template 1.2.blend."
+    },
+    {
+      "prefix": "J",
+      "title": "Skies, effects and thumbnail assets",
+      "count": 104,
+      "repo_paths": [
+        "CTR-Pack-split/CTR-Pack.zip.part-00..01"
+      ],
+      "sheets": [
+        "catalog/images/11_Assets_1.jpg",
+        "catalog/images/11_Assets_2.jpg",
+        "catalog/images/11_Assets_3.jpg"
+      ],
+      "status": "in_repo_split_zip",
+      "note": "Inside CTR-Pack/CTR Asset Pack.psd."
+    },
+    {
+      "prefix": "K",
+      "title": "Textures inside the rigs",
+      "count": 56,
+      "repo_paths": [
+        "Fluid Rig E2.zip",
+        "RobloxRigVault_Free_Release.zip",
+        "RobloxRigsSuite.zip",
+        "Roblox Starter Rigs v1.2.zip",
+        "ViRig_Addon_1_2_1.zip"
+      ],
+      "sheets": [
+        "catalog/images/12_Rig_Textures.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Embedded rig diffuse/face/body textures."
+    },
+    {
+      "prefix": "L",
+      "title": "Rig Vault icons",
+      "count": 50,
+      "repo_paths": [
+        "RobloxRigVault_Free_Release.zip"
+      ],
+      "sheets": [
+        "catalog/images/13_RigVault_Icons.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Rigs/ICONS/*.webp; many icons reference characters not in free release."
+    },
+    {
+      "prefix": "M",
+      "title": "Rhino lighting moods",
+      "count": 50,
+      "repo_paths": [
+        "RhinoLighting.zip"
+      ],
+      "sheets": [
+        "catalog/images/14_Lighting.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Rhino Lightrooms/Images/*.png previews + add-on."
+    },
+    {
+      "prefix": "N",
+      "title": "Outfit pack item names",
+      "count": 243,
+      "repo_paths": [
+        "AvatarPack.zip"
+      ],
+      "sheets": [
+        "catalog/images/15_Outfit_Item_Names_1.jpg",
+        "catalog/images/15_Outfit_Item_Names_2.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Names only from 4 Roblox Studio .rbxl files (Default/Fantasy/Jobs/Military)."
+    },
+    {
+      "prefix": "P",
+      "title": "Poses",
+      "count": 311,
+      "repo_paths": [
+        "PosingPack.zip"
+      ],
+      "sheets": [
+        "catalog/images/9_Poses_1.jpg",
+        "catalog/images/9_Poses_2.jpg",
+        "catalog/images/9_Poses_3.jpg",
+        "catalog/images/9_Poses_4.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Single held poses."
+    },
+    {
+      "prefix": "Q",
+      "title": "Eyes",
+      "count": 29,
+      "repo_paths": [
+        "Fluid Rig E2.zip",
+        "RobloxRigsSuite.zip"
+      ],
+      "sheets": [
+        "catalog/images/16_Eyes.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Mix with any R mouth."
+    },
+    {
+      "prefix": "R",
+      "title": "Mouths",
+      "count": 34,
+      "repo_paths": [
+        "Fluid Rig E2.zip",
+        "RobloxRigsSuite.zip"
+      ],
+      "sheets": [
+        "catalog/images/17_Mouths.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Mix with any Q eyes."
+    },
+    {
+      "prefix": "S",
+      "title": "Face extras and add-on images",
+      "count": 14,
+      "repo_paths": [
+        "Fluid Rig E2.zip",
+        "RobloxRigsSuite.zip",
+        "RobloxRigVault_Free_Release.zip"
+      ],
+      "sheets": [
+        "catalog/images/18_Face_Extras.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "Exact paths mapped in catalog/codes.csv."
+    },
+    {
+      "prefix": "T",
+      "title": "World PBR textures (Julio Sillet, 6 packs x 9 materials)",
+      "count": 54,
+      "repo_paths": [
+        "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00..02",
+        "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00..01",
+        "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00..02",
+        "texture/juios/gsbsgn/Stylized_GrassAndDirt.zip",
+        "texture/juios/pphhcc/Materials_Stylized_Concrete.zip",
+        "texture/juios/tubzew/Materials_Stylized_BricksPlaster.zip"
+      ],
+      "sheets": [
+        "catalog/images/19_World_Textures.jpg"
+      ],
+      "status": "in_repo_mixed",
+      "note": "Each material includes basecolor + PBR support maps."
+    },
+    {
+      "prefix": "U",
+      "title": "Kenney fantasy textures",
+      "count": 117,
+      "repo_paths": [],
+      "sheets": [
+        "catalog/images/20_Kenney_Textures.jpg"
+      ],
+      "status": "preview_only_external",
+      "note": "NOT stored in this repository; separately uploaded Kenney zip, preview sheet only."
+    },
+    {
+      "prefix": "V",
+      "title": "Action Lightrooms presets & Head PFP light",
+      "count": 16,
+      "repo_paths": [
+        "ActionLightroomsDEMO.zip",
+        "Head-PFP-Lightroom.zip"
+      ],
+      "sheets": [
+        "catalog/images/22_Lighting_2.jpg"
+      ],
+      "status": "in_repo_zip",
+      "note": "V1-V15 in ActionLightroomsDEMO.zip; V16 in Head-PFP-Lightroom.zip."
+    },
+    {
+      "prefix": "W",
+      "title": "Stylized fantasy tree",
+      "count": 1,
+      "repo_paths": [
+        "Stylized Fantasy Tree 3.2.blend",
+        "Tree Parameters.pdf"
+      ],
+      "sheets": [
+        "catalog/images/23_Tree.jpg"
+      ],
+      "status": "in_repo_direct",
+      "note": "Blender tree generator + PDF guide."
+    },
+    {
+      "prefix": "X",
+      "title": "Sound effects",
+      "count": 937,
+      "repo_paths": [
+        "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-00..04"
+      ],
+      "sheets": [
+        "catalog/images/21_Sounds_01.jpg",
+        "catalog/images/21_Sounds_02.jpg",
+        "catalog/images/21_Sounds_03.jpg",
+        "catalog/images/21_Sounds_04.jpg",
+        "catalog/images/21_Sounds_05.jpg",
+        "catalog/images/21_Sounds_06.jpg",
+        "catalog/images/21_Sounds_07.jpg",
+        "catalog/images/21_Sounds_08.jpg",
+        "catalog/images/21_Sounds_09.jpg"
+      ],
+      "status": "in_repo_split_zip",
+      "note": "Exact inner path in archive_member column of codes.csv. Check rights before public use."
+    }
+  ],
+  "guides_and_docs": [
+    {
+      "path": "EASY ROBLOX HEAD PFP TUTORIAL! .txt",
+      "bytes": 8910,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/EASY%20ROBLOX%20HEAD%20PFP%20TUTORIAL%21%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/EASY%20ROBLOX%20HEAD%20PFP%20TUTORIAL%21%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX BLOCKY RIG (Blender) (ViRig) .txt",
+      "bytes": 4267,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20BLOCKY%20RIG%20%28Blender%29%20%28ViRig%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20BLOCKY%20RIG%20%28Blender%29%20%28ViRig%29%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX GFX LIGHTROOMS ADDON! (Blender) (Action Lightrooms) .txt",
+      "bytes": 5848,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20GFX%20LIGHTROOMS%20ADDON%21%20%28Blender%29%20%28Action%20Lightrooms%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20GFX%20LIGHTROOMS%20ADDON%21%20%28Blender%29%20%28Action%20Lightrooms%29%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX RIGS WITH 2 FACE RIGS, R6, R15 AND MORE! (Blender 3.4+) Fluid Rig .txt",
+      "bytes": 15938,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20RIGS%20WITH%202%20FACE%20RIGS%2C%20R6%2C%20R15%20AND%20MORE%21%20%28Blender%203.4%2B%29%20Fluid%20Rig%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20RIGS%20WITH%202%20FACE%20RIGS%2C%20R6%2C%20R15%20AND%20MORE%21%20%28Blender%203.4%2B%29%20Fluid%20Rig%20.txt"
+    },
+    {
+      "path": "Get Started w Roblox Rig Vault! .txt",
+      "bytes": 4210,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Get%20Started%20w%20Roblox%20Rig%20Vault%21%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Get%20Started%20w%20Roblox%20Rig%20Vault%21%20.txt"
+    },
+    {
+      "path": "How To Install Roblox Rigs Suite .txt",
+      "bytes": 1226,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20To%20Install%20Roblox%20Rigs%20Suite%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20To%20Install%20Roblox%20Rigs%20Suite%20.txt"
+    },
+    {
+      "path": "How To LIGHT Your Roblox GFX .txt",
+      "bytes": 29221,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20To%20LIGHT%20Your%20Roblox%20GFX%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20To%20LIGHT%20Your%20Roblox%20GFX%20.txt"
+    },
+    {
+      "path": "How to MASTER Roblox Posing... .txt",
+      "bytes": 24717,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20MASTER%20Roblox%20Posing...%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20MASTER%20Roblox%20Posing...%20.txt"
+    },
+    {
+      "path": "How to Make Roblox Clothing & Earn Robux FAST! + FREE Starter Kit .txt",
+      "bytes": 12737,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20Make%20Roblox%20Clothing%20%26%20Earn%20Robux%20FAST%21%20%2B%20FREE%20Starter%20Kit%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20Make%20Roblox%20Clothing%20%26%20Earn%20Robux%20FAST%21%20%2B%20FREE%20Starter%20Kit%20.txt"
+    },
+    {
+      "path": "How to Use The ROBLOX STARTER RIGS Full Course .txt",
+      "bytes": 25354,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20Use%20The%20ROBLOX%20STARTER%20RIGS%20Full%20Course%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20Use%20The%20ROBLOX%20STARTER%20RIGS%20Full%20Course%20.txt"
+    },
+    {
+      "path": "I Used ONE Pack to Make a High CTR Thumbnail in 10 Minutes... (FREE) .txt",
+      "bytes": 14904,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/I%20Used%20ONE%20Pack%20to%20Make%20a%20High%20CTR%20Thumbnail%20in%2010%20Minutes...%20%28FREE%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/I%20Used%20ONE%20Pack%20to%20Make%20a%20High%20CTR%20Thumbnail%20in%2010%20Minutes...%20%28FREE%29%20.txt"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1357,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/README.md",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/README.md"
+    },
+    {
+      "path": "Tree Parameters.pdf",
+      "bytes": 287829,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Tree%20Parameters.pdf",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Tree%20Parameters.pdf"
+    },
+    {
+      "path": "texture/juios/README.md",
+      "bytes": 1015,
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/README.md",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/README.md"
+    }
+  ],
+  "files": [
+    {
+      "path": "ActionLightroomsDEMO.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 554526,
+      "size_mb": 0.529,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "39fc2d56527a82891818152a85c090c0045c7c62",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/ActionLightroomsDEMO.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/ActionLightroomsDEMO.zip"
+    },
+    {
+      "path": "AvatarPack.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 2196221,
+      "size_mb": 2.094,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "fabce728edb3749eb8cbe737e1b09ffdfa1e7169",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/AvatarPack.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/AvatarPack.zip"
+    },
+    {
+      "path": "BlockyRigByComixProd.blend",
+      "top_folder": "(root)",
+      "category": "Blender scene / rig (.blend)",
+      "extension": ".blend",
+      "bytes": 842852,
+      "size_mb": 0.804,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "dcbd729ba72a5135b39f38f9eed787843d617440",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/BlockyRigByComixProd.blend",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/BlockyRigByComixProd.blend"
+    },
+    {
+      "path": "CTR-Pack-split/CTR-Pack.zip.part-00",
+      "top_folder": "CTR-Pack-split",
+      "category": "Thumbnail/CTR & Bacon Templates (split archive)",
+      "extension": ".part-00",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "CTR-Pack",
+      "sha": "315059b13a2f4c124b5f2b8f7d188f71b1635883",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/CTR-Pack-split/CTR-Pack.zip.part-00",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/CTR-Pack-split/CTR-Pack.zip.part-00"
+    },
+    {
+      "path": "CTR-Pack-split/CTR-Pack.zip.part-01",
+      "top_folder": "CTR-Pack-split",
+      "category": "Thumbnail/CTR & Bacon Templates (split archive)",
+      "extension": ".part-01",
+      "bytes": 6346353,
+      "size_mb": 6.052,
+      "is_split_part": true,
+      "split_group": "CTR-Pack",
+      "sha": "1ae065461748b912d554ead150c5fa8e372d7afb",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/CTR-Pack-split/CTR-Pack.zip.part-01",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/CTR-Pack-split/CTR-Pack.zip.part-01"
+    },
+    {
+      "path": "Content.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 15266506,
+      "size_mb": 14.559,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "0f2f13728048f1e1ea6f3013a07f7403f02b530e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Content.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Content.zip"
+    },
+    {
+      "path": "EASY ROBLOX HEAD PFP TUTORIAL! .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 8910,
+      "size_mb": 0.008,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "73c6e069377b9634fdd5dc50bf052a5484d265cd",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/EASY%20ROBLOX%20HEAD%20PFP%20TUTORIAL%21%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/EASY%20ROBLOX%20HEAD%20PFP%20TUTORIAL%21%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX BLOCKY RIG (Blender) (ViRig) .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 4267,
+      "size_mb": 0.004,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "6fa7cd195279be9bec633a775628884be6ef8328",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20BLOCKY%20RIG%20%28Blender%29%20%28ViRig%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20BLOCKY%20RIG%20%28Blender%29%20%28ViRig%29%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX GFX LIGHTROOMS ADDON! (Blender) (Action Lightrooms) .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 5848,
+      "size_mb": 0.006,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "87a651f053701404b0e588fcc4b8b1b153c37be3",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20GFX%20LIGHTROOMS%20ADDON%21%20%28Blender%29%20%28Action%20Lightrooms%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20GFX%20LIGHTROOMS%20ADDON%21%20%28Blender%29%20%28Action%20Lightrooms%29%20.txt"
+    },
+    {
+      "path": "FREE ROBLOX RIGS WITH 2 FACE RIGS, R6, R15 AND MORE! (Blender 3.4+) Fluid Rig .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 15938,
+      "size_mb": 0.015,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "c73327c05005b2bdb0633da8e265c82151152847",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/FREE%20ROBLOX%20RIGS%20WITH%202%20FACE%20RIGS%2C%20R6%2C%20R15%20AND%20MORE%21%20%28Blender%203.4%2B%29%20Fluid%20Rig%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/FREE%20ROBLOX%20RIGS%20WITH%202%20FACE%20RIGS%2C%20R6%2C%20R15%20AND%20MORE%21%20%28Blender%203.4%2B%29%20Fluid%20Rig%20.txt"
+    },
+    {
+      "path": "Fluid Rig E2.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 25698084,
+      "size_mb": 24.508,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "dcc22067f6f11ec585fda113d6c9d8ab2d2205ba",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Fluid%20Rig%20E2.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Fluid%20Rig%20E2.zip"
+    },
+    {
+      "path": "Get Started w Roblox Rig Vault! .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 4210,
+      "size_mb": 0.004,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "b0e54e14adcf8d5ee1378497d38bb84efdff07df",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Get%20Started%20w%20Roblox%20Rig%20Vault%21%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Get%20Started%20w%20Roblox%20Rig%20Vault%21%20.txt"
+    },
+    {
+      "path": "Head-PFP-Lightroom.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 105699,
+      "size_mb": 0.101,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "201758ebfba5a4d9db5a059941bddfbfa6f536bf",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Head-PFP-Lightroom.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Head-PFP-Lightroom.zip"
+    },
+    {
+      "path": "How To Install Roblox Rigs Suite .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 1226,
+      "size_mb": 0.001,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "81ac1fe1956824c868c1bd282b6ad9ad2820013e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20To%20Install%20Roblox%20Rigs%20Suite%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20To%20Install%20Roblox%20Rigs%20Suite%20.txt"
+    },
+    {
+      "path": "How To LIGHT Your Roblox GFX .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 29221,
+      "size_mb": 0.028,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "ce32907f46e8124c9058f84d6434af8fb1a97406",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20To%20LIGHT%20Your%20Roblox%20GFX%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20To%20LIGHT%20Your%20Roblox%20GFX%20.txt"
+    },
+    {
+      "path": "How to MASTER Roblox Posing... .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 24717,
+      "size_mb": 0.024,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "a243579eaa6df34fad1d08bb73bade31cc1e724b",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20MASTER%20Roblox%20Posing...%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20MASTER%20Roblox%20Posing...%20.txt"
+    },
+    {
+      "path": "How to Make Roblox Clothing & Earn Robux FAST! + FREE Starter Kit .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 12737,
+      "size_mb": 0.012,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "fbf5e74da44e9f11c1ddae462cbbc2566e8e2190",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20Make%20Roblox%20Clothing%20%26%20Earn%20Robux%20FAST%21%20%2B%20FREE%20Starter%20Kit%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20Make%20Roblox%20Clothing%20%26%20Earn%20Robux%20FAST%21%20%2B%20FREE%20Starter%20Kit%20.txt"
+    },
+    {
+      "path": "How to Use The ROBLOX STARTER RIGS Full Course .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 25354,
+      "size_mb": 0.024,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "70d5044239c72851a42466bbbc4f95d401598aff",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/How%20to%20Use%20The%20ROBLOX%20STARTER%20RIGS%20Full%20Course%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/How%20to%20Use%20The%20ROBLOX%20STARTER%20RIGS%20Full%20Course%20.txt"
+    },
+    {
+      "path": "I Used ONE Pack to Make a High CTR Thumbnail in 10 Minutes... (FREE) .txt",
+      "top_folder": "(root)",
+      "category": "Tutorial / Guide (.txt)",
+      "extension": ".txt",
+      "bytes": 14904,
+      "size_mb": 0.014,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "458e191e5dd25b69bc2ad394e08746716f99e764",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/I%20Used%20ONE%20Pack%20to%20Make%20a%20High%20CTR%20Thumbnail%20in%2010%20Minutes...%20%28FREE%29%20.txt",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/I%20Used%20ONE%20Pack%20to%20Make%20a%20High%20CTR%20Thumbnail%20in%2010%20Minutes...%20%28FREE%29%20.txt"
+    },
+    {
+      "path": "PosingPack.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 16788370,
+      "size_mb": 16.011,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "773e4734d7ac0b9a90251ec27250d67e7127ef05",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/PosingPack.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/PosingPack.zip"
+    },
+    {
+      "path": "README.md",
+      "top_folder": "(root)",
+      "category": "Documentation",
+      "extension": ".md",
+      "bytes": 1357,
+      "size_mb": 0.001,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "e743163c9678870f587243e69a66feeae5959eb3",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/README.md",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/README.md"
+    },
+    {
+      "path": "RhinoLighting.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 43358235,
+      "size_mb": 41.35,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "e21e2c36b14de0b65fc12d5beaaa9d5f1ff3ceae",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/RhinoLighting.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/RhinoLighting.zip"
+    },
+    {
+      "path": "Roblox Starter Rigs v1.2.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 2757532,
+      "size_mb": 2.63,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "486e014e98ba2b117cb1dc8053355c33544aca43",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Roblox%20Starter%20Rigs%20v1.2.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Roblox%20Starter%20Rigs%20v1.2.zip"
+    },
+    {
+      "path": "RobloxRigVault_Free_Release.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 35383635,
+      "size_mb": 33.744,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "71b8c84b3c0e59a4f58b40be52f9ba8ab6da85c9",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/RobloxRigVault_Free_Release.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/RobloxRigVault_Free_Release.zip"
+    },
+    {
+      "path": "RobloxRigsSuite.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 23152975,
+      "size_mb": 22.08,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "c3ba0c00d0ad458fd49f8a95cd513e1623ff3e06",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/RobloxRigsSuite.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/RobloxRigsSuite.zip"
+    },
+    {
+      "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-00",
+      "top_folder": "SFX-Pack-split",
+      "category": "Sound Effects (split archive)",
+      "extension": ".part-00",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "SFX-Pack",
+      "sha": "7a2bf34b99c81c7cb4097585797c565941387f2e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-00",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-00"
+    },
+    {
+      "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-01",
+      "top_folder": "SFX-Pack-split",
+      "category": "Sound Effects (split archive)",
+      "extension": ".part-01",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "SFX-Pack",
+      "sha": "e609d08cf8582ab5c543cce26ceb153cace82de6",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-01",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-01"
+    },
+    {
+      "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-02",
+      "top_folder": "SFX-Pack-split",
+      "category": "Sound Effects (split archive)",
+      "extension": ".part-02",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "SFX-Pack",
+      "sha": "d1ec34e2a54b40567687c9c3e365cc7661f49866",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-02",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-02"
+    },
+    {
+      "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-03",
+      "top_folder": "SFX-Pack-split",
+      "category": "Sound Effects (split archive)",
+      "extension": ".part-03",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "SFX-Pack",
+      "sha": "f6a0b291947551543c21899c1ff069798bffdf89",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-03",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-03"
+    },
+    {
+      "path": "SFX-Pack-split/1000+UR.FASTEDITOR SFX.zip.part-04",
+      "top_folder": "SFX-Pack-split",
+      "category": "Sound Effects (split archive)",
+      "extension": ".part-04",
+      "bytes": 88188229,
+      "size_mb": 84.103,
+      "is_split_part": true,
+      "split_group": "SFX-Pack",
+      "sha": "719288b8c24cdae23152a2e62496f7f43c7885e8",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-04",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/SFX-Pack-split/1000%2BUR.FASTEDITOR%20SFX.zip.part-04"
+    },
+    {
+      "path": "Starter-Clothing-Kit.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 93236602,
+      "size_mb": 88.917,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "89bf59beffa17cf84a57aa1b93a137f9681ed39a",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Starter-Clothing-Kit.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Starter-Clothing-Kit.zip"
+    },
+    {
+      "path": "Stylized Fantasy Tree 3.2.blend",
+      "top_folder": "(root)",
+      "category": "Blender scene / rig (.blend)",
+      "extension": ".blend",
+      "bytes": 2937329,
+      "size_mb": 2.801,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "3793deaa844205f18e575821eb65cd9c8b24e90b",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Stylized%20Fantasy%20Tree%203.2.blend",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Stylized%20Fantasy%20Tree%203.2.blend"
+    },
+    {
+      "path": "Tree Parameters.pdf",
+      "top_folder": "(root)",
+      "category": "Guide (.pdf)",
+      "extension": ".pdf",
+      "bytes": 287829,
+      "size_mb": 0.274,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "6f6d3e967a3321dee832979495f9426db442321e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/Tree%20Parameters.pdf",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/Tree%20Parameters.pdf"
+    },
+    {
+      "path": "ViRig_Addon_1_2_1.zip",
+      "top_folder": "(root)",
+      "category": "Asset archive (.zip)",
+      "extension": ".zip",
+      "bytes": 743590,
+      "size_mb": 0.709,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "b69ca7f2ad0e7156184b077e8356f5c9c9bb7c19",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/ViRig_Addon_1_2_1.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/ViRig_Addon_1_2_1.zip"
+    },
+    {
+      "path": "catalog/README.md",
+      "top_folder": "catalog",
+      "category": "Catalog index",
+      "extension": ".md",
+      "bytes": 4451,
+      "size_mb": 0.004,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "2524f468abe2ada6e1253c19225284a8f43f6b3d",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/README.md",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/README.md"
+    },
+    {
+      "path": "catalog/all_files.csv",
+      "top_folder": "catalog",
+      "category": "Catalog index",
+      "extension": ".csv",
+      "bytes": 264230,
+      "size_mb": 0.252,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "3b325b5cf6dbe09c4c068ef04f6c6e4d3035c7ae",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/all_files.csv",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/all_files.csv"
+    },
+    {
+      "path": "catalog/codes.csv",
+      "top_folder": "catalog",
+      "category": "Catalog index",
+      "extension": ".csv",
+      "bytes": 213965,
+      "size_mb": 0.204,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "c567c6a70ba1ef6d804e8964b1dc9a4101d11e50",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/codes.csv",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/codes.csv"
+    },
+    {
+      "path": "catalog/images/10_Bacon_Characters.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 84249,
+      "size_mb": 0.08,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "51de57d0f2410c0571d9a0aebc0490f9e2ed8e2c",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/10_Bacon_Characters.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/10_Bacon_Characters.jpg"
+    },
+    {
+      "path": "catalog/images/11_Assets_1.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 435425,
+      "size_mb": 0.415,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "e5bfb846cc2d9ed48ae1b0c7c8f79f136bd66bd8",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/11_Assets_1.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/11_Assets_1.jpg"
+    },
+    {
+      "path": "catalog/images/11_Assets_2.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 470302,
+      "size_mb": 0.449,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "00cc41a34e998ca3756857dd0dd00b0328685ec5",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/11_Assets_2.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/11_Assets_2.jpg"
+    },
+    {
+      "path": "catalog/images/11_Assets_3.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 97437,
+      "size_mb": 0.093,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "8f2b3f275764a9f7d4b74bd0d05e9601254b5692",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/11_Assets_3.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/11_Assets_3.jpg"
+    },
+    {
+      "path": "catalog/images/12_Rig_Textures.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 599942,
+      "size_mb": 0.572,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "6d8c490a053502df17f9faea778f41a4462b6c3e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/12_Rig_Textures.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/12_Rig_Textures.jpg"
+    },
+    {
+      "path": "catalog/images/13_RigVault_Icons.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 405621,
+      "size_mb": 0.387,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "f6db43965489252f00b0ef9ab88b2279807ad0c3",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/13_RigVault_Icons.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/13_RigVault_Icons.jpg"
+    },
+    {
+      "path": "catalog/images/14_Lighting.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 510035,
+      "size_mb": 0.486,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "359951fa81645d70556a1597b6009fc58ed02883",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/14_Lighting.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/14_Lighting.jpg"
+    },
+    {
+      "path": "catalog/images/15_Outfit_Item_Names_1.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 611371,
+      "size_mb": 0.583,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "3a9d4198b8b0207a5017c62b6dbe7c8182f46177",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/15_Outfit_Item_Names_1.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/15_Outfit_Item_Names_1.jpg"
+    },
+    {
+      "path": "catalog/images/15_Outfit_Item_Names_2.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 359333,
+      "size_mb": 0.343,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "4b99559c93234815f303948fec862e44a29c530d",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/15_Outfit_Item_Names_2.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/15_Outfit_Item_Names_2.jpg"
+    },
+    {
+      "path": "catalog/images/16_Eyes.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 186495,
+      "size_mb": 0.178,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "f93e645f3adfbd2d14f8fb841ae716a190e7bfb8",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/16_Eyes.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/16_Eyes.jpg"
+    },
+    {
+      "path": "catalog/images/17_Mouths.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 218700,
+      "size_mb": 0.209,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "5c117155ee96ce2f04b8376e018788f171f4dde1",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/17_Mouths.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/17_Mouths.jpg"
+    },
+    {
+      "path": "catalog/images/18_Face_Extras.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 89241,
+      "size_mb": 0.085,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "701485a787c678708702580bff51ab0821cd25e5",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/18_Face_Extras.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/18_Face_Extras.jpg"
+    },
+    {
+      "path": "catalog/images/19_World_Textures.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 785762,
+      "size_mb": 0.749,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "9d6103a1bbbd90ec4bb7e24bb3946ba82ae93641",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/19_World_Textures.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/19_World_Textures.jpg"
+    },
+    {
+      "path": "catalog/images/1_Characters_RigVault.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 357226,
+      "size_mb": 0.341,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "521aa6adebde396445f0c60036c423c59c76aa9f",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/1_Characters_RigVault.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/1_Characters_RigVault.jpg"
+    },
+    {
+      "path": "catalog/images/20_Kenney_Textures.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 695474,
+      "size_mb": 0.663,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "12201f0f50d6fbb0c379e0603a95693f4f06bfdb",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/20_Kenney_Textures.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/20_Kenney_Textures.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_01.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 755590,
+      "size_mb": 0.721,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "bdf74fece36899081cc82593f99da315dd9cfb9e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_01.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_01.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_02.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 617312,
+      "size_mb": 0.589,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "dad8ca8860e4cbd13938e20be66e6c5723d76ab5",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_02.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_02.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_03.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 677540,
+      "size_mb": 0.646,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "7a123ace3e5ada282c27b51a643f5d67ff7aa39c",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_03.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_03.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_04.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 638990,
+      "size_mb": 0.609,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "73f8b26c6195c70f2f4173b7e192a69c6aa93de0",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_04.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_04.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_05.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 563903,
+      "size_mb": 0.538,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "ff412ff5514c4ea9427d21a5f244cde0c6dac3e3",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_05.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_05.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_06.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 676384,
+      "size_mb": 0.645,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "c1d4613e452d75716cf33fb221442c173fcc0b44",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_06.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_06.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_07.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 637122,
+      "size_mb": 0.608,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "ee1c3fe3ca1d67842ddbad83f5b8bb26d029501c",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_07.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_07.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_08.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 810882,
+      "size_mb": 0.773,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "c8621b69eeea3625d82d99a906bce64618549d31",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_08.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_08.jpg"
+    },
+    {
+      "path": "catalog/images/21_Sounds_09.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 190915,
+      "size_mb": 0.182,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "4df17d631b6d671e8d6716dd831342105979735b",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/21_Sounds_09.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/21_Sounds_09.jpg"
+    },
+    {
+      "path": "catalog/images/22_Lighting_2.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 165439,
+      "size_mb": 0.158,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "0358d56db89da83adc6b971f5ee93ac4a45e3e6b",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/22_Lighting_2.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/22_Lighting_2.jpg"
+    },
+    {
+      "path": "catalog/images/23_Tree.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 69077,
+      "size_mb": 0.066,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "07f2b89590e439ec1e51861478cef9c934769713",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/23_Tree.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/23_Tree.jpg"
+    },
+    {
+      "path": "catalog/images/2_Characters_Starter.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 88315,
+      "size_mb": 0.084,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "169677cc9c0f45f2293e69e1e4cf25308235dd60",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/2_Characters_Starter.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/2_Characters_Starter.jpg"
+    },
+    {
+      "path": "catalog/images/3_Characters_RigsSuite.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 178197,
+      "size_mb": 0.17,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "677a6c78c0868ae3cd1e96d935b30db1c1795c22",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/3_Characters_RigsSuite.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/3_Characters_RigsSuite.jpg"
+    },
+    {
+      "path": "catalog/images/4_Characters_Other.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 102646,
+      "size_mb": 0.098,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "309f20ee97362a63507bf73e85e39571487e8a3e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/4_Characters_Other.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/4_Characters_Other.jpg"
+    },
+    {
+      "path": "catalog/images/5_Accessories.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 146897,
+      "size_mb": 0.14,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "d777089d742a430b46aecdf6ad34e2c3bd2890b8",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/5_Accessories.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/5_Accessories.jpg"
+    },
+    {
+      "path": "catalog/images/6_Faces_1.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 620642,
+      "size_mb": 0.592,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "8b460164b053bc44ef810b68478f0d5e4fcc1e09",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/6_Faces_1.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/6_Faces_1.jpg"
+    },
+    {
+      "path": "catalog/images/6_Faces_2.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 602532,
+      "size_mb": 0.575,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "3886f94093b34619089cc530f5dfad036e7c8e5d",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/6_Faces_2.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/6_Faces_2.jpg"
+    },
+    {
+      "path": "catalog/images/6_Faces_3.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 610751,
+      "size_mb": 0.582,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "a12104bf94d657738cc144de98f5f7119f05c1a1",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/6_Faces_3.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/6_Faces_3.jpg"
+    },
+    {
+      "path": "catalog/images/6_Faces_4.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 645970,
+      "size_mb": 0.616,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "9113979404ba0b964cf1dfc44643cde017d51b08",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/6_Faces_4.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/6_Faces_4.jpg"
+    },
+    {
+      "path": "catalog/images/6_Faces_5.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 646213,
+      "size_mb": 0.616,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "22c390018d5aa9909943d38e6c19fd04d4ecfe7a",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/6_Faces_5.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/6_Faces_5.jpg"
+    },
+    {
+      "path": "catalog/images/7_Clothing_Fabrics.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 444319,
+      "size_mb": 0.424,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "32714ed844525d30f9b88daa5091b4a286dcbf61",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/7_Clothing_Fabrics.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/7_Clothing_Fabrics.jpg"
+    },
+    {
+      "path": "catalog/images/8_Clothing_Details.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 459236,
+      "size_mb": 0.438,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "db4c14ca6edbaffd571fab11fd6e46718bba31c1",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/8_Clothing_Details.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/8_Clothing_Details.jpg"
+    },
+    {
+      "path": "catalog/images/9_Poses_1.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 608786,
+      "size_mb": 0.581,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "f2079664c352f6d983063f2b7c65995cb183a3b8",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/9_Poses_1.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/9_Poses_1.jpg"
+    },
+    {
+      "path": "catalog/images/9_Poses_2.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 624607,
+      "size_mb": 0.596,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "1f93935fd4219ff403ada7032333c897ba5e364e",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/9_Poses_2.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/9_Poses_2.jpg"
+    },
+    {
+      "path": "catalog/images/9_Poses_3.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 634821,
+      "size_mb": 0.605,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "6ae056f1fdbc6563c2ea005f7889213e17dc645d",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/9_Poses_3.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/9_Poses_3.jpg"
+    },
+    {
+      "path": "catalog/images/9_Poses_4.jpg",
+      "top_folder": "catalog",
+      "category": "Catalog preview sheet",
+      "extension": ".jpg",
+      "bytes": 560188,
+      "size_mb": 0.534,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "3db9d95fa2719d44fdab3f5aeeb0685c3f796dbe",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/catalog/images/9_Poses_4.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/catalog/images/9_Poses_4.jpg"
+    },
+    {
+      "path": "texture/juios/README.md",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".md",
+      "bytes": 1015,
+      "size_mb": 0.001,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "55ddd3bb68a46aecc0f86793372a5c29e028f79f",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/README.md",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/README.md"
+    },
+    {
+      "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-00",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "Materials_GlassWindows_01",
+      "sha": "807c7a799d69b73fffe824de45a428f7c02c5e50",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-00"
+    },
+    {
+      "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-01",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "Materials_GlassWindows_01",
+      "sha": "a9c0d5ca2c4739605ecbac3ca7311b2e65cd1def",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-01"
+    },
+    {
+      "path": "texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-02",
+      "bytes": 40970306,
+      "size_mb": 39.072,
+      "is_split_part": true,
+      "split_group": "Materials_GlassWindows_01",
+      "sha": "220d2923fa05e743b9d364515231cd4167286a11",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/csodk/Materials_GlassWindows_01_split/Materials_GlassWindows_01.zip.part-02"
+    },
+    {
+      "path": "texture/juios/gsbsgn/Stylized_GrassAndDirt.zip",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".zip",
+      "bytes": 20099375,
+      "size_mb": 19.168,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "8e9cf389f66d78419007bdbffba45c5dafb0ac26",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/gsbsgn/Stylized_GrassAndDirt.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/gsbsgn/Stylized_GrassAndDirt.zip"
+    },
+    {
+      "path": "texture/juios/pphhcc/Materials_Stylized_Concrete.zip",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".zip",
+      "bytes": 27797162,
+      "size_mb": 26.509,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "7180d009b8f9c3664dfb8bca03c2c52cb8201be5",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/pphhcc/Materials_Stylized_Concrete.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/pphhcc/Materials_Stylized_Concrete.zip"
+    },
+    {
+      "path": "texture/juios/pphhcc/Preview.jpg",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".jpg",
+      "bytes": 4294222,
+      "size_mb": 4.095,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "0e123ea0b841c041511f333e9142c0ecf7b1d006",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/pphhcc/Preview.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/pphhcc/Preview.jpg"
+    },
+    {
+      "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-00",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "Materials_Wood_02",
+      "sha": "970961bb88560e1bde5a6dacb5c03d1c90e3827a",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-00"
+    },
+    {
+      "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-01",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "Materials_Wood_02",
+      "sha": "2f5260f29449b1dd15adce5bd4c80882627a213a",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-01"
+    },
+    {
+      "path": "texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-02",
+      "bytes": 85701582,
+      "size_mb": 81.731,
+      "is_split_part": true,
+      "split_group": "Materials_Wood_02",
+      "sha": "ec4b8f9c149639792bc4c0ae7cc09f19f4e46c32",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/sLFhm/Materials_Wood_02_split/Materials_Wood_02.zip.part-02"
+    },
+    {
+      "path": "texture/juios/tubzew/Materials_Stylized_BricksPlaster.zip",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".zip",
+      "bytes": 30424473,
+      "size_mb": 29.015,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "8defa369a0eff43abae7ed8b38a1818165792163",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/tubzew/Materials_Stylized_BricksPlaster.zip",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/tubzew/Materials_Stylized_BricksPlaster.zip"
+    },
+    {
+      "path": "texture/juios/tubzew/Render_Thumb.jpg",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".jpg",
+      "bytes": 1159876,
+      "size_mb": 1.106,
+      "is_split_part": false,
+      "split_group": "",
+      "sha": "e7d9ce12288745a49221c4b8016fd8c518a54462",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/tubzew/Render_Thumb.jpg",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/tubzew/Render_Thumb.jpg"
+    },
+    {
+      "path": "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-00",
+      "bytes": 99614720,
+      "size_mb": 95.0,
+      "is_split_part": true,
+      "split_group": "Materials_Fabric_03",
+      "sha": "a778c14b0088ab0ca7f41436cb92b498e889b5b4",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-00"
+    },
+    {
+      "path": "texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01",
+      "top_folder": "texture",
+      "category": "PBR Material Pack (Julio Sillet)",
+      "extension": ".part-01",
+      "bytes": 63482540,
+      "size_mb": 60.542,
+      "is_split_part": true,
+      "split_group": "Materials_Fabric_03",
+      "sha": "a00c37469913150cb72ff4b4b715a07f28af850c",
+      "raw_url": "https://raw.githubusercontent.com/Ogxcoders/RobloxAssets/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01",
+      "github_url": "https://github.com/Ogxcoders/RobloxAssets/blob/main/texture/juios/ypoknv/Materials_Fabric_03_split/Materials_Fabric_03.zip.part-01"
+    }
+  ]
+}
