@@ -2,6 +2,10 @@
 
 Complete AI-agent and human index for [Ogxcoders/RobloxAssets](https://github.com/Ogxcoders/RobloxAssets) (`main`, **92 repo files**, **1570.9 MB**, **2618 catalog codes**, **2,247 unpacked archive entries**).
 
+<!-- CLEANUP_START -->
+> **GitHub Cleanup Status:** **46 files (1552.6 MB)** verified on Google Drive `Assets/` (`01_Zips/` + `02_Raw/`) were removed from GitHub `main` to keep this repo lightweight. **26 newly uploaded files (1571.1 MB)** under `texture/juios/` (`12` new packs: `ahenwy`, `azzvik`, `dxvrso`, `hbfeyx`, `hyzdu`, `ijwdxt`, `lycczt`, `mngtb`, `onlcpu`, `pcmaq`, `reibva`, `sscflx`) remain on GitHub **pending upload to Google Drive** — listed in `pending_drive_upload_files[]` inside [repo_index.json](repo_index.json).
+<!-- CLEANUP_END -->
+
 <!-- GDRIVE_START -->
 ## Google Drive Storage (`Assets/`)
 
