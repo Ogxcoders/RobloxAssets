@@ -19,6 +19,43 @@ Central AI-agent & human catalog for **Ogxcoders/RobloxAssets**.
 - **Signed-in agent (`rclone`):** `rclone copy "gdrive:<drive_raw_path>" ./`
 - **Public / unauthenticated agent (`gdown`, once `Assets/` is shared as *Anyone with the link → Viewer*):** `gdown <drive_raw_id>` *(or `<drive_zip_id>` for full multi-file packs)*
 
+<!-- PUBLIC_DRIVE_START -->
+## Public Google Drive Access (No Login Required for AI Agents)
+
+**Public Root Folder:** [https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o](https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o) (`anyoneWithLink`, role: `reader` — verified `2026-12-28T16:26:56Z`)
+
+### How Any AI Agent Should Download Assets
+
+1. **Look up the exact `drive_file_id`** first (never guess folder paths — read the lightweight index on GitHub):
+   - Asset codes (`A1`–`X937`): [`codes.csv`](codes.csv)
+   - Full RobloxAssets Drive files (20 zips + 2,265 raw files): [`drive_index.json`](drive_index.json) / [`drive_files.csv`](drive_files.csv)
+   - External 3D Filmmaking Library (54 files, 75.04 GB): [`external_library_index.json`](external_library_index.json) / [`external_library_files.csv`](external_library_files.csv)
+2. **Download a single file (recommended — fast, works for files >100 MB):**
+   ```bash
+   pip install -q gdown
+   gdown <drive_file_id>
+   ```
+   *Example (download 1 zip without login):*
+   ```bash
+   gdown 14Oc3pADgiTrB8bOzLb4nYBq8pCjPaPYl   # Head-PFP-Lightroom.zip
+   ```
+3. **Direct URL (small files under ~100 MB only):**
+   ```text
+   https://drive.google.com/uc?export=download&id=<drive_file_id>
+   ```
+   *(For files >100 MB, plain `curl` hits Google's virus-scan HTML page — always use `gdown`.)*
+4. **Download a subfolder (up to ~50 files per folder):**
+   ```bash
+   gdown --folder "https://drive.google.com/drive/folders/<folder_id>"
+   ```
+   *(Subfolder IDs are stored in `repo_index.json` under `google_drive` and `external_3d_library.category_folders`.)*
+5. **Owner / signed-in agents (fastest, no public download quota):**
+   ```bash
+   rclone copy "gdrive:<drive_path>" ./
+   ```
+6. **Rate-limit fallback:** If a public file hits Google Drive's temporary 24-hour quota, grab the matching unzipped file from `02_Raw/` (or the parent `.zip` from `01_Zips/`), or use a signed-in account.
+<!-- PUBLIC_DRIVE_END -->
+
 ## Code → Storage Location Map (`A`–`X`)
 
 | Code | Category | Count | Storage Status | Primary Google Drive Location |

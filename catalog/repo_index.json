@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_utc": "2026-12-28T15:45:05Z",
+  "generated_utc": "2026-12-28T16:26:56Z",
   "repository": {
     "owner": "Ogxcoders",
     "name": "RobloxAssets",
@@ -31,7 +31,26 @@
       "unique_raw_files": 2055,
       "duplicate_raw_files": 210
     },
-    "note": "To let public AI agents use gdown without login, share Assets/ as 'Anyone with the link -> Viewer'. For signed-in agents, use rclone or gdrive CLI."
+    "note": "Assets/ is PUBLIC ('Anyone with the link -> Viewer'). Any AI agent can download without login via gdown <drive_file_id>.",
+    "access": "public_anyone_with_link_reader",
+    "public_download_guide": {
+      "access": "public_anyone_with_link_reader",
+      "verified_utc": "2026-12-28T16:26:56Z",
+      "public_root_url": "https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o",
+      "public_root_folder_id": "18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o",
+      "methods": {
+        "gdown_single_file": "pip install gdown && gdown <drive_file_id>",
+        "direct_small_file_url": "https://drive.google.com/uc?export=download&id=<drive_file_id>",
+        "gdown_folder": "gdown --folder \"https://drive.google.com/drive/folders/<folder_id>\"",
+        "signed_in_rclone": "rclone copy \"gdrive:<drive_path>\" ./"
+      },
+      "notes": [
+        "No Google login is needed for gdown or direct uc?export=download links while Assets/ stays shared as 'Anyone with the link -> Viewer'.",
+        "Use gdown for files >100 MB to bypass Google Drive's virus-scan confirmation page.",
+        "gdown --folder is limited to ~50 files per folder by Google Drive; for larger packs, download individual files by drive_file_id from drive_index.json / codes.csv / external_library_index.json, or download the complete .zip from 01_Zips/.",
+        "If a popular public file hits Google Drive's temporary 24-hour download quota, switch to the alternate copy (02_Raw/ file vs 01_Zips/ pack) or wait/use a signed-in account (rclone)."
+      ]
+    }
   },
   "catalog_entry_points": {
     "human_and_agent_readme": "catalog/README.md",
@@ -47,7 +66,7 @@
     "All 2,265 unzipped files (2,107.00 MB; 2,055 unique by SHA-256, 210 exact duplicates flagged) are stored on Google Drive under Assets/02_Raw/ for instant single-file downloads.",
     "Category U (Kenney fantasy textures, 117 items) is preview-only in catalog/images/20_Kenney_Textures.jpg; source files are NOT in GitHub or Google Drive.",
     "12 newer Julio Sillet PBR material packs (26 files, 1,571.08 MB) remain on GitHub under texture/juios/ pending migration to Google Drive — see pending_drive_upload_packs[].",
-    "To allow unauthenticated AI agents to download from Drive using gdown, share Assets/ as 'Anyone with the link -> Viewer'. Signed-in agents can use rclone or gdrive CLI directly."
+    "Google Drive Assets/ (https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o) is PUBLIC ('Anyone with the link -> Viewer'). Any AI agent can download directly via gdown <drive_file_id> with no login required."
   ],
   "categories": [
     {

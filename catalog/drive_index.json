@@ -8,7 +8,15 @@
     "raw_folder_id": "1bYcqBWTf3PKp-BS90tvL0w69NsRI2IDr",
     "catalog_backup_folder_id": "1mE7CwQz6jq0kW3bfEBLd7QsX_nySiDVE",
     "folder_url": "https://drive.google.com/drive/folders/18u7i5I0PFzNzt41gIFHEpZIaBJkbKm4o",
-    "note": "To let public AI agents use gdown without login, share Assets/ as 'Anyone with the link -> Viewer'. For signed-in agents, use rclone or gdrive CLI."
+    "note": "Assets/ is PUBLIC ('Anyone with the link -> Viewer'). Any AI agent can download without login via gdown <drive_file_id>.",
+    "access": "public_anyone_with_link_reader",
+    "verified_utc": "2026-12-28T16:26:56Z",
+    "download_methods": {
+      "gdown_single_file": "pip install gdown && gdown <drive_file_id>",
+      "direct_small_file_url": "https://drive.google.com/uc?export=download&id=<drive_file_id>",
+      "gdown_folder": "gdown --folder \"https://drive.google.com/drive/folders/<folder_id>\"",
+      "signed_in_rclone": "rclone copy \"gdrive:<drive_path>\" ./"
+    }
   },
   "summary": {
     "zip_count": 20,
